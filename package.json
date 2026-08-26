@@ -1,0 +1,19 @@
+{
+  "name": "industry-brief",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "산업별 취준생 뉴스 브리핑 툴",
+  "scripts": {
+    "build": "node src/index.js",
+    "build:offline": "node src/index.js --offline --no-notify",
+    "collect": "node src/index.js --only=collect",
+    "render": "node src/index.js --only=render"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

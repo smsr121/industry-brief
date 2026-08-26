@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Bash(node /c/Users/smsr1/AppData/Local/Temp/claude/bundled-skills/2.1.246/95b28f273ef60b7bb0eb1114ab3549ff/design/seed-canvas.mjs --template /c/Users/smsr1/AppData/Local/Temp/claude/bundled-skills/2.1.246/95b28f273ef60b7bb0eb1114ab3549ff/design/payload.template.html --out industry-brief-main.html --title '산업 브리핑 메인 화면' --artboard Main.dc.html --artboard Card.dc.html --canvas canvas.json)",
+      "Bash(node \"/c/Users/smsr1/AppData/Local/Temp/claude/bundled-skills/2.1.246/95b28f273ef60b7bb0eb1114ab3549ff/design/seed-canvas.mjs\" --check industry-brief-main.html)",
+      "Bash(npm --version)",
+      "Bash(node src/index.js --offline --no-notify)",
+      "Bash(npm install *)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(node --check public/index.html)",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"console.log\\(require\\('fs'\\).statSync\\('public/index.html'\\).size + ' bytes'\\)\")",
+      "WebFetch(domain:m2.material.io)",
+      "Bash(gh auth *)",
+      "Bash(vercel whoami *)"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    * { box-sizing: border-box; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { opacity: 0.7; }
+  </style>
+</helmet>
+<div style="width: 300px; height: 440px; perspective: 1200px; cursor: pointer; font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif;" onClick="{{onFlip}}">
+  <div style="position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.55s cubic-bezier(0.4,0.1,0.2,1); transform: {{rotateStyle}};">
+    <div style="position: absolute; inset: 0; backface-visibility: hidden; border-radius: 20px; overflow: hidden; background: {{gradient}}; display: flex; flex-direction: column; justify-content: space-between;">
+      <div style="padding: 14px 14px 0;">
+        <span style="display: inline-block; background: oklch(1 0 0 / 0.88); color: oklch(0.32 0.02 264); font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 999px; letter-spacing: 0.02em;">{{categoryLabel}}</span>
+      </div>
+      <div style="padding: 16px 14px 18px; background: linear-gradient(0deg, oklch(0.15 0.02 264 / 0.55), transparent 70%);">
+        <p style="margin: 0 0 8px; font-size: 19px; font-weight: 500; line-height: 1.4; color: oklch(0.99 0 0); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;">{{headline}}</p>
+        <p style="margin: 0; font-size: 13px; color: oklch(0.92 0.01 264 / 0.85);">{{date}}</p>
+      </div>
+    </div>
+    <div style="position: absolute; inset: 0; backface-visibility: hidden; transform: rotateY(180deg); border-radius: 20px; background: oklch(0.99 0.002 264); border: 1px solid oklch(0.9 0.005 264); padding: 16px 14px; display: flex; flex-direction: column; gap: 10px;">
+      <span style="display: inline-block; align-self: flex-start; background: oklch(0.95 0.01 264); color: oklch(0.4 0.02 264); font-size: 10px; font-weight: 500; padding: 3px 9px; border-radius: 999px;">{{categoryLabel}}</span>
+      <div>
+        <p style="margin: 0 0 5px; font-size: 13px; font-weight: 500; color: oklch(0.55 0.01 264);">무슨 일</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: oklch(0.25 0.01 264);">{{whatHappened}}</p>
+      </div>
+      <div>
+        <p style="margin: 0 0 5px; font-size: 13px; font-weight: 500; color: oklch(0.55 0.01 264);">왜 중요한가</p>
+        <p style="margin: 0; font-size: 15px; line-height: 1.6; color: oklch(0.25 0.01 264);">{{whyMatters}}</p>
+      </div>
+      <a href="{{link}}" onClick="{{stopProp}}" style="margin-top: auto; display: flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 500; color: {{accentText}};">
+        원문 보기
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+<script data-dc-script data-props='{"categoryLabel":{"editor":null,"default":"카테고리"},"headline":{"editor":null,"default":"뉴스 제목이 여기에 표시됩니다"},"date":{"editor":null,"default":"2026.08.26"},"whatHappened":{"editor":null,"default":"무슨 일이 있었는지 요약이 표시됩니다."},"whyMatters":{"editor":null,"default":"왜 중요한지에 대한 해석이 표시됩니다."},"link":{"editor":null,"default":"#"},"hue":{"editor":null,"default":250},"resetSignal":{"editor":null,"default":0},"$preview":{"width":300,"height":440}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { flipped: false };
+  }
+  componentDidUpdate(prevProps) {
+    if (prevProps.resetSignal !== this.props.resetSignal && this.state.flipped) {
+      this.setState({ flipped: false });
+    }
+  }
+  renderVals() {
+    const hue = this.props.hue ?? 250;
+    return {
+      categoryLabel: this.props.categoryLabel,
+      headline: this.props.headline,
+      date: this.props.date,
+      whatHappened: this.props.whatHappened,
+      whyMatters: this.props.whyMatters,
+      link: this.props.link,
+      gradient: `linear-gradient(160deg, oklch(0.7 0.11 ${hue}), oklch(0.4 0.14 ${hue}))`,
+      accentText: `oklch(0.45 0.13 ${hue})`,
+      rotateStyle: this.state.flipped ? 'rotateY(180deg)' : 'rotateY(0deg)',
+      onFlip: () => this.setState({ flipped: !this.state.flipped }),
+      stopProp: (e) => e.stopPropagation(),
+    };
+  }
+}
+</script>
+</x-dc>
+</body>
+</html>

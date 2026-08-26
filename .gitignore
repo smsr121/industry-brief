@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# 디자인 캔버스 에디터 번들(seed-canvas.mjs로 재생성 가능, 2MB+) 및 탐색용 임시 미리보기
+design/industry-brief-main.html
+design/palette-preview.html
+design/photo-preview.html

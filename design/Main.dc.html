@@ -1,0 +1,217 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+  <style>
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; }
+  </style>
+</helmet>
+<div style="width: 100%; height: 100%; background: oklch(0.94 0.004 264); display: flex; justify-content: center;">
+<div style="width: 100%; max-width: 480px; height: 100%; background: oklch(0.985 0.003 264); font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif; display: flex; flex-direction: column; overflow: hidden; position: relative; box-shadow: 0 0 40px oklch(0 0 0 / 0.06);">
+
+  <div style="padding: 22px 20px 4px; flex: 0 0 auto;">
+    <p style="margin: 0 0 4px; font-size: 12px; font-weight: 500; color: oklch(0.55 0.01 264);">{{today}}</p>
+    <h1 style="margin: 0; font-size: 19px; font-weight: 500; color: oklch(0.18 0.01 264);">오늘의 산업 브리핑</h1>
+  </div>
+
+  <div style="position: relative; flex: 1 1 auto; overflow: hidden; touch-action: none;" onPointerDown="{{onPointerDown}}" onPointerUp="{{onPointerUp}}">
+
+    <div onClick="{{onPrev}}" style="position: absolute; top: 50%; left: 50%; width: 300px; height: 440px; transform: translate(calc(-50% - 314px), -50%) scale(0.92); border-radius: 24px; background: {{prevGradient}}; opacity: 0.5; cursor: pointer; transition: background 0.4s ease;"></div>
+
+    <div onClick="{{onNext}}" style="position: absolute; top: 50%; left: 50%; width: 300px; height: 440px; transform: translate(calc(-50% + 314px), -50%) scale(0.92); border-radius: 24px; background: {{nextGradient}}; opacity: 0.5; cursor: pointer; transition: background 0.4s ease;"></div>
+
+    <div style="position: absolute; top: 50%; left: 50%; transform: translate(calc(-50% + {{slideX}}px), calc(-50% + {{slideY}}px)) scale({{slideScale}}); opacity: {{slideOpacity}}; transition: {{slideTransition}}; z-index: 2;">
+      <dc-import name="Card" category-label="{{curCat}}" hue="{{curHue}}" headline="{{curHeadline}}" date="{{curDate}}" what-happened="{{curWhat}}" why-matters="{{curWhy}}" link="{{curLink}}" reset-signal="{{resetSignal}}" hint-size="300px,440px"></dc-import>
+    </div>
+
+    <sc-if value="{{showBottomPeek}}" hint-placeholder-val="{{true}}">
+      <div onClick="{{onToggleCard}}" style="position: absolute; left: 50%; top: calc(50% + 212px); transform: translateX(-50%); width: 240px; height: 26px; border-radius: 14px 14px 0 0; background: {{curGradient}}; opacity: 0.45; z-index: 1; cursor: pointer; display: flex; align-items: flex-start; justify-content: center; padding-top: 3px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{showTopPeek}}" hint-placeholder-val="{{false}}">
+      <div onClick="{{onToggleCard}}" style="position: absolute; left: 50%; top: calc(50% - 238px); transform: translateX(-50%); width: 240px; height: 26px; border-radius: 0 0 14px 14px; background: {{curGradient}}; opacity: 0.45; z-index: 1; cursor: pointer; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 3px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+      </div>
+    </sc-if>
+
+  </div>
+
+  <div style="flex: 0 0 auto; text-align: center; padding: 6px 0 2px;">
+    <p style="margin: 0; font-size: 13px; font-weight: 500; color: oklch(0.3 0.01 264);">{{curCat}}</p>
+  </div>
+
+  <div style="flex: 0 0 auto; display: flex; justify-content: center; gap: 6px; padding: 8px 0;">
+    <sc-for list="{{catDots}}" as="dot" hint-placeholder-count="6">
+      <span style="{{dot.style}}"></span>
+    </sc-for>
+  </div>
+
+  <div style="flex: 0 0 auto; display: flex; justify-content: center; gap: 5px; padding-bottom: 18px;">
+    <sc-for list="{{cardDots}}" as="cdot" hint-placeholder-count="2">
+      <span style="{{cdot.style}}"></span>
+    </sc-for>
+  </div>
+
+</div>
+</div>
+<script data-dc-script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { catIndex: 0, cardIndex: 0, slideX: 0, slideY: 0, slideScale: 1, slideOpacity: 1, slideTransition: 'none', locked: false };
+    this.pointerX = 0;
+    this.pointerY = 0;
+    this.categories = [
+      {
+        label: '반도체/전자', hue: 250,
+        items: [
+          { headline: '삼성전자, 3나노 파운드리 수율 개선 발표', whatHappened: '삼성전자가 3나노 공정 수율을 60%대로 끌어올렸다고 밝혔다.', whyMatters: 'TSMC와의 격차를 좁히는 신호로, 하반기 대형 고객사 수주 여부가 채용 규모에 영향을 줄 수 있다.' },
+          { headline: 'SK하이닉스, HBM4 샘플 출하 시작', whatHappened: '차세대 HBM4 메모리의 고객사 샘플 출하를 시작했다.', whyMatters: 'AI 반도체 수요 확대 속 메모리 업계 주도권 경쟁이 한층 치열해질 전망이다.' },
+        ],
+      },
+      {
+        label: '2차전지/에너지', hue: 150,
+        items: [
+          { headline: 'LG에너지솔루션, 북미 공장 증설 발표', whatHappened: '미국 내 신규 배터리 공장 투자를 확정했다.', whyMatters: 'IRA 보조금과 연계된 대규모 채용 확대가 예상되는 대목이다.' },
+          { headline: '포스코퓨처엠, 리튬 가격 하락에 실적 둔화', whatHappened: '원자재 가격 하락으로 2분기 영업이익이 감소했다.', whyMatters: '업황 사이클에 대한 이해가 면접 소재로 활용될 수 있다.' },
+        ],
+      },
+      {
+        label: 'IT/플랫폼', hue: 290,
+        items: [
+          { headline: '네이버, 생성형 AI 검색 기능 정식 출시', whatHappened: '하이퍼클로바X 기반 AI 검색을 전면 적용했다.', whyMatters: '국내 검색 시장 점유율 방어 전략으로, 관련 직무 채용 확대가 기대된다.' },
+          { headline: '카카오, 조직 개편 단행', whatHappened: '신사업 부문 통합과 인력 재배치를 발표했다.', whyMatters: '채용 규모와 직무 구성이 달라질 수 있어 지원 전 확인이 필요하다.' },
+        ],
+      },
+      {
+        label: '금융', hue: 200,
+        items: [
+          { headline: '4대 금융지주, 2분기 역대 최대 실적', whatHappened: '이자이익 확대로 순이익이 전년 대비 늘었다.', whyMatters: '실적 호조는 하반기 채용 여력과 직결되는 지표다.' },
+          { headline: '금융당국, 가계대출 규제 강화', whatHappened: 'DSR 규제 확대 적용을 발표했다.', whyMatters: '은행권 영업 전략 변화로 관련 부서 인력 수요가 달라질 수 있다.' },
+        ],
+      },
+      {
+        label: '뷰티', hue: 350,
+        items: [
+          { headline: '아모레퍼시픽, 북미 매출 첫 1조 돌파', whatHappened: '북미 법인이 상반기 최대 매출을 기록했다.', whyMatters: '해외 사업 확대로 글로벌 마케팅 직무 채용이 늘어날 가능성이 있다.' },
+          { headline: '올리브영, 오프라인 매장 추가 출점', whatHappened: '하반기 신규 매장 50곳 오픈 계획을 발표했다.', whyMatters: '유통·MD 직군 채용 확대의 신호로 해석된다.' },
+        ],
+      },
+      {
+        label: '유통/커머스', hue: 60,
+        items: [
+          { headline: '쿠팡, 물류센터 신규 투자 발표', whatHappened: '지방 거점 물류센터 3곳 신설을 확정했다.', whyMatters: '물류·오퍼레이션 직무의 대규모 채용이 예고된 셈이다.' },
+          { headline: '이마트, 실적 부진에 점포 구조조정', whatHappened: '수익성이 낮은 오프라인 매장 정리 계획을 밝혔다.', whyMatters: '유통업 전반의 채용 위축 신호로 해석될 수 있다.' },
+        ],
+      },
+    ];
+  }
+
+  settle() {
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        this.setState({
+          slideX: 0, slideY: 0, slideScale: 1, slideOpacity: 1,
+          slideTransition: 'transform 0.55s cubic-bezier(0.22,1,0.36,1), opacity 0.5s ease',
+        });
+        setTimeout(() => this.setState({ locked: false }), 560);
+      });
+    });
+  }
+  goNext() {
+    if (this.state.locked) return;
+    const n = this.categories.length;
+    this.setState({
+      catIndex: (this.state.catIndex + 1) % n, cardIndex: 0,
+      slideX: 90, slideY: 0, slideScale: 0.92, slideOpacity: 0, slideTransition: 'none', locked: true,
+    });
+    this.settle();
+  }
+  goPrev() {
+    if (this.state.locked) return;
+    const n = this.categories.length;
+    this.setState({
+      catIndex: (this.state.catIndex - 1 + n) % n, cardIndex: 0,
+      slideX: -90, slideY: 0, slideScale: 0.92, slideOpacity: 0, slideTransition: 'none', locked: true,
+    });
+    this.settle();
+  }
+  toggleCard() {
+    if (this.state.locked) return;
+    const goingToSecond = this.state.cardIndex === 0;
+    this.setState({
+      cardIndex: goingToSecond ? 1 : 0,
+      slideX: 0, slideY: goingToSecond ? 90 : -90, slideScale: 0.92, slideOpacity: 0, slideTransition: 'none', locked: true,
+    });
+    this.settle();
+  }
+  onPointerDown(e) {
+    this.pointerX = e.clientX;
+    this.pointerY = e.clientY;
+  }
+  onPointerUp(e) {
+    const dx = e.clientX - this.pointerX;
+    const dy = e.clientY - this.pointerY;
+    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 40) {
+      dx < 0 ? this.goNext() : this.goPrev();
+    } else if (Math.abs(dy) > 40) {
+      this.toggleCard();
+    }
+  }
+
+  renderVals() {
+    const grad = (h) => `linear-gradient(160deg, oklch(0.7 0.11 ${h}), oklch(0.4 0.14 ${h}))`;
+    const n = this.categories.length;
+    const i = this.state.catIndex;
+    const prev = this.categories[(i - 1 + n) % n];
+    const cur = this.categories[i];
+    const next = this.categories[(i + 1) % n];
+    const curItem = cur.items[this.state.cardIndex];
+
+    const dotStyle = (active) => active
+      ? 'width:16px;height:6px;border-radius:3px;background:oklch(0.5 0.13 264);display:inline-block;transition:all 0.3s;'
+      : 'width:6px;height:6px;border-radius:3px;background:oklch(0.8 0.005 264);display:inline-block;transition:all 0.3s;';
+
+    return {
+      today: '2026.08.26',
+      curCat: cur.label,
+      curHue: cur.hue,
+      curHeadline: curItem.headline,
+      curDate: '2026.08.26',
+      curWhat: curItem.whatHappened,
+      curWhy: curItem.whyMatters,
+      curLink: '#',
+      curGradient: grad(cur.hue),
+      prevGradient: grad(prev.hue),
+      nextGradient: grad(next.hue),
+      resetSignal: i * 10 + this.state.cardIndex,
+      showBottomPeek: this.state.cardIndex === 0,
+      showTopPeek: this.state.cardIndex === 1,
+      slideX: this.state.slideX,
+      slideY: this.state.slideY,
+      slideScale: this.state.slideScale,
+      slideOpacity: this.state.slideOpacity,
+      slideTransition: this.state.slideTransition,
+      catDots: this.categories.map((c, idx) => ({ style: dotStyle(idx === i) })),
+      cardDots: cur.items.map((it, idx) => ({ style: dotStyle(idx === this.state.cardIndex) })),
+      onNext: () => this.goNext(),
+      onPrev: () => this.goPrev(),
+      onToggleCard: () => this.toggleCard(),
+      onPointerDown: (e) => this.onPointerDown(e),
+      onPointerUp: (e) => this.onPointerUp(e),
+    };
+  }
+}
+</script>
+</x-dc>
+</body>
+</html>
