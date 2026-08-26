@@ -35,20 +35,24 @@ node scripts/serve.js
 ### 3. 카카오톡 나에게 보내기 (선택)
 
 1. https://developers.kakao.com/console/app 에서 애플리케이션 추가
-2. **앱 키 → REST API 키** 복사
-3. **카카오 로그인** 활성화 ON, **동의항목**에서 `카카오톡 메시지 전송(talk_message)` 사용 설정
-4. **Redirect URI**에 `https://localhost` 등록
+2. **앱 > 플랫폼 키**에서 **REST API 키** 복사
+   - 같은 화면에 **"클라이언트 시크릿"**이 기본 활성화(ON)되어 있습니다 — 그 코드도 복사해두세요 (`KAKAO_CLIENT_SECRET`). 비활성화하면 이 값은 필요 없습니다.
+   - 이 화면의 **"카카오 로그인 리다이렉트 URI"**에 `https://localhost` 등록
+3. **제품 설정 > 카카오 로그인**에서 활성화 ON
+4. **동의항목**에서 `카카오톡 메시지 전송(talk_message)`을 **"선택 동의"**로 설정 (필수 동의는 이 항목에 없습니다. "이용 중 동의"로 하면 아래 인가 절차로는 권한이 실제로 부여되지 않으니 반드시 "선택 동의"로 하세요)
 5. 아래 주소를 브라우저에 붙여넣어 인가 코드를 받습니다 (`{REST_API_KEY}` 교체)
 
    ```
    https://kauth.kakao.com/oauth/authorize?client_id={REST_API_KEY}&redirect_uri=https://localhost&response_type=code&scope=talk_message
    ```
 
-6. 동의 후 이동한 주소창의 `code=` 뒷부분을 복사해 아래를 실행하면 `refresh_token`이 나옵니다
+6. 동의 화면에서 "카카오톡 메시지 전송" 체크 후 진행하면 `https://localhost/?code=...`로 이동합니다 (연결 에러 페이지가 떠도 정상). 주소창의 `code=` 뒷부분을 복사해서, **받자마자 바로** 아래를 실행하면 `refresh_token`이 나옵니다 (코드 유효시간이 짧습니다)
 
    ```bash
-   curl -X POST "https://kauth.kakao.com/oauth/token" -d "grant_type=authorization_code" -d "client_id={REST_API_KEY}" -d "redirect_uri=https://localhost" -d "code={받은_코드}"
+   curl -X POST "https://kauth.kakao.com/oauth/token" -d "grant_type=authorization_code" -d "client_id={REST_API_KEY}" -d "client_secret={CLIENT_SECRET}" -d "redirect_uri=https://localhost" -d "code={받은_코드}"
    ```
+
+   응답의 `scope`가 `"talk_message"`로 나오는지 꼭 확인하세요. 비어있다면 4번의 동의 단계를 다시 확인하세요.
 
 > refresh token은 약 2개월마다 갱신됩니다. 발송이 멈추면 5~6번을 다시 하세요.
 
@@ -98,6 +102,7 @@ node src/index.js --no-notify
 | `GEMINI_API_KEY` | Gemini API 키 |
 | `SITE_URL` | Vercel 배포 주소 |
 | `KAKAO_REST_API_KEY` | 카카오 REST API 키 (선택) |
+| `KAKAO_CLIENT_SECRET` | 카카오 클라이언트 시크릿 (선택, 활성화한 경우 필수) |
 | `KAKAO_REFRESH_TOKEN` | 카카오 refresh token (선택) |
 | `SMTP_HOST` `SMTP_PORT` `SMTP_USER` `SMTP_PASS` `MAIL_TO` | 이메일 발송용 (선택) |
 

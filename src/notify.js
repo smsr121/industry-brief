@@ -30,12 +30,14 @@ export async function notifyAll(brief) {
 async function sendKakao(brief, url, headlines) {
   const restKey = process.env.KAKAO_REST_API_KEY;
   const refreshToken = process.env.KAKAO_REFRESH_TOKEN;
+  // 이 앱은 "클라이언트 시크릿 사용"이 활성화되어 있어 토큰 재발급 시 반드시 필요하다.
+  const clientSecret = process.env.KAKAO_CLIENT_SECRET;
   if (!restKey || !refreshToken) {
     console.log('  · 카카오 설정이 없어 건너뜁니다.');
     return;
   }
 
-  const accessToken = await refreshKakaoToken(restKey, refreshToken);
+  const accessToken = await refreshKakaoToken(restKey, clientSecret, refreshToken);
 
   const template = {
     object_type: 'text',
@@ -59,15 +61,18 @@ async function sendKakao(brief, url, headlines) {
   console.log('  · 카카오톡 발송 완료');
 }
 
-async function refreshKakaoToken(restKey, refreshToken) {
+async function refreshKakaoToken(restKey, clientSecret, refreshToken) {
+  const body = {
+    grant_type: 'refresh_token',
+    client_id: restKey,
+    refresh_token: refreshToken,
+  };
+  if (clientSecret) body.client_secret = clientSecret;
+
   const res = await fetch('https://kauth.kakao.com/oauth/token', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({
-      grant_type: 'refresh_token',
-      client_id: restKey,
-      refresh_token: refreshToken,
-    }),
+    body: new URLSearchParams(body),
   });
 
   if (!res.ok) {
