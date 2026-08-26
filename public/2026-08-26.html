@@ -88,6 +88,14 @@ body{
 }
 .card.is-flipped .card-inner{transform:rotateY(180deg)}
 
+/* backface-visibility:hidden은 "보이지만" 않을 뿐 클릭은 여전히 받을 수 있어서,
+   뒤로 돌아간 면은 명시적으로 클릭을 막아야 한다 — 안 그러면 뒤집힌 뒤에도
+   앞면 요소(날짜 등)가 "원문 보기" 링크의 클릭을 가로채 버린다. */
+.front{pointer-events:auto}
+.back{pointer-events:none}
+.card.is-flipped .front{pointer-events:none}
+.card.is-flipped .back{pointer-events:auto}
+
 .face{position:absolute;inset:0;border-radius:20px;backface-visibility:hidden;overflow:hidden}
 .front{
   display:flex;flex-direction:column;justify-content:space-between;
@@ -184,12 +192,12 @@ body{
 @media (max-height:740px){
   :root{--cw:268px;--ch:392px}
   .headline{font-size:18px}
-  .txt{-webkit-line-clamp:4}
+  .txt{-webkit-line-clamp:5}
 }
 @media (max-height:640px){
   :root{--cw:240px;--ch:348px}
   .headline{font-size:17px;-webkit-line-clamp:2}
-  .txt{font-size:14px;-webkit-line-clamp:3}
+  .txt{font-size:14px;-webkit-line-clamp:4}
 }
 @media (max-width:360px){
   :root{--sliver:28px}
