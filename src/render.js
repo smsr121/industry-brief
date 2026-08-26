@@ -295,7 +295,18 @@ body{
 .card.is-flipped .front{pointer-events:none}
 .card.is-flipped .back{pointer-events:auto}
 
-.face{position:absolute;inset:0;border-radius:20px;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden}
+.face{
+  position:absolute;inset:0;border-radius:20px;overflow:hidden;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  /* iOS 사파리는 backface-visibility만으로는 뒷면 숨김을 못 믿을 때가 있어서,
+     회전이 끝난 뒤에는 visibility로 한 번 더 확실히 숨긴다(지연시간 = 회전 시간).
+     보여야 할 면은 지연 없이 즉시 나타나야 하므로 기본값은 visible로 둔다. */
+  visibility:visible;transition:visibility 0s linear 0s;
+}
+.card:not(.is-flipped) .back,
+.card.is-flipped .front{
+  visibility:hidden;transition-delay:.55s;
+}
 .front{
   display:flex;flex-direction:column;justify-content:space-between;
   background-image:var(--img);background-size:cover;background-position:center;background-color:oklch(0.4 0.14 var(--hue));

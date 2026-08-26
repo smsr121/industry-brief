@@ -36,7 +36,9 @@
       "Bash(curl -s -X POST https://kauth.kakao.com/oauth/token -d grant_type=authorization_code -d client_id=d5e770de11202ada54a34a9ebe87b52d -d client_secret=WscGKPobhHHPuXJQHzuRIyzILFGvfd3V -d redirect_uri=https://localhost -d code=2Wn9Ioe_GrOmo3XjK82cB13k0RSWTUr0G-Dc776z7i403v5QaQVMRgAAAAQKDR-XAAABoD4FqKTkNSpXBP-m7Q)",
       "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" run view 32968582027 --repo smsr121/industry-brief --json status --jq \".status\"')",
       "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" api user/emails')",
-      "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth refresh -h github.com -s user')"
+      "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth refresh -h github.com -s user')",
+      "Bash(curl -s \"https://industry-brief-h381-two.vercel.app/?check=$\\(date +%s\\)\")",
+      "Bash(curl -sI \"https://industry-brief-h381-two.vercel.app\")"
     ]
   }
 }
