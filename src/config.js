@@ -52,7 +52,9 @@ export const ITEMS_PER_CATEGORY = 2;
 // 카드 뒷면 "무슨 일"/"왜 중요한가" 문단 하나의 최대 글자 수.
 // 프롬프트에도 같은 기준을 지시하지만, 모델이 안 지켜도 이 값으로 강제 절단한다.
 // (화면에서는 CSS line-clamp로 한 번 더 물리적으로 제한 — 이중 안전장치)
-export const TEXT_MAX_CHARS = 140;
+// 실측 기준: 기본 카드 크기에서 5줄 클램프가 실제로 잘리기 시작하는 지점이 120자였다
+// (118자=안 잘림, 120자=잘림). 문장 길이 편차를 감안해 여유를 두고 100자로 잡는다.
+export const TEXT_MAX_CHARS = 100;
 
 // 키워드당 네이버 API에서 가져올 기사 수 (선별 전 후보군)
 export const ARTICLES_PER_KEYWORD = 15;
