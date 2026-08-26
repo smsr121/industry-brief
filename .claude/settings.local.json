@@ -14,7 +14,8 @@
       "Bash(node -e \"console.log\\(require\\('fs'\\).statSync\\('public/index.html'\\).size + ' bytes'\\)\")",
       "WebFetch(domain:m2.material.io)",
       "Bash(gh auth *)",
-      "Bash(vercel whoami *)"
+      "Bash(vercel whoami *)",
+      "Bash(npm run *)"
     ]
   }
 }

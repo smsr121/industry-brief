@@ -5,8 +5,9 @@
   "type": "module",
   "description": "산업별 취준생 뉴스 브리핑 툴",
   "scripts": {
-    "build": "node src/index.js",
-    "build:offline": "node src/index.js --offline --no-notify",
+    "build": "echo \"static site — nothing to build, Vercel just serves public/\"",
+    "generate": "node src/index.js",
+    "generate:offline": "node src/index.js --offline --no-notify",
     "collect": "node src/index.js --only=collect",
     "render": "node src/index.js --only=render"
   },

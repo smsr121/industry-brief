@@ -10,7 +10,7 @@ API 키 없이 목업 데이터로 화면을 확인할 수 있습니다.
 
 ```bash
 npm install
-npm run build:offline
+npm run generate:offline
 node scripts/serve.js
 ```
 
@@ -65,10 +65,11 @@ cp .env.example .env
 ## 로컬에서 실행
 
 ```bash
-npm run build
+npm run generate
 ```
 
 수집 → 선별·요약 → 저장 → 웹 생성 → 발송까지 한 번에 실행됩니다.
+(`npm run build`는 Vercel 배포용으로 남겨둔, 아무 것도 하지 않는 명령입니다 — Vercel은 `public/` 폴더를 그대로 서빙만 하면 되기 때문입니다.)
 발송 없이 확인만 하려면:
 
 ```bash
