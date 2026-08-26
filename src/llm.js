@@ -2,7 +2,8 @@
 // PRD 설계 원칙: 요약/해석 생성 로직은 이 파일의 함수만 경유한다.
 // 모델을 Gemini에서 Claude 등으로 바꿀 때 이 파일만 수정하면 된다.
 
-const GEMINI_MODEL = 'gemini-2.0-flash';
+// gemini-2.0-flash는 단종됨(2026) — API가 안내한 후속 모델로 교체.
+const GEMINI_MODEL = 'gemini-3.6-flash';
 const GEMINI_ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 
 /**

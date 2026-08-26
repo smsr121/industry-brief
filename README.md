@@ -20,10 +20,12 @@ node scripts/serve.js
 
 ### 1. 네이버 뉴스 API (필수)
 
-1. https://developers.naver.com/apps/#/register 접속
-2. 애플리케이션 이름 입력 → 사용 API에서 **검색** 선택
-3. 환경은 **WEB 설정** 선택 후 아무 URL(`http://localhost`)이나 입력
-4. 등록하면 나오는 **Client ID / Client Secret**을 복사
+2026년부터 검색 API가 예전 "개발자센터"에서 **네이버클라우드의 API HUB**로 이전됐습니다. (여전히 무료, 월 77.5만 건)
+
+1. https://www.ncloud.com/product/applicationService/naverApiHub 접속
+2. "이용하기"로 **네이버클라우드 플랫폼 계정** 가입/로그인 (기존 네이버 계정과 별개, 휴대폰 인증 필요)
+3. HUB 콘솔에서 **Application 생성** → 검색 API 중 **뉴스** 선택
+4. 발급되는 **Client ID / Client Secret**을 복사 (예전 개발자센터 키와는 다른 키입니다)
 
 ### 2. Google Gemini API (필수, 무료)
 

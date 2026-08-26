@@ -15,7 +15,17 @@
       "WebFetch(domain:m2.material.io)",
       "Bash(gh auth *)",
       "Bash(vercel whoami *)",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" secret set SITE_URL --repo smsr121/industry-brief --body \"https://industry-brief-h381-two.vercel.app\"')",
+      "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" secret list --repo smsr121/industry-brief')",
+      "Bash(powershell.exe -Command '& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" secret set GEMINI_API_KEY --repo smsr121/industry-brief --body \"AQ.Ab8RN6JEmXtyvC0JSTf0gZBNPxYQEbFFjiltrphnU-EW0QoEhg\"')",
+      "WebFetch(domain:developers.naver.com)",
+      "WebSearch",
+      "WebFetch(domain:waffleboard.io)",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(powershell.exe -Command ' *)",
+      "Bash(node src/index.js --no-notify)"
     ]
   }
 }

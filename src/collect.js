@@ -1,7 +1,9 @@
-// 네이버 뉴스 API로 카테고리별 후보 기사를 수집한다.
+// 네이버 뉴스 API(NAVER API HUB, 2026년 개편)로 카테고리별 후보 기사를 수집한다.
 import { CATEGORIES, ARTICLES_PER_KEYWORD, LOOKBACK_HOURS } from './config.js';
 
-const NAVER_ENDPOINT = 'https://openapi.naver.com/v1/search/news.json';
+// 예전 개발자센터(openapi.naver.com)가 아니라 API HUB 엔드포인트.
+// 인증 헤더 이름도 X-Naver-Client-Id가 아니라 X-NCP-APIGW-API-KEY-ID 형식으로 바뀌었다.
+const NAVER_ENDPOINT = 'https://naverapihub.apigw.ntruss.com/search/v1/news';
 
 /**
  * 카테고리별 후보 기사 목록을 수집한다.
@@ -61,8 +63,8 @@ async function searchNews(query, clientId, clientSecret) {
   const url = `${NAVER_ENDPOINT}?query=${encodeURIComponent(query)}&display=${ARTICLES_PER_KEYWORD}&sort=date`;
   const res = await fetch(url, {
     headers: {
-      'X-Naver-Client-Id': clientId,
-      'X-Naver-Client-Secret': clientSecret,
+      'X-NCP-APIGW-API-KEY-ID': clientId,
+      'X-NCP-APIGW-API-KEY': clientSecret,
     },
   });
 
