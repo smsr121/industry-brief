@@ -77,14 +77,14 @@ body{
   transform:translate(-50%,-50%);
 }
 
-.card{position:absolute;inset:0;perspective:1200px}
+.card{position:absolute;inset:0;-webkit-perspective:1200px;perspective:1200px}
 .card[hidden]{display:none}
 .card-inner{
   position:relative;width:100%;height:100%;
-  transform-style:preserve-3d;
-  transition:transform .55s cubic-bezier(.4,.1,.2,1);
+  -webkit-transform-style:preserve-3d;transform-style:preserve-3d;
+  transition:-webkit-transform .55s cubic-bezier(.4,.1,.2,1),transform .55s cubic-bezier(.4,.1,.2,1);
 }
-.card.is-flipped .card-inner{transform:rotateY(180deg)}
+.card.is-flipped .card-inner{-webkit-transform:rotateY(180deg);transform:rotateY(180deg)}
 
 /* backface-visibility:hidden은 "보이지만" 않을 뿐 클릭은 여전히 받을 수 있어서,
    뒤로 돌아간 면은 명시적으로 클릭을 막아야 한다 — 안 그러면 뒤집힌 뒤에도
@@ -94,7 +94,18 @@ body{
 .card.is-flipped .front{pointer-events:none}
 .card.is-flipped .back{pointer-events:auto}
 
-.face{position:absolute;inset:0;border-radius:20px;backface-visibility:hidden;overflow:hidden}
+.face{
+  position:absolute;inset:0;border-radius:20px;overflow:hidden;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  /* iOS 사파리는 backface-visibility만으로는 뒷면 숨김을 못 믿을 때가 있어서,
+     회전이 끝난 뒤에는 visibility로 한 번 더 확실히 숨긴다(지연시간 = 회전 시간).
+     보여야 할 면은 지연 없이 즉시 나타나야 하므로 기본값은 visible로 둔다. */
+  visibility:visible;transition:visibility 0s linear 0s;
+}
+.card:not(.is-flipped) .back,
+.card.is-flipped .front{
+  visibility:hidden;transition-delay:.55s;
+}
 .front{
   display:flex;flex-direction:column;justify-content:space-between;
   background-image:var(--img);background-size:cover;background-position:center;background-color:oklch(0.4 0.14 var(--hue));
@@ -124,7 +135,7 @@ body{
 .card-date{margin:0;font-size:13px;color:oklch(0.92 0.01 264 / .85)}
 
 .back{
-  transform:rotateY(180deg);
+  -webkit-transform:rotateY(180deg);transform:rotateY(180deg);
   background:oklch(0.99 0.002 264);
   border:1px solid oklch(0.9 0.005 264);
 }
@@ -229,6 +240,7 @@ body{
   </header>
   <nav class="arc">
     <ul class="arc-list">
+      <li><a href="./2026-08-27.html"><span>2026-08-27</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a></li>
       <li><a href="./2026-08-26.html"><span>2026-08-26</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a></li>
     </ul>
   </nav>
