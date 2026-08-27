@@ -5,6 +5,9 @@ node_modules/
 .DS_Store
 Thumbs.db
 
+# Claude Code 로컬 권한 설정 — 실행했던 명령어(실제 키 값 포함)가 그대로 기록되므로 추적 제외
+.claude/settings.local.json
+
 # 디자인 캔버스 에디터 번들(seed-canvas.mjs로 재생성 가능, 2MB+) 및 탐색용 임시 미리보기
 design/industry-brief-main.html
 design/palette-preview.html
