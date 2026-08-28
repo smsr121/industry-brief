@@ -1,0 +1,138 @@
+{
+  "date": "2026-08-28",
+  "generatedAt": "2026-08-28T06:11:44.079Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 美 인디애나에 40억 달러 투자해 첫 HBM 공장 구축",
+          "whatHappened": "SK하이닉스가 미국 인디애나주에 40억 달러 이상을 투자해 2029년 하반기 양산을 목표로 첫 HBM 공장을 건설한다.",
+          "whyMatters": "글로벌 공급망 안정성과 관세 등 통상 리스크 대응력을 동시에 확보하는 대규모 투자다.",
+          "link": "https://www.news2day.co.kr/article/20260828500091",
+          "publishedAt": "2026-08-28T05:50:00.000Z"
+        },
+        {
+          "headline": "파운드리 시장 29% 성장 속 TSMC 70% 점유… 삼성과 격차 66%P",
+          "whatHappened": "올해 2분기 글로벌 파운드리 시장이 AI 수요에 힘입어 29% 성장했다. 대만 TSMC가 점유율 70%를 넘어 1위를 독주한 반면, 2위 삼성전자와의 격차는 66%포인트로 더욱 벌…",
+          "whyMatters": "AI 반도체 시장 확대 속 선단 공정 수주 경쟁의 엄혹한 현실을 보여주는 지표다.",
+          "link": "https://view.asiae.co.kr/article/2026082814513948272",
+          "publishedAt": "2026-08-28T05:51:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "포스코홀딩스, 아르헨 리튬 사업에 1조 원 금융 한도 확보",
+          "whatHappened": "포스코홀딩스가 아르헨티나 염수리튬 사업 가속화를 위해 1조 원 규모의 금융 한도를 확보했다. 현지 법인은 올해 2분기 첫 분기 흑자를 기록하며 수익성 개선세를 나타냈다.",
+          "whyMatters": "2차전지 핵심 소재인 리튬의 안정적인 공급망을 구축하고 사업성을 입증한 성과다. 포스코그룹 지원 시 원가 경쟁력 강화와 전략 자원 내재화 성공 사례로 활용하기 좋다.",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=131111",
+          "publishedAt": "2026-08-28T05:54:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 화재 시 스스로 냉각액 뿌리는 안전 배터리 개발",
+          "whatHappened": "삼성SDI가 배터리 발화 시 스스로 냉각수와 소화액을 분출하는 화재 안전 기술을 개발했다. 한 셀의 화재가 ESS 및 AI 데이터센터용 배터리 전체로 번지는 것을 막는다.",
+          "whyMatters": "배터리 화재 우려를 완화하고 ESS 및 AI 데이터센터 시장 경쟁력을 높이는 기술이다. 삼성SDI 면접에서 초격차 안전 기술 기반의 차별화 전략으로 제시하기 적합하다.",
+          "link": "https://www.abcn.kr/news/articleView.html?idxno=91051",
+          "publishedAt": "2026-08-28T05:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "과기정통부, '모두의 AI' 사업자로 카카오·SKT·KT 컨소시엄 선정",
+          "whatHappened": "과기정통부가 '모두의 AI' 사업에 SKT·카카오·KT 3개 컨소시엄을 선정하고 엔비디아 B200 GPU를 지원한다.",
+          "whyMatters": "플랫폼 및 통신사의 대규모 AI 상용화 주도권 확보 전략을 보여준다. 취준생은 민관 협력 AI 생태계 구축 흐름과 서비스 적용 사례를 자소서 및 면접의 분석 소재로 활용할 수 있다…",
+          "link": "http://www.globalepic.co.kr/view.php?ud=20260828143321282448439a4874_29",
+          "publishedAt": "2026-08-28T05:38:00.000Z"
+        },
+        {
+          "headline": "카카오, 카카오AI와 카카오X로 인적 분할해 사업 효율성 강화",
+          "whatHappened": "카카오가 내년 1월 카카오톡·AI·광고 사업을 '카카오AI'로, 투자 사업을 '카카오X'로 인적 분할한다.",
+          "whyMatters": "사업구조 단순화 및 핵심 기술 중심의 성장 전략 개편을 의미한다. IT/플랫폼 분야 취준생은 카카오의 조직 구조 개편 배경과 AI 중심 버티컬 사업 확장 전략을 면접 답변에 응용할…",
+          "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005910415",
+          "publishedAt": "2026-08-28T05:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 상반기 순익 3조 8846억으로 역대 최대 기록",
+          "whatHappened": "KB금융이 올해 상반기 당기순이익 3조 8,846억 원을 기록하며 반기 기준 역대 최대 실적을 달성했다.",
+          "whyMatters": "리딩금융그룹으로서의 시장 지위를 공고히 한 성과다. 금융권 취준생은 우수한 실적의 배경이 된 포트폴리오 다각화 전략과 비이자이익 확대 방안을 자소서 및 면접 주제로 다룰 수 있다.",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2464323",
+          "publishedAt": "2026-08-28T06:00:00.000Z"
+        },
+        {
+          "headline": "DB손해보험, 해외 M&A 성과로 주주환원율 40% 상향",
+          "whatHappened": "DB손해보험은 미국 포테그라 인수 완료에 따라 2030년 연결 기준 주주환원율을 40%로 올린다고 공시했다.",
+          "whyMatters": "글로벌 영토 확장과 주주가치 제고를 동시에 이끌어내는 전략적 행보다. 면접 시 국내 보험시장의 한계를 극복하기 위한 해외 M&A 및 주주환원 정책의 중요성을 강조하는 데 유용하다.",
+          "link": "https://www.pointe.co.kr/news/articleView.html?idxno=83952",
+          "publishedAt": "2026-08-28T05:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "화장품 주요 종목 장중 6% 상승하며 하반기 실적 기대감 고조",
+          "whatHappened": "에이피알, 아모레퍼시픽, LG생활건강 등 화장품 종목 주가가 장중 6% 상승했다.",
+          "whyMatters": "K-뷰티 대형주와 인디 브랜드 제조사의 동반 실적 회복세가 가속화되고 있다. 취업준비생은 면접에서 주요 뷰티 기업의 글로벌 매출 비중 확대 및 펀더멘탈 강화 전략을 연결해 제시할…",
+          "link": "https://www.sedaily.com/article/20084478?ref=naver",
+          "publishedAt": "2026-08-28T05:50:00.000Z"
+        },
+        {
+          "headline": "충남도 뷰티 기업, 프랑스 파리서 3705만 달러 수출 상담 달성",
+          "whatHappened": "충남도가 파리에서 연 상담회에서 3705만 달러 규모의 수출 상담이 이뤄졌다.",
+          "whyMatters": "K-뷰티의 수출 시장이 아시아를 넘어 유럽 등 선진국으로 다변화되고 있다. 해외 영업 및 글로벌 마케팅 직무 지원 시 서구권 시장 공략 및 제품 차별화 전략의 중요성을 입증하는 사…",
+          "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=501417",
+          "publishedAt": "2026-08-28T06:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SSG닷컴, 패션 떼어내고 식품 중심으로 사업 재편",
+          "whatHappened": "SSG닷컴이 통합 7년 만에 패션·뷰티 사업을 신설법인 신세계몰로 분리한다. 온라인 장보기 시장 확대에 맞춰 12월 1일부터 식품 전문 플랫폼으로 집중 재편한다.",
+          "whyMatters": "뷰티·식품 전용 플랫폼 간 전문성 경쟁이 심화되는 맥락을 보여준다. 면접에서 이커머스 기업의 버티컬 플랫폼 전략 및 수익성 개선 방안으로 활용하기 좋다.",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=726992",
+          "publishedAt": "2026-08-28T05:38:00.000Z"
+        },
+        {
+          "headline": "롯데쇼핑, 2분기 영업이익 899억원 기록하며 121% 증가",
+          "whatHappened": "롯데쇼핑은 2분기 매출 3조 4850억 원, 영업이익 899억 원을 기록했다. 컬처웍스의 일회성 손실 228억 원을 털어내며 영업이익이 전년 동기 대비 121% 대폭 늘어났다.",
+          "whyMatters": "오프라인 유통 체질 개선이 실적으로 입증되어 업계 주도권을 다지는 계기다. 자소서나 면접 시 유통 대기업의 일회성 비용 처리와 본업 수익성 회복 전략 사례로 인용하기 좋다.",
+          "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=272504",
+          "publishedAt": "2026-08-28T04:12:00.000Z"
+        }
+      ]
+    }
+  ]
+}
