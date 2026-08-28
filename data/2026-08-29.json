@@ -1,0 +1,138 @@
+{
+  "date": "2026-08-29",
+  "generatedAt": "2026-08-28T23:05:03.042Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 美 테일러 500조 원 투자로 175조 원 세제혜택 기대",
+          "whatHappened": "삼성전자가 미국 테일러시에 3,611억 달러를 투자해 반도체 공장을 구축한다. 35% 세제 혜택 적용 시 최소 175조 원 규모의 인센티브를 받아 현지 자금 부담을 덜게 된다.",
+          "whyMatters": "대규모 현지 투자는 지정학적 리스크를 완화하고 글로벌 파운드리 점유율 확대에 기여한다. 면접 시 글로벌 공급망 재편에 대응하는 해외 투자 전략 지식으로 활용하기 좋다.",
+          "link": "https://news.dealsitetv.com/articles/175334",
+          "publishedAt": "2026-08-28T23:02:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스, 美 인디애나에 40억 달러 투자해 HBM4E 양산 추진",
+          "whatHappened": "SK하이닉스가 미국 인디애나주에 40억 달러 이상을 투자해 첫 HBM 생산 거점을 구축한다. 이를 통해 2029년 하반기부터 차세대 메모리인 HBM4E를 양산할 계획이다.",
+          "whyMatters": "차세대 HBM 현지 생산 체제 구축으로 미국 빅테크 고객사와의 협력을 강화한다. 면접 시 AI 메모리 시장 주도권 유지와 글로벌 패키징 공정 확장 전략으로 언급하기 적합하다.",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3428586",
+          "publishedAt": "2026-08-28T22:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 3769억 투입해 청주 차세대 배터리 공장 구축",
+          "whatHappened": "LG에너지솔루션이 국민성장펀드로부터 3천억 원 저리대출을 승인받았다. 회사는 총 3천769억 원을 투입해 충북 청주에 46시리즈 원통형 및 전고체 배터리 생산공장을 구축한다.",
+          "whyMatters": "차세대 배터리 주도권 확보를 위한 대규모 시설 투자다. 면접 시 차세대 원통형 배터리 양산 공정 및 전고체 기술 상용화 전략에 대한 이해도를 어필할 수 있다.",
+          "link": "https://www.nocutnews.co.kr/news/6570007?utm_source=naver&utm_medium=article&utm_campaign=20260828070230",
+          "publishedAt": "2026-08-28T10:03:00.000Z"
+        },
+        {
+          "headline": "포스코홀딩스, 아르헨 리튬 사업에 1조원 한도 확보하며 흑자 전환",
+          "whatHappened": "포스코홀딩스가 아르헨티나 리튬 사업을 위해 1조 원의 금융한도를 확보했다. 현지 법인인 포스코아르헨티나는 올해 2분기 분기 기준 처음으로 흑자 전환에 성공했다.",
+          "whyMatters": "2차전지 소재 공급망 내 원소재 내재화 성과를 보여준다. 자소서와 면접에서 리튬 자원 확보가 배터리 벨류체인 수익성에 미치는 영향을 분석할 때 활용 가능하다.",
+          "link": "https://www.donga.com/news/Economy/article/all/20260828/134566564/1",
+          "publishedAt": "2026-08-28T11:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 카카오톡·AI 신설법인과 카카오X로 인적분할",
+          "whatHappened": "카카오가 핵심 사업인 카카오톡과 AI 중심의 카카오AI, 투자 자회사를 거느린 카카오X로 인적분할을 발표했다. 카카오톡과 AI 사업에 역량을 집중해 성장동력을 확보하려는 맥락이다.",
+          "whyMatters": "계열사 지배구조 개편과 AI 중심 조직 개편으로 기업가치 재평가를 노린다. 면접 시 플랫폼 기업의 사업구조 개편과 AI 전문성 강화 전략을 파악하고 있음을 제시할 수 있다.",
+          "link": "http://www.economytalk.kr/news/articleView.html?idxno=423813",
+          "publishedAt": "2026-08-28T23:00:00.000Z"
+        },
+        {
+          "headline": "SKT·카카오·KT, 정부 '모두의 AI' 사업자 최종 선정",
+          "whatHappened": "과기정통부가 추진하는 모두의 AI 사업에 SKT·카카오·KT 컨소시엄이 선정됐다. 정부는 엔비디아 B200 GPU를 최대 512장 지원하며 연내 무료 서비스를 출시할 계획이다.",
+          "whyMatters": "국내 빅테크와 통신사가 대국민 AI 주권 확보 및 범용 AI 주도권 경쟁을 본격화한다. 취준생은 빅테크의 AI 인프라 활용 및 에이전트 서비스 확장 전략을 분석해야 한다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092169061",
+          "publishedAt": "2026-08-28T21:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "미래에셋증권, 2분기 순익 1조9052억원 달성하며 투자 확대",
+          "whatHappened": "미래에셋증권의 2분기 순익이 1조 9052억원으로 시중은행을 앞질렀다. 스페이스X 투자에 이어 국내 AI 기업 퓨리오사와 리벨리온에도 177억원을 투입하며 투자를 확대했다.",
+          "whyMatters": "단순 중개 수수료를 넘어 적극적인 모험자본 투자로 실적을 견인한 사례다. 면접에서 증권사의 자기자본투자 역량이 기업가치와 수익성에 미치는 영향을 논리적으로 설명할 때 유용하다.",
+          "link": "https://biz.chosun.com/stock/market_trend/2026/08/29/5BBBWBKEFVF3ZD5V3PQCQ2UWDE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "publishedAt": "2026-08-28T21:01:00.000Z"
+        },
+        {
+          "headline": "KB금융, CET1 비율 13.74% 기록하며 주주환원 여력 확보",
+          "whatHappened": "KB금융의 CET1 비율이 13.74%를 기록하며 4대 금융지주 중 가장 높은 수치를 나타냈다. 실적 개선과 환율 안정으로 자본이 확대되어 하반기에도 상승세가 이어질 전망이다.",
+          "whyMatters": "건전성 지표 확보는 금융지주의 지속가능한 주주환원 정책을 가능하게 만드는 핵심 기반이다. 지원자는 면접 시 금융사의 자본 적정성 관리 및 주주가치 제고 방안을 제시할 수 있다.",
+          "link": "https://www.ceoscoredaily.com/page/view/2026082514562301283",
+          "publishedAt": "2026-08-28T22:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "올리브영, 웰니스 카테고리 연평균 32% 성장하며 영역 확장",
+          "whatHappened": "올리브영의 웰니스 카테고리가 2021년부터 2025년까지 연평균 32%의 매출 신장률을 기록했다. 환절기를 맞아 마그네슘, 콜라겐 등 건강·뷰티 관리용 제품 수요가 크게 늘었다.",
+          "whyMatters": "뷰티 채널이 단순 화장품을 넘어 헬스·웰니스 전반으로 확장되고 있음을 보여준다. 면접 시 유통 채널의 카테고리 확장 전략과 융합 마케팅 방안을 제시하는 데 활용할 수 있다.",
+          "link": "https://www.segye.com/newsView/20260828504027?OutUrl=naver",
+          "publishedAt": "2026-08-28T23:02:00.000Z"
+        },
+        {
+          "headline": "라엘, 글로벌 사모펀드 투자 유치 및 4만개 유통망 확보",
+          "whatHappened": "여성 케어 브랜드 라엘이 글로벌 사모펀드 타워브룩과 파트너십을 맺었다. 라엘은 울타 뷰티, 올리브영 등 한·미 4만여 개 매장에 공급하며 3억 달러 규모 성공 신화를 썼다.",
+          "whyMatters": "K-뷰티 브랜드가 글로벌 사모펀드의 투자를 받아 북미 대형 유통망을 뚫은 우수 사례다. 자소서에서 K-뷰티의 해외 진출 전략 및 글로벌 유통 채널 다변화 분석에 유용하다.",
+          "link": "https://www.dongponews.net/news/articleView.html?idxno=60169",
+          "publishedAt": "2026-08-28T22:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계, SSG닷컴 인적분할 결정하며 계열분리 가속화",
+          "whatHappened": "신세계그룹이 SSG닷컴 출범 7년 만에 식품과 라이프스타일을 분리하는 인적분할을 결정했다.",
+          "whyMatters": "통합 플랫폼의 한계를 극복하고 사업부별 전문성을 강화하기 위한 재편이다. 면접에서 유통 대기업의 온·오프라인 사업 재편 및 계열분리가 유통 경쟁력에 미칠 영향을 논할 때 활용하기…",
+          "link": "https://www.khan.co.kr/article/202608281651001",
+          "publishedAt": "2026-08-28T07:51:00.000Z"
+        },
+        {
+          "headline": "신세계그룹, 10조원 규모 데이터센터 전담 법인 신설",
+          "whatHappened": "신세계그룹이 10조 원 규모의 데이터센터 사업을 추진하기 위해 SSG AI DC 법인을 신설했다.",
+          "whyMatters": "전통 유통업을 넘어 AI·데이터 인프라를 신성장 동력으로 삼으려는 신사업 투자다. 지원자는 신세계의 디지털 전환(DT) 전략과 리테일 테크 분야 연계 자기소개서 작성에 유용하다.",
+          "link": "https://www.hankyung.com/article/2026082800941",
+          "publishedAt": "2026-08-28T08:43:00.000Z"
+        }
+      ]
+    }
+  ]
+}
