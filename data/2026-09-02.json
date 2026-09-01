@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-02",
+  "generatedAt": "2026-09-01T23:08:38.061Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자 미 법인, 부채 55조 급증 속 AI 사업 확대",
+          "whatHappened": "삼성전자 미국 반도체 법인 부채가 반년 만에 55조 원 급증했다. 이는 AI와 서버 시장 수요 증가에 맞춰 메모리 사업의 중심축을 해당 분야로 빠르게 이동시키며 시설 및 투자를 늘…",
+          "whyMatters": "삼성전자의 AI 반도체 투자 속도와 사업 체질 개선을 보여준다. 면접에서 AI 데이터센터용 메모리 시장 공략 전략과 미 법인의 거점 역할에 대해 논리적으로 설명하는 재료로 활용할…",
+          "link": "https://dealsite.co.kr/articles/168214",
+          "publishedAt": "2026-09-01T23:02:00.000Z"
+        },
+        {
+          "headline": "삼성전자, AI 메모리 대응 위해 반도체 재고 38조 원 확보",
+          "whatHappened": "삼성전자의 상반기 반도체 재고자산이 지난해 말 대비 32% 증가한 38조 600억 원을 기록했다.",
+          "whyMatters": "AI 메모리 수요 폭증에 맞춘 생산 확대 전략을 의미한다. 지원자는 면접에서 공급망 안정화의 중요성을 이해하고, AI 반도체 시장 내 삼성전자의 생산 및 대응 역량을 강조하는 소재…",
+          "link": "https://www.g-enews.com/view.php?ud=202609020711484937fbbec65dfb_1",
+          "publishedAt": "2026-09-01T22:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK온, 1조 5천억 원 규모 ESS 장기계약 체결",
+          "whatHappened": "SK온이 전기차 수요 둔화에 대응해 1조 5000억 원 규모의 ESS 장기계약을 체결했다.",
+          "whyMatters": "캐즘 돌파를 위한 포트폴리오 다변화 사례다. 면접 시 전기차 시장 정체기 속 배터리 사의 수익성 방어 전략 및 ESS 전환 대응책을 논리적으로 제시하는 데 유용한 자료다.",
+          "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202608311437020840106045",
+          "publishedAt": "2026-09-01T22:02:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 4조 4500억 원 확보해 ESS 투자에 집중",
+          "whatHappened": "삼성SDI가 삼성디스플레이 지분을 일부 매각해 4조 4500억 원의 현금을 확보했다. 전기차 수요 둔화에 대응해 고성장하는 미국 ESS 시장에 선제 투자하기 위한 목적이다.",
+          "whyMatters": "비주력 자산 유동화를 통한 핵심 사업 집중 투자 사례다. 자기소개서 작성 시 시장 변화에 따른 기업의 자금 집행 우선순위 재편과 경쟁력 확보 전략을 분석할 때 활용할 수 있다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=861085",
+          "publishedAt": "2026-09-01T22:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오뱅크, 개인사업자 대출 3조 3000억 달성하며 독주 강화",
+          "whatHappened": "카카오뱅크가 인터넷은행 1위를 굳힌 가운데 개인사업자 대출 잔액이 3조 3000억 원을 기록했다.",
+          "whyMatters": "리테일 금융을 넘어 자영업자 대출 시장까지 영역을 확대해 플랫폼 수익성을 크게 높였다. 면접 시 핀테크 기업의 여신 포트폴리오 다변화 및 여신 성장 전략 분석에 유용하다.",
+          "link": "https://www.news2day.co.kr/article/20260901500304",
+          "publishedAt": "2026-09-01T22:04:00.000Z"
+        },
+        {
+          "headline": "카카오, 5000만 국민 메신저 기반 '카카오 멤버십' 출시",
+          "whatHappened": "카카오가 5000만 이용자를 타깃으로 쇼핑·모빌리티·금융을 묶은 통합 멤버십을 출시한다. 최근 쿠팡이츠와 대화창 내 주문·결제 파트너십을 맺으며 서비스 결합을 가속화하고 있다.",
+          "whyMatters": "카카오 생태계 내 사용자 락인 효과를 강화하고 플랫폼 수익 모델을 다각화하는 전략이다. 지원자 관점에서 서비스 간 연동 및 커머스 결합 전략을 분석하는 면접 사례로 활용하기 좋다.",
+          "link": "https://biz.heraldcorp.com/article/10859163?ref=naver",
+          "publishedAt": "2026-09-01T22:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "4대 금융지주, 보험 계열사 성과 바탕 포트폴리오 다각화 경쟁",
+          "whatHappened": "4대 금융지주가 비은행 강화에 나선 가운데 KB금융 보험 계열사가 상반기 순이익 6294억 원을 기록하며 독주 중입니다.",
+          "whyMatters": "은행 의존도를 낮추고 비은행 수익 비중을 늘리는 금융지주의 핵심 전략을 보여줍니다.",
+          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1401434",
+          "publishedAt": "2026-09-01T22:30:00.000Z"
+        },
+        {
+          "headline": "신한금융, 통합 앱 '슈퍼SOL' 1100만 명 돌파…교차판매 전환",
+          "whatHappened": "신한금융지주 통합 앱 '슈퍼SOL' 가입자가 1100만 명을 넘어섰습니다. 신한금융은 단순 방문자 수(MAU) 확대를 넘어 계열사 간 교차거래와 금융자산 이동을 늘리는 실질적 성과…",
+          "whyMatters": "디지털 금융 플랫폼 경쟁이 고객 유입에서 그룹 시너지 및 실질 성과 창출로 전환했음을 뜻합니다.",
+          "link": "http://www.press9.kr/news/articleView.html?idxno=81978",
+          "publishedAt": "2026-09-01T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 상반기 수출액 70억 달러 달성…미국 시장 첫 1위",
+          "whatHappened": "올해 상반기 K-뷰티 수출액이 전년 대비 27.3% 증가한 70억 달러로 역대 최대를 기록했다.",
+          "whyMatters": "글로벌 시장 중심축이 중국에서 북미로 전환되었음을 의미한다. 면접 시 주요 기업의 해외 시장 다변화 전략과 미국 공략 성공 요인을 연계하여 답변을 구성하기에 용이하다.",
+          "link": "https://www.hankyung.com/article/202608314819i",
+          "publishedAt": "2026-09-01T22:01:00.000Z"
+        },
+        {
+          "headline": "애경산업, 자회사 원씽 흡수합병하며 화장품 효율화 박차",
+          "whatHappened": "애경산업이 실적 부진을 겪던 화장품 브랜드 원씽 법인을 흡수합병해 경영 효율화에 나섰다. 별도 법인 유지 대신 합병을 선택함으로써 사업 포트폴리오 효율화와 실적 개선을 도모한다.",
+          "whyMatters": "비효율 브랜드 구조조정을 통해 수익성을 높이려는 업계 전략을 보여준다. 취준생은 면접에서 뷰티 기업의 브랜드 포트폴리오 개편 및 내실 경영 전략에 대한 견해로 활용할 수 있다.",
+          "link": "https://dealsite.co.kr/articles/168028",
+          "publishedAt": "2026-09-01T22:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
