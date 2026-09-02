@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-03",
+  "generatedAt": "2026-09-02T23:06:41.027Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "미국 반도체 관세 추진에 삼성·SK 현지 투자 가속화",
+          "whatHappened": "미국 정부가 현지 생산 연계 관세를 추진하자 삼성전자는 텍사스에 370억 달러, SK하이닉스는 인디애나에 40억 달러 이상을 투자하며 대응 중이다.",
+          "whyMatters": "글로벌 공급망 재편 및 관세 리스크에 대한 기업의 대응 능력이 중요해졌다. 면접에서 해외 생산 거점 구축과 통상 리스크 관리 전략을 강조할 수 있다.",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16181522",
+          "publishedAt": "2026-09-02T22:52:00.000Z"
+        },
+        {
+          "headline": "삼성전자, CO2 6000배 온실가스 잡는 반도체 촉매 개발",
+          "whatHappened": "삼성전자 연구진이 KAIST와 함께 이산화탄소보다 6,000배 강력한 반도체 온실가스인 CF₄를 장기간 안정적으로 분해할 수 있는 촉매를 개발했다.",
+          "whyMatters": "반도체 제조 공정에서 친환경 ESG 기술 경쟁력이 핵심 요소로 떠올랐다. 자소서나 면접 시 삼성전자의 친환경 공정 기술 혁신 사례로 활용하기 좋다.",
+          "link": "https://www.lecturernews.com/news/articleView.html?idxno=209934",
+          "publishedAt": "2026-09-02T22:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 7분기 만에 영업흑자 전환 성공",
+          "whatHappened": "삼성SDI가 기술력을 바탕으로 7분기 만에 영업흑자 전환에 성공했다. 한 달 만에 주가가 43% 이상 오르는 등 전고체 배터리 양산을 앞두고 관심이 집중되고 있다.",
+          "whyMatters": "적자 속에서도 꾸준한 R&D 투자로 기술 체력을 키워 성과를 냈다. 면접에서 기술적 차별화를 통한 실적 개선 및 전고체 배터리 대응 전략으로 언급하기 좋다.",
+          "link": "http://www.economytalk.kr/news/articleView.html?idxno=423903",
+          "publishedAt": "2026-09-02T22:30:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 美 기업과 10년 리튬 공급계약",
+          "whatHappened": "LG에너지솔루션이 미국 리튬 개발업체 스맥오버 리튬과 10년 장기 탄산리튬 공급계약을 체결했다. 이를 통해 배터리 핵심 원재료의 공급망 안정성을 높이게 되었다.",
+          "whyMatters": "원재료의 안정적 확보는 글로벌 배터리 시장 내 원가 경쟁력과 연결된다. 면접에서 공급망 리스크 관리 및 북미 시장 대응 전략의 예시로 제시하기에 유용하다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=483248",
+          "publishedAt": "2026-09-02T11:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오·토스뱅크 상반기 최대 실적 달성 속에 케이뱅크는 부진",
+          "whatHappened": "카카오뱅크는 상반기 순이익 3280억원으로 24.4%, 토스뱅크는 589억원으로 46% 성장해 최대 실적을 달성했다. 반면 케이뱅크는 시가총액 1.1조원이 증발하며 부진했다.",
+          "whyMatters": "인터넷은행 간 실적 격차가 벌어지는 구도다. 면접 시 플랫폼의 비이자수익 다각화와 플랫폼 독점력 확보 전략을 연계하여 디지털 금융 대응책을 제시할 수 있다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=89367",
+          "publishedAt": "2026-09-02T22:48:00.000Z"
+        },
+        {
+          "headline": "카카오페이, 주가 70% 폭락 및 임직원 30% 이탈로 경영 시험대",
+          "whatHappened": "카카오페이는 주가가 70% 하락하고 임직원의 30%가 이탈하며 위기에 직면했다. 주가가 4만원대에 머물며 사업성과 성장성에 대한 시장의 평가가 보수적으로 변했다.",
+          "whyMatters": "핀테크 플랫폼의 수익성 개선과 리스크 관리 중요성을 보여준다. 면접에서 플랫폼 기업의 임직원 유출 방지책 및 신사업 수익화 방안을 논리적으로 설명할 수 있다.",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20260902010001008",
+          "publishedAt": "2026-09-02T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "토스뱅크, 상반기 순이익 589억원으로 반기 최대 실적 달성",
+          "whatHappened": "토스뱅크의 상반기 당기순이익이 전년 동기 대비 46% 증가한 589억원으로 반기 최대 실적을 기록했다.",
+          "whyMatters": "인터넷전문은행의 사업 다변화와 수익 체질 개선을 보여준다. 면접 준비 시 인터넷은행의 여신 포트폴리오 확장과 플랫폼 기반 비이자이익 증대 전략을 제시하는 자료로 활용할 수 있다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=861575",
+          "publishedAt": "2026-09-02T22:42:00.000Z"
+        },
+        {
+          "headline": "우리투자증권, 상반기 영업익 93.3% 급증하며 IB 경쟁력 강화",
+          "whatHappened": "우리투자증권의 상반기 영업이익이 전년 대비 93.3% 증가했다. IB 수수료가 206% 급증하며 인수금융 주선 10위권에 도약했고, 우리금융지주의 은행 의존도를 낮추는 데 기여했다…",
+          "whyMatters": "지주계 증권사의 IB 사업 확대 및 비은행 수익 강화 성과를 보여준다. 면접 시 금융지주 내 증권 계열사의 시너지 창출 방안과 IB 부문 경쟁력 강화 전략을 설명할 수 있다.",
+          "link": "https://www.youthdaily.co.kr/news/article.html?no=226266",
+          "publishedAt": "2026-09-02T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브영, 외국인 누적 구매액 1조 원 조기 달성",
+          "whatHappened": "CJ올리브영의 8월 기준 국내 매장 외국인 누적 구매액이 1조 원을 돌파했다. 전년 대비 달성 시기를 3개월 앞당겼으며, 1~8월 외국인 결제 건수는 1101만 건에 달했다.",
+          "whyMatters": "K-뷰티의 오프라인 플랫폼 파워를 입증하며 글로벌 유통 시장 내 입지를 다졌다. 면접 시 글로벌 고객 유치 및 오프라인 리테일 커머스 경쟁력 분석 사례로 활용하기 적합하다.",
+          "link": "https://www.munhwa.com/article/11614109?ref=naver",
+          "publishedAt": "2026-09-02T19:58:00.000Z"
+        },
+        {
+          "headline": "K-뷰티테크 1~8월 수출 44% 증가하며 시장 확대",
+          "whatHappened": "올해 1~8월 K-뷰티테크 수출액이 전년 동기 대비 44% 증가했다. CJ올리브영의 미국 세포라 입점 등 화장품 소비가 뷰티 디바이스로 이어지며 글로벌 진출이 가속화된 영향이다.",
+          "whyMatters": "화장품과 기기가 결합된 테크 분야가 K-뷰티의 새로운 성장 동력으로 자리 잡았다. 자소서 작성 시 뷰티테크 신시장에 대한 이해도와 해외 시장 개척 방안을 피력하는 용도로 유용하다.",
+          "link": "https://www.news1.kr/industry/general-industry/6277421",
+          "publishedAt": "2026-09-02T21:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 2분기 적자전환 및 단기차입 증가로 재무 부담 가중",
+          "whatHappened": "이마트가 올 2분기 실적에서 적자 전환을 기록한 가운데 현금성자산 감소와 단기차입금·기업어음 급증으로 재무구조 우려가 커졌다.",
+          "whyMatters": "대형마트 업황 악화 속 재무 안정성 확보가 유통업계의 핵심 과제로 떠올랐음을 보여준다. 면접 시 수익성 개선 방안과 효율적인 재무·재고 관리 전략을 제시하는 데 유용한 사례다.",
+          "link": "https://www.youthdaily.co.kr/news/article.html?no=226199",
+          "publishedAt": "2026-09-02T23:00:00.000Z"
+        },
+        {
+          "headline": "백화점 3사, 팝업스토어 2160개 돌파하며 체험 플랫폼으로 진화",
+          "whatHappened": "롯데·신세계·현대 백화점 3사의 지난해 팝업스토어 운영 건수가 총 2160개로 2022년 960개 대비 2.2배 이상 증가했다.",
+          "whyMatters": "단순 판매를 넘어 집객력을 높이는 '경험 마케팅'이 오프라인 유통의 핵심 경쟁력임을 입증한다.",
+          "link": "https://www.sedaily.com/article/20086513?ref=naver",
+          "publishedAt": "2026-09-02T21:01:00.000Z"
+        }
+      ]
+    }
+  ]
+}
