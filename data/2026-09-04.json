@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-04",
+  "generatedAt": "2026-09-03T23:07:21.576Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "반도체 수출 176.3% 급증에 7월 경상수지 420.8억 달러 흑자",
+          "whatHappened": "7월 경상수지가 반도체 수출 176.3% 증가에 힘입어 420.8억 달러 흑자를 기록했다. SK하이닉스의 미국 주식예탁증서 발행 등으로 외국인 주식 투자도 순매수로 전환됐다.",
+          "whyMatters": "메모리 호황이 국가 경제 전반을 견인하고 있음을 보여준다. 취업준비생은 면접에서 반도체 업황 반등에 따른 국내 기업의 실적 개선 및 글로벌 입지 강화를 설명하는 자료로 활용할 수…",
+          "link": "https://biz.chosun.com/policy/policy_sub/2026/09/04/UTLCKVHWP5EDJBEUT5UAY44OKY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "publishedAt": "2026-09-03T23:01:00.000Z"
+        },
+        {
+          "headline": "최태원 SK 회장, 日 키옥시아와 메모리 반도체 협력 가능성 언급",
+          "whatHappened": "최태원 SK 회장이 AI 확산으로 급증한 데이터센터용 메모리 수요에 대응하기 위해 일본 키옥시아와의 협력 가능성을 밝혔다.",
+          "whyMatters": "글로벌 반도체 공급망 개편 속에서 SK하이닉스의 시장 지배력 강화 전략을 보여준다.",
+          "link": "https://www.banronbodo.com/news/articleView.html?idxno=32949",
+          "publishedAt": "2026-09-03T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "美 ESS 안보 설비 지정으로 K배터리 수주 기대",
+          "whatHappened": "미국 정부가 배터리에너지저장장치(BESS)를 국가 안보 대상 설비로 지정했다.",
+          "whyMatters": "중국산 배터리 견제로 국내 기업의 북미 ESS 시장 점유율 확대가 기대된다. 면접 시 미·중 갈등 속 국내 배터리 업계의 글로벌 시장 대응 전략을 설명하는 데 유용하다.",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=698029",
+          "publishedAt": "2026-09-03T22:30:00.000Z"
+        },
+        {
+          "headline": "헝가리 배터리 환경 벌금 상한 50억 포린트로 인상",
+          "whatHappened": "헝가리 정부가 배터리 공장의 환경 벌금 상한을 50억 포린트로 대폭 인상했다. 삼성SDI 괴드 공장 등이 대상 예시로 언급되며 현지 생산 공장에 대한 환경 규제가 강화되었다.",
+          "whyMatters": "유럽 내 생산 거점의 ESG 경영과 환경 법규 준수 리스크가 증대되었다. 면접에서 해외 공장의 친환경 규제 준수 및 리스크 관리 방안에 대한 인사이트로 활용할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026090406503164532bd56fbc3c_1",
+          "publishedAt": "2026-09-03T21:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "과기정통부 AI 사업자에 SKT·카카오·KT 선정",
+          "whatHappened": "과기정통부가 SKT, 카카오, KT 등 3개 컨소시엄을 모두의 AI 사업자로 선정했다. 국산 AI 모델 기반 챗봇을 전 국민에 제공하고 개인별 특화 에이전트까지 확대할 방침이다.",
+          "whyMatters": "빅테크 간 AI 주도권 경쟁 속에서 대기업의 플랫폼 역량과 공공 사업 수주 능력이 검증됐다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026090317271043722",
+          "publishedAt": "2026-09-03T21:14:00.000Z"
+        },
+        {
+          "headline": "카카오, 선물 수요 넘어 카톡 '자기구매' 커머스 강화",
+          "whatHappened": "카카오는 기존 선물하기 중심의 커머스 구조에서 벗어나 이용자의 자기구매 비중을 확대하고 있다.",
+          "whyMatters": "선물 플랫폼의 한계를 극복하고 커머스 수익성을 다각화하려는 시도다. 플랫폼 기업 지원 시 이용자 데이터 기반 타깃팅과 커머스·광고 연계 수익모델 개선안으로 활용하기 적합하다.",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=698010",
+          "publishedAt": "2026-09-03T22:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "토스증권, 상반기 순이익 2368억 원 달성",
+          "whatHappened": "토스증권은 직관적인 거래 화면을 통해 1000만 고객을 확보했다. 올해 상반기 영업이익 3195억 원, 당기순이익 2368억 원을 기록하며 괄목할 실적 성장을 이루었다.",
+          "whyMatters": "핀테크 증권사의 성공적인 수익 모델 정착을 보여준다. 금융권 면접 시 전통 증권사와 핀테크 플랫폼 간 디지털 금융 모바일 혁신 전략을 비교·분석할 때 활용하기 좋다.",
+          "link": "https://www.dailian.co.kr/news/view/1686092/?sc=Naver",
+          "publishedAt": "2026-09-03T22:08:00.000Z"
+        },
+        {
+          "headline": "대형 증권사, 상반기 순이익 10조 원 돌파",
+          "whatHappened": "자기자본 상위 10개 증권사의 올해 상반기 당기순이익이 10조 2697억 원을 기록했다. 그러나 기준금리가 3.00%로 인상되어 조달비용 부담과 주가 약세가 지속되고 있다.",
+          "whyMatters": "호실적에도 불구하고 금리 변동성 대응과 거래 회복이 주요 과제다. 면접 준비 시 증권사의 조달비용 절감 및 자산관리 부문의 수익 다변화 전략을 언급하기에 유용하다.",
+          "link": "https://kpenews.com/View.aspx?No=4212556",
+          "publishedAt": "2026-09-03T22:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "에이피알 유럽 매출 380% 급증하며 K뷰티 규제 대응 착수",
+          "whatHappened": "에이피알의 2분기 유럽 매출이 1451억 원으로 전년 대비 380.3% 급증하며 K-뷰티의 유럽 진출이 확대됐다.",
+          "whyMatters": "유럽 시장이 신성장 동력으로 부상함에 따라 현지 환경 규제 준수가 핵심 경쟁력으로 작용한다. 면접에서 해외 시장별 규제 분석 및 맞춤형 신제품 기획 역량을 강조하기 유용하다.",
+          "link": "https://www.news1.kr/industry/general-industry/6279324",
+          "publishedAt": "2026-09-03T21:20:00.000Z"
+        },
+        {
+          "headline": "제닉 하이드로겔 마스크 매출 398억 달성하며 실적 견인",
+          "whatHappened": "제닉의 하이드로겔 마스크 매출이 전년 동기 대비 105.7% 증가한 398억 원을 기록하며 실적을 이끌었다.",
+          "whyMatters": "스킨케어 세분화에 따른 하이드로겔 제형 수요 증대가 중소 뷰티 제조사의 성장을 견인하고 있다. 취업 준비 시 세부 제품군 시장성과 생산 공급망 관리 역량을 어필할 수 있다.",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=746407",
+          "publishedAt": "2026-09-03T22:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K-면세점 4사, 연간 적자 2776억원으로 업황 악화 심화",
+          "whatHappened": "2024년 롯데·신라·신세계·현대 등 주요 면세점 4사의 연간 적자가 2776억 원까지 불어났다. 개별 관광객 중심 소비 변화와 유통망 다변화로 과거의 수익성이 크게 악화했다.",
+          "whyMatters": "면세 시장의 성장 동력이 낮아져 유통 대기업의 사업 구조 개편이 시급해졌다. 면세 및 유통 지원 시 신규 수익원 발굴과 효율화 전략을 논리적으로 제시할 수 있다.",
+          "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=53842",
+          "publishedAt": "2026-09-03T21:00:00.000Z"
+        },
+        {
+          "headline": "신세계 G마켓, 알리바바 인력 합류로 JV 실무 결합 가속",
+          "whatHappened": "알리바바가 G마켓에 리더급 및 실무진 인력을 파견하며 신세계그룹과의 사업 결합을 본격화한다. 라자다 출신 인사 합류에 이어 실무 영역까지 교류를 빠르게 넓히고 있다.",
+          "whyMatters": "글로벌 이커머스와 국내 유통 대기업 간 협업이 실질적 성과 단계로 진입했다. 커머스·IT 직무 면접에서 크로스보더 시너지 및 플랫폼 경쟁력 확보 사례로 활용하기 좋다.",
+          "link": "https://news.mtn.co.kr/news-detail/2026090313465746702",
+          "publishedAt": "2026-09-03T21:04:00.000Z"
+        }
+      ]
+    }
+  ]
+}
