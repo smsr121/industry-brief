@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-05",
+  "generatedAt": "2026-09-04T23:07:38.265Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "HBM 수요 폭증에 삼성·SK하이닉스 대규모 후공정 증설 투입",
+          "whatHappened": "SK하이닉스가 청주 P&T7 팹에 19조 원, 삼성전자가 천안·온양에 56조 원을 투입해 HBM 후공정 시설을 대대적으로 증설한다.",
+          "whyMatters": "HBM 경쟁의 승처가 후공정 패키징으로 이동했음을 보여준다. 지원자는 면접 시 제조사의 후공정 투자 확대가 소부장 생태계에 미칠 영향을 설명할 수 있어야 한다.",
+          "link": "https://www.etoday.co.kr/news/view/2621853",
+          "publishedAt": "2026-09-04T22:00:00.000Z"
+        },
+        {
+          "headline": "D램 값 4배 폭등에 애플 원가 압박, 삼성·SK 협상력 강화",
+          "whatHappened": "D램 가격이 4배 폭등하며 애플이 아이폰18 프로 가격을 최대 20% 인상 검토에 나섰다. 핵심 공급사인 삼성전자와 SK하이닉스의 모바일 메모리 단가 협상력이 크게 높아진 결과다.",
+          "whyMatters": "모바일 메모리 분야에서 한국 반도체 기업의 강력한 가격 결정권을 입증한다. 면접 준비 시 고객사의 원가 압박과 메모리 슈퍼사이클이 실적에 미치는 영향을 분석해야 한다.",
+          "link": "https://www.g-enews.com/view.php?ud=202609050653249383fbbec65dfb_1",
+          "publishedAt": "2026-09-04T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 2027년 하반기 전고체 배터리 양산 추진",
+          "whatHappened": "삼성SDI가 2027년 하반기 전고체 배터리 양산을 목표로 기술 개발을 추진한다. 반면 CATL 회장은 2030년 이전 대규모 상용화에 회의적 시각을 제시했다.",
+          "whyMatters": "차세대 배터리 시장의 주도권을 결정짓는 중요한 분기점이다. 삼성SDI 면접 시 글로벌 경쟁사 대비 기술 차별화 및 상용화 전략을 강조하는 소재로 활용하기 좋다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=106535",
+          "publishedAt": "2026-09-04T23:02:00.000Z"
+        },
+        {
+          "headline": "티에스아이, 일본서 241억 원 규모 믹싱설비 수주",
+          "whatHappened": "티에스아이가 일본 DJK와 241억 원 규모의 이차전지 믹싱설비 공급계약을 체결했다. 해외 배터리 생산설비 시장에서 장비 공급 기회를 넓힌 결과다.",
+          "whyMatters": "해외 시장 내 장비 공급망 확대 및 매출 성장을 입증한 사례다. 배터리 공정 및 장비 엔지니어 지원 시 해외 수주 경쟁력과 기술적 강점을 설명할 때 유용하다.",
+          "link": "https://www.thedailypost.kr/news/articleView.html?idxno=115404",
+          "publishedAt": "2026-09-04T14:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 정부 '모두의 AI' 사업자로 선정",
+          "whatHappened": "카카오가 정부의 '모두의 AI' 프로젝트 사업자로 선정되어 AI 플랫폼 개발에 나선다.",
+          "whyMatters": "메신저 독점력을 바탕으로 B2C AI 생태계를 선점하려는 전략이다. 카카오 지원 시 카톡 인프라를 활용한 AI 서비스 기획 및 실생활 적용 역량을 강조하면 효과적이다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=672771",
+          "publishedAt": "2026-09-04T14:59:00.000Z"
+        },
+        {
+          "headline": "버즈니, 기업용 바이브 코딩 플랫폼 출시",
+          "whatHappened": "버즈니가 바이브 코딩 결과물을 회사 자산으로 관리하는 기업용 플랫폼 '세이코드'를 출시했다.",
+          "whyMatters": "개발 생산성 향상과 소스코드 보안·자산화 요구를 동시에 해결하는 B2B SaaS 시장의 성장성을 보여준다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092169538",
+          "publishedAt": "2026-09-04T22:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "미래에셋 등 증권사 해외법인 실적 성장 가속",
+          "whatHappened": "국내 증권사 해외법인이 미국과 베트남 등을 중심으로 실적 개선을 이뤄내며 성장을 끌어냈다. 스페이스X 투자 등 차별화된 글로벌 IB 및 자산관리 성과가 실적을 견인했다.",
+          "whyMatters": "증권사의 수익 구조가 국내를 넘어 글로벌로 다변화되고 있음을 보여준다. 금융권 취업 준비 시 글로벌 시장 이해도와 해외 투자 비즈니스 역량을 강조하는 데 유용하다.",
+          "link": "https://www.news2day.co.kr/article/20260903500318",
+          "publishedAt": "2026-09-04T19:30:00.000Z"
+        },
+        {
+          "headline": "금융당국 망분리 완화로 금융권 AI 활용 본격화",
+          "whatHappened": "금융당국이 망분리 규제를 완화하며 소스코드 분석 등 금융권의 AI 활용 범위를 넓혔다. 보안 가능성 검증을 바탕으로 금융권의 AI 규제 패러다임 전환이 빨라지고 있다.",
+          "whyMatters": "금융권의 디지털 혁신과 생성형 AI 도입이 속도를 내며 핵심 경쟁력으로 떠올랐다. 면접 및 자소서에서 금융 IT, AI 기반 금융 서비스 기획 역량을 어필하기에 적합하다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202609040205",
+          "publishedAt": "2026-09-04T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "미국 얼타 뷰티 2분기 K뷰티 매출 두 자릿수 성장",
+          "whatHappened": "미국 최대 뷰티 유통사 얼타 뷰티의 2분기 실적 발표에서 K뷰티 매출이 두 자릿수 성장세를 기록했다.",
+          "whyMatters": "글로벌 유통망 확보가 K뷰티 기업 실적의 핵심 요소임을 보여준다. 면접 시 북미 등 해외 오프라인 유통망 진출 전략과 글로벌 고객 다변화 방안을 강조하는 자소서 작성에 유용하다.",
+          "link": "https://www.tokenpost.kr/news/general/402795",
+          "publishedAt": "2026-09-04T22:08:00.000Z"
+        },
+        {
+          "headline": "K뷰티 수출 확대 속 에이피알 비공식 유통 논란 발생",
+          "whatHappened": "글로벌 수출이 급증한 에이피알이 공식 수출 경로가 아닌 제품의 유통 문제로 논란에 휩싸였다.",
+          "whyMatters": "양적 성장을 넘어 해외 유통망 및 품질·브랜드 관리 체계 구축의 중요성을 시사한다. 면접에서 글로벌 공급망 관리(SCM) 및 해외 지식재산권 보호 대응 역량을 피력할 수 있다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202609040189",
+          "publishedAt": "2026-09-04T22:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데백화점, 상반기 영업익 3109억 달성하며 성장세 지속",
+          "whatHappened": "롯데백화점이 상반기 영업이익 3109억 원으로 전년 대비 59.4% 증가했다고 밝혔다. 7월 매출이 20% 늘고 추석 예약 매출도 40% 증가하며 증권가의 우려를 불식시켰다.",
+          "whyMatters": "소비 위축 우려 속에서도 본업 경쟁력을 입증한 사례다. 면접 시 오프라인 유통의 효율성 개선과 프리미엄 상품군 강화 전략을 연결해 백화점 사업의 수익성 제고 방안으로 언급하기 좋다…",
+          "link": "http://sateconomy.co.kr/news/view/1065538973225674",
+          "publishedAt": "2026-09-04T15:06:00.000Z"
+        },
+        {
+          "headline": "이랜드, 신세계·LF 제치고 러닝화 '호카' 유통권 확보",
+          "whatHappened": "이랜드가 신세계인터내셔날, LF 등 대형 경쟁사를 제치고 글로벌 러닝화 브랜드 호카의 국내 신규 유통 파트너가 됐다.",
+          "whyMatters": "신발 수입·유통 시장 내 경쟁 구도 변화를 보여주는 핵심 사건이다. 패션·유통기업 지원 시 글로벌 브랜딩 역량과 신규 포트폴리오 발굴 경쟁력을 강조하는 자기소개서 소재로 유용하다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202609030166",
+          "publishedAt": "2026-09-04T22:02:00.000Z"
+        }
+      ]
+    }
+  ]
+}
