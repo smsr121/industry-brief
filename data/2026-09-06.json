@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-06",
+  "generatedAt": "2026-09-05T23:06:20.892Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "대만, 美에 200억 달러 투자로 첨단 패키징 주도권 경쟁",
+          "whatHappened": "대만 반도체 업계가 미국 현지 공급망 구축을 위해 200억 달러를 추가 투자한다. 삼성전자와 SK하이닉스도 미국 내 후공정 및 파운드리 공장을 건설 중이다.",
+          "whyMatters": "첨단 패키징 현지화 경쟁 심화로 국내 기업의 후공정 수주 영향이 예상된다. 면접 시 글로벌 공급망 재편과 패키징 기술 경쟁력 확보 전략을 제시할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=202609060719068424fbbec65dfb_1",
+          "publishedAt": "2026-09-05T22:22:00.000Z"
+        },
+        {
+          "headline": "삼성·SK하이닉스, 엔비디아 차세대 GPU용 GDDR7 공급",
+          "whatHappened": "외장 GPU 출하량이 12% 급증하면서 메모리 반도체 수요가 늘었다. 삼성전자와 SK하이닉스는 엔비디아 차세대 제품에 고성능 GDDR7 메모리를 핵심 공급한다.",
+          "whyMatters": "AI 및 그래픽 D램 시장에서 국내 기업의 기술 우위를 입증한 사례다. 자소서나 면접에서 고성능 메모리 포트폴리오 다변화와 기술 대응 역량을 강조할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=202609060745096505fbbec65dfb_1",
+          "publishedAt": "2026-09-05T22:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 삼성디스플레이 지분 매각해 4.45조원 투자재원 확보",
+          "whatHappened": "삼성SDI가 보유 중인 삼성디스플레이 지분 5%를 매각해 4조 4,500억 원의 현금을 확보했다.",
+          "whyMatters": "대규모 투자를 위한 실탄을 확보하여 차세대 배터리 기술 경쟁에서 주도권을 강화할 전망이다. 면접 시 배터리 기업의 자금 조달 전략과 투자 방향성을 제시할 수 있다.",
+          "link": "https://www.insight.co.kr/news/572034",
+          "publishedAt": "2026-09-05T04:24:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 미국 ESS LFP 생산능력 50GWh 확대",
+          "whatHappened": "LG에너지솔루션이 미국 미시간 공장 등을 활용해 연말까지 ESS용 LFP 배터리 생산능력을 50GWh 이상으로 확대한다.",
+          "whyMatters": "전기차 캐즘 여파를 ESS 사업 확장으로 극복하려는 배터리 업계의 포트폴리오 다변화 전략을 보여준다. 자소서와 면접에서 ESS 시장 진출의 중요성을 강조하기 유용하다.",
+          "link": "http://www.inews24.com/view/2001292",
+          "publishedAt": "2026-09-05T21:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "G마켓, 오픈마켓 최초 '챗GPT 쇼핑 플러그인' 출시",
+          "whatHappened": "G마켓이 오픈마켓 최초로 챗GPT 내 상품 탐색과 추천 서비스를 제공하는 플러그인을 출시했다. AI가 단순 정보 검색을 넘어 상품 발견과 구매 의사결정 과정까지 지원한다.",
+          "whyMatters": "이커머스 업계의 초개인화 쇼핑 전환을 보여준다. 플랫폼 기업 취업 준비 시 AI 플랫폼 연계 서비스 기획 및 커머스 고도화 전략 주제로 면접에서 활용하기 좋은 사례다.",
+          "link": "https://www.kizmom.com/news/articleView.html?idxno=112541",
+          "publishedAt": "2026-09-05T22:00:00.000Z"
+        },
+        {
+          "headline": "카카오·SKT·KT 컨소시엄, '모두의 AI' 연내 출격",
+          "whatHappened": "과기정통부 간담회에서 SKT, 카카오, KT 컨소시엄 3곳이 대국민 AI 서비스 계획을 공개했다.",
+          "whyMatters": "플랫폼 및 통신사의 실행형 대화 AI 에이전트 구축 경쟁을 보여준다. IT/플랫폼 기업 면접 시 대국민 AI 서비스 생태계 확장 및 유저 편의성 개선 전략 관점으로 분석할 수 있다…",
+          "link": "https://www.sentv.co.kr/article/view/sentv202609040192",
+          "publishedAt": "2026-09-05T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "증권사 추격에 생보사 퇴직연금 신계약 4,397억 원 감소",
+          "whatHappened": "확정기여형 및 IRP 확대로 실적배당형을 내세운 증권사에 밀려 생보사 신계약이 4,397억 원 감소했다. 반면 삼성생명은 361% 증가하며 유일하게 성장을 유지했다.",
+          "whyMatters": "퇴직연금 자산이 원리금보장형에서 고수익 실적배당형으로 이동하는 추세다. 금융권 취업 준비 시 증권사의 리테일·자산관리 확장 전략과 차별화 방안을 강조할 수 있다.",
+          "link": "https://www.ceoscoredaily.com/page/view/2026090114220448677",
+          "publishedAt": "2026-09-05T22:00:00.000Z"
+        },
+        {
+          "headline": "핀다, 저축은행 인수 박차 및 전문 인력 확보 착수",
+          "whatHappened": "핀테크 기업 핀다가 저축은행 인수를 위해 전담 인력 채용에 나섰다. 금융당국의 대주주 적격성 심사와 상호저축은행법에 따른 건전성 규제 준수가 최종 인수의 주요 변수로 꼽힌다.",
+          "whyMatters": "핀테크의 제도권 금융기관 인수와 라이선스 확보 시도다. 금융권 면접에서 핀테크 기업의 사업 확장 모델 및 기존 금융사의 디지털 전환 대응 전략을 분석하는 데 유용하다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=672798",
+          "publishedAt": "2026-09-05T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, 자회사 상장 철회로 밸류에이션 리레이팅 기대",
+          "whatHappened": "코스맥스는 자회사 코스맥스이스트의 상장 계획을 철회하며 기업가치 재평가 계기를 마련했다. 화장품 ODM 사업의 계절적 성수기 실적이 이어지면 투자 기대감이 더욱 상승할 전망이다.",
+          "whyMatters": "중복 상장 리스크를 줄여 화장품 ODM 선도 기업으로서의 주주가치를 높였다. 면접 시 화장품 위탁생산 시장의 성장성과 글로벌 브랜드 개발 생산 전략을 설명하는 데 유용하다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=484131",
+          "publishedAt": "2026-09-05T15:16:00.000Z"
+        },
+        {
+          "headline": "바디프랜드, IFA서 뷰티 테크 공개…해외실적 4배 성장",
+          "whatHappened": "바디프랜드는 IFA 뷰티 테크 홀에서 AI 헬스케어 로봇을 공개했다. 독자적인 로보틱스 기술 수출을 바탕으로 해외 실적이 최근 2년 사이 4배 규모로 대폭 성장하는 성과를 냈다.",
+          "whyMatters": "뷰티와 헬스케어가 결합된 융합 기술이 글로벌 시장에서 거둔 성과를 보여준다. 면접에서 뷰티 테크 산업의 해외 확장 가능성과 기술 기반의 글로벌 시장 공략법으로 제시할 수 있다.",
+          "link": "https://www.newsis.com/view/NISX20260904_0003776588",
+          "publishedAt": "2026-09-05T23:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
