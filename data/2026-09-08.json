@@ -1,0 +1,108 @@
+{
+  "date": "2026-09-08",
+  "generatedAt": "2026-09-07T23:08:12.994Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성·SK하이닉스 메모리 재고 10일치 미만 급감",
+          "whatHappened": "삼성전자와 SK하이닉스의 메모리 반도체 재고가 10일치 미만으로 떨어지며 공급 부족이 심화되었다. 인공지능 수요 급증으로 인한 수급 불균형이 주요 원인이다.",
+          "whyMatters": "메모리 업황 반등과 실적 개선이 기대되는 시점이다. 지원자는 공급 제한 국면에서 두 기업의 설비 투자 및 고성능 메모리 생산 전략을 면접 주제로 정리해야 한다.",
+          "link": "https://news.mtn.co.kr/news-detail/2026090807550217150",
+          "publishedAt": "2026-09-07T22:56:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 2025년 반도체·가전 라인에 양팔로봇 투입",
+          "whatHappened": "삼성전자가 자회사 레인보우로보틱스의 양팔로봇 RB-Y1을 2025년부터 반도체 및 가전 생산 라인에 투입한다. 피지컬 AI와 로봇 하드웨어를 결합해 공정을 자동화한다.",
+          "whyMatters": "제조 라인의 피지컬 AI 적용으로 생산 효율성이 극대화된다. 취준생은 삼성전자의 스마트팩토리 고도화 전략을 자소서와 면접에서 기술적 차별점으로 제시할 수 있다.",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=719665",
+          "publishedAt": "2026-09-07T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG엔솔, 1GW 규모 ESS 사업 수주로 점유율 반등 노린다",
+          "whatHappened": "1GW 규모의 ESS 입찰이 진행되는 가운데 국내 배터리 3사의 수주 경쟁이 본격화됐다. 기존 누적 낙찰 물량 점유율은 삼성SDI 56%, SK온 25%, LG엔솔 19% 순이다.",
+          "whyMatters": "ESS는 장기 계약을 통해 안정적 수익을 보장하므로 전기차 캐즘 극복의 핵심 카드로 꼽힌다.",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026090710291951536",
+          "publishedAt": "2026-09-07T23:02:00.000Z"
+        },
+        {
+          "headline": "LG엔솔, 차세대 LMR 배터리 대형 셀 난제 풀었다",
+          "whatHappened": "LG에너지솔루션이 서울대와 함께 차세대 LMR 배터리의 고질적 문제인 가스 발생 원인을 규명했다. 이로써 대형 셀 적용이 가능해져 차세대 배터리 상용화 성과를 달성했다.",
+          "whyMatters": "LMR 배터리는 가격과 성능 면에서 차세대 주도권을 잡을 핵심 기술이다. 면접 시 중국 저가 배터리에 대응할 차세대 배터리 기술 개발 및 상용화 전략으로 활용하기 좋다.",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1723333",
+          "publishedAt": "2026-09-07T22:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 엔비디아·브룩필드와 100억 달러 AI 동맹 구축",
+          "whatHappened": "글로벌 자산운용사 브룩필드가 네이버, 엔비디아와 협력해 한국 소버린 AI 팩토리 구축에 100억 달러를 베팅한다고 공식 발표했다.",
+          "whyMatters": "AI 기술 주권 확보 및 소버린 AI 인프라의 중요성을 보여준다. 네이버 지원 시 글로벌 기업과의 인프라 협력 및 AI 플랫폼 확장 전략 관점에서 면접 질문에 대비하기 좋다.",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1723326",
+          "publishedAt": "2026-09-07T22:00:00.000Z"
+        },
+        {
+          "headline": "카카오, 정부 '모두의 AI' 사업자로 선정되어 AI 세 확장",
+          "whatHappened": "과기정통부의 전 국민 AI 서비스 '모두의 AI' 프로젝트 사업자로 카카오, SKT, KT가 선정됐다.",
+          "whyMatters": "B2C AI 서비스의 대중화와 정부 정책 연계성을 보여준다. 플랫폼 취준생은 서비스 사용자 수(MAU) 증대 전략과 실생활 적용 AI 서비스 기획에 대한 인사이트를 얻을 수 있다.",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7182411",
+          "publishedAt": "2026-09-07T22:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "아모레퍼시픽, 더마 브랜드 약진에 목표주가 상향",
+          "whatHappened": "NH투자증권이 아모레퍼시픽의 목표주가를 17만 원에서 18만 5,000원으로 상향했다. 더마 브랜드의 약진과 글로벌 멀티채널 전략 강화가 실적 성장을 이끌었다.",
+          "whyMatters": "글로벌 포트폴리오 다변화가 기업 가치 상승의 주요 요인임을 보여준다. 지원자는 면접 시 아모레퍼시픽의 글로벌 멀티채널 대응 전략을 주요 분석 사례로 제시할 수 있다.",
+          "link": "https://view.asiae.co.kr/article/2026090715480823542",
+          "publishedAt": "2026-09-07T22:25:00.000Z"
+        },
+        {
+          "headline": "MBK, 4,700억 원 투자로 뷰티 브랜드 엑시스와이 인수",
+          "whatHappened": "MBK파트너스가 일주일 동안 4,700억 원을 투자해 엑시스와이 운영사를 인수했다. 엑시스와이는 해외 시장에서 인지도를 쌓은 후 올리브영 1위를 달성한 비건 브랜드다.",
+          "whyMatters": "사모펀드의 대규모 투입으로 인디 뷰티 브랜드의 글로벌 확장성이 더욱 강조되고 있다. 자소서 작성 시 글로벌 비건 화장품 트렌드와 투자 유치 성공 요인을 연계할 수 있다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=106804",
+          "publishedAt": "2026-09-07T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
