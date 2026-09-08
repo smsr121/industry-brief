@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-09",
+  "generatedAt": "2026-09-08T23:07:44.014Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 미스트랄 AI 지분 투자로 반도체 AI 강화",
+          "whatHappened": "삼성전자가 프랑스 미스트랄 AI에 지분 투자를 하고 반도체 특화 AI 모델을 공동 개발한다. 메모리와 파운드리 등 DS 전 사업부 데이터를 연결해 설계와 생산을 최적화한다.",
+          "whyMatters": "반도체 개발 기간 축소와 생산성 극대화를 위한 소프트웨어 역량을 강화했다. 면접 시 삼성전자의 AI 기반 제조 혁신 및 스마트 팩토리 전략으로 언급하기 좋다.",
+          "link": "https://kpenews.com/View.aspx?No=4218897",
+          "publishedAt": "2026-09-08T22:48:00.000Z"
+        },
+        {
+          "headline": "삼성·SK하이닉스, 올해 반도체 투자 121조원 전망",
+          "whatHappened": "블룸버그 컨센서스에 따르면 삼성전자와 SK하이닉스의 합산 설비투자는 올해 121조원, 내년 156조원에 달할 전망이다. 메모리 호황에 힘입어 관련 장비 수주도 급증하고 있다.",
+          "whyMatters": "AI 반도체 호황에 따른 설비투자 확대가 국내 소부장 생태계 성장을 이끌고 있다. 면접에서 반도체 투자의 선순환 구조와 밸류체인 영향을 설명할 때 유용한 자료다.",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=746951",
+          "publishedAt": "2026-09-08T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "엘앤에프, 46파이·LFP 사업 확대 위한 자금 확보 추진",
+          "whatHappened": "엘앤에프가 46파이 양극재와 북미 ESS용 LFP 사업 확대를 위해 자금 조달을 검토한다. 1분기 매출 7396억원, 2분기 8850억원으로 외형 성장을 이어가고 있다.",
+          "whyMatters": "삼원계 중심에서 LFP로 포트폴리오를 다변화하여 시장 대응력을 높인다. 면접 시 소재 업체의 사업 다각화 및 북미 시장 공략 전략을 강조하기 좋은 사례다.",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=600273",
+          "publishedAt": "2026-09-08T22:28:00.000Z"
+        },
+        {
+          "headline": "중국 ESS 배터리 증설 제동에 K-배터리 경쟁 부담 완화",
+          "whatHappened": "중국 정부가 ESS 배터리 생산능력 확대에 제동을 걸었다. 이에 따라 국내 배터리업계가 겪던 중국산 저가 물량과의 가격 경쟁 부담이 다소 완화될 전망이다.",
+          "whyMatters": "공급 과잉 완화로 국내 배터리사의 ESS 수익성 개선과 시장 점유율 확대가 기대된다. 면접 시 글로벌 시장 구도 변화와 ESS 사업 전략을 제시할 때 유용하다.",
+          "link": "https://www.ziksir.com/news/articleView.html?idxno=145737",
+          "publishedAt": "2026-09-08T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "쿠팡 주가 14달러선 추락하며 52주 신저가 기록",
+          "whatHappened": "쿠팡 주가가 외형 성장세 둔화와 누적된 적자 구조 우려로 최근 1년 새 53.54% 하락하며 14달러 대의 52주 신저가를 기록했다.",
+          "whyMatters": "플랫폼 시장의 수익성 검증 압박을 보여주며, 면접에서 이커머스 기업의 물류 비용 절감 및 신성장 동력 확보 방안에 대한 분석을 제시할 수 있다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=89768",
+          "publishedAt": "2026-09-08T21:50:00.000Z"
+        },
+        {
+          "headline": "삼성SDS, 오픈AI 협력 바탕 B2B AI 본격화",
+          "whatHappened": "삼성SDS는 국내 최초로 오픈AI 데이브레이크 파트너 프로그램에 참여하며 목표주가 30만 7000원 달성 및 10월 AI 상용화를 추진하고 있다.",
+          "whyMatters": "AI 기술이 실질적 B2B 매출로 연결되는 시점임을 보여주며, 자소서 및 면접에서 IT서비스 기업의 AI 솔루션 적용 사례와 사업화 역량을 강조하기 좋다.",
+          "link": "https://www.etoday.co.kr/news/view/2623341",
+          "publishedAt": "2026-09-08T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "4대 금융지주 역대 최대 실적 속 AI·IT 인재 채용 확대",
+          "whatHappened": "4대 금융지주는 올해 상반기 11조 3392억원의 당기순이익으로 역대 최대 실적을 기록했다.",
+          "whyMatters": "금융권 실적 상승이 단순 인력 확대로 이어지지 않고 디지털 직무 중심 재편으로 이어짐을 보여준다.",
+          "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=207950",
+          "publishedAt": "2026-09-08T23:00:00.000Z"
+        },
+        {
+          "headline": "한국투자증권, 개인 고객 금융상품 잔고 100조 원 돌파",
+          "whatHappened": "한국투자증권의 2분기 말 개인 고객 금융상품 잔고가 전분기 대비 11.1% 증가한 104조 9700억 원을 달성했다.",
+          "whyMatters": "증권사 간 리테일 자산관리 경쟁이 가열되는 흐름을 나타낸다. 자기소개서 작성 시 금융상품 영업 및 자산관리 역량을 적극 어필하고 리테일 사업 이해도를 보여주는 것이 유효하다.",
+          "link": "https://news.dealsitetv.com/articles/175654",
+          "publishedAt": "2026-09-08T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "올리브영, 외국인 오프라인 누적 구매액 1조 원 돌파",
+          "whatHappened": "CJ올리브영은 국내 오프라인 매장의 외국인 누적 구매액이 1조 원을 돌파했다고 밝혔다. 서울을 넘어 전국 매장으로 외국인 소비 접점을 넓히며 실적을 크게 견인했다.",
+          "whyMatters": "K-뷰티 유통 채널의 압도적 영향력과 외국인 관광객 대상의 마케팅 성과를 보여준다. 면접에서 오프라인 리테일 전략 및 글로벌 고객 대응 방안을 제안할 때 활용된다.",
+          "link": "https://www.sportsseoul.com/news/read/1633413?ref=naver",
+          "publishedAt": "2026-09-08T22:00:00.000Z"
+        },
+        {
+          "headline": "클리오, 미·중 수출 호조로 2분기 아마존 매출 50억 원 달성",
+          "whatHappened": "클리오는 해외 실적 개선으로 2분기 미국 아마존 매출 약 50억 원을 달성했다. 하반기에는 코스트코, 노드스트롬, 올리브영 등 온·오프라인 리테일 입점을 대폭 확장한다.",
+          "whyMatters": "글로벌 온라인 플랫폼 실적이 오프라인 진출로 이어지는 핵심 성공 사례다. 자소서나 면접 작성 시 브랜드의 글로벌 채널 다변화 및 수출 공략 전략 분석 자료로 유용하다.",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02676486645578480&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "publishedAt": "2026-09-08T22:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데·신세계백화점, 상반기 외국인 매출 120% 이상 급증",
+          "whatHappened": "환율 변동 속 주요 백화점의 외국인 매출이 급증했다. 올 상반기 롯데백화점 외국인 매출은 전년 대비 124.6% 늘어난 6400억 원, 신세계백화점은 120.5% 증가를 기록했다.",
+          "whyMatters": "외국인 쇼퍼가 백화점 핵심 매출원으로 부상했음을 뜻한다. 면접 시 외국인 인바운드 관광객 유치를 위한 맞춤형 글로벌 마케팅 및 VIP 큐레이션 전략을 제시하기 좋다.",
+          "link": "https://www.news1.kr/industry/distribution/6283961",
+          "publishedAt": "2026-09-08T21:10:00.000Z"
+        },
+        {
+          "headline": "네이버 N배송 성장으로 이커머스 배송 속도 경쟁 격화",
+          "whatHappened": "네이버의 도착보장 서비스 강화로 이커머스 배송 속도전이 치열해졌다. 지난 6월 스마트스토어 N배송 거래액은 전년 동기 대비 76% 증가해 전체 거래액 중 비중이 20%로 확대됐다.",
+          "whyMatters": "배송 경쟁력이 커머스 플랫폼 성장의 핵심 요소임을 보여준다. 이커머스 지원 시 배송 인프라 경쟁력 확보 및 물류 효율화를 통한 고객 경험 개선 방안을 강조할 수 있다.",
+          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1403901",
+          "publishedAt": "2026-09-08T21:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
