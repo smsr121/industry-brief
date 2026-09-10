@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-11",
+  "generatedAt": "2026-09-10T23:12:31.776Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 4나노 수율 80% 달성하며 파운드리 본궤도 진입",
+          "whatHappened": "KB증권에 따르면 삼성전자는 4나노 파운드리 생산 수율 80% 이상을 확보하며 사업 성장을 본격화했다.",
+          "whyMatters": "수율 개선은 파운드리 수주 확대와 수익성 제고의 핵심 지표로 기술적 신뢰도를 입증한다.",
+          "link": "https://biz.chosun.com/stock/stock_general/2026/09/11/X6HRTVHVGNCSFH27L3AVZHY4AE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "publishedAt": "2026-09-10T22:51:00.000Z"
+        },
+        {
+          "headline": "중국 CXMT, 2분기 이익률 82% 달성해 삼성전자 제쳐",
+          "whatHappened": "중국 D램 기업 CXMT가 2분기 이익률 82%를 기록해 삼성전자 반도체 이익률 70%를 제쳤다.",
+          "whyMatters": "중국 메모리의 거센 추격은 국내 반도체 기업이 HBM 등 고부가가치 제품으로 신속히 전환해야 함을 시사한다.",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=02722406645579136&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "publishedAt": "2026-09-10T22:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K-배터리 점유율 27.2%로 하락… 삼성SDI, ESS 라인 전환 추진",
+          "whatHappened": "국내 배터리 3사의 합산 사용량이 86.1GWh로 8.9% 감소하며 점유율이 27.2%로 하락했다.",
+          "whyMatters": "전기차 캐즘 심화로 인한 실적 방어가 업계 화두로 떠오르며 ESS 중심의 포트폴리오 전환이 본격화되고 있다. 면접 시 시장 변화에 맞춘 생산라인 유연화 전략을 어필하기에 적합하다.",
+          "link": "https://www.kukinews.com/article/view/kuk202609100203",
+          "publishedAt": "2026-09-10T21:02:00.000Z"
+        },
+        {
+          "headline": "SK이노베이션 배터리 가동률 36.4%로 하락… 고정비 부담 가중",
+          "whatHappened": "SK이노베이션 배터리 부문의 상반기 공장 가동률이 지난해 48.7% 대비 12.3%p 하락한 36.4%를 기록했다.",
+          "whyMatters": "가동률 저하에 따른 재무 부담 극복과 사업 리밸런싱이 배터리 기업의 핵심 과제로 부상했다. 지원 시 제조 원가 절감, 고정비 감소를 위한 공정 효율화 아이디어를 제시할 수 있다.",
+          "link": "https://news.dealsitetv.com/articles/175790",
+          "publishedAt": "2026-09-10T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오뱅크, 상반기 비이자수익 36.6% 증가…플랫폼 사업 호조",
+          "whatHappened": "카카오뱅크의 올 상반기 비이자수익은 5,895억 원으로 전년 4,315억 원 대비 36.6% 증가했다. 대출 비교와 투자 플랫폼 사업 확대가 실적 성장을 견인했다.",
+          "whyMatters": "금융 플랫폼의 비이자 수익 다변화 성과를 보여주며 독자적 경쟁력을 입증했다. 면접 시 전통 은행과 차별화되는 카카오뱅크만의 플랫폼 수익 모델 우위성을 설명하는 데 활용할 수 있다.",
+          "link": "https://www.dailian.co.kr/news/view/1688845/?sc=Naver",
+          "publishedAt": "2026-09-10T22:05:00.000Z"
+        },
+        {
+          "headline": "네이버쇼핑, 상반기 매출 3조 7,420억 달성…민원 관리는 과제",
+          "whatHappened": "네이버쇼핑이 올 상반기 플랫폼 매출 3조 7,420억 원으로 점유율 12%를 기록했다. 그러나 소비자 민원 점유율이 20.8%로 집계되어 서비스 개선 과제가 떠올랐다.",
+          "whyMatters": "플랫폼의 외형 성장에 따른 소비자 신뢰 및 품질 관리의 중요성을 시사한다. 자기소개서나 면접에서 거래 규모 확대에 맞춘 서비스 고도화 방안으로 활용할 수 있다.",
+          "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=763136",
+          "publishedAt": "2026-09-10T21:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "자산운용사 2분기 순익 2.7조 원 기록…역대 최대 실적",
+          "whatHappened": "올해 2분기 자산운용사의 당기순이익이 2조 7천억 원으로 역대 최대를 기록했다. ETF 열풍에 힘입어 ROE는 51.9%를 찍었으나 당국은 추가 규제를 검토 중이다.",
+          "whyMatters": "비이자이익 비중을 늘리려는 금융권의 수수료 수익 구조 변화를 보여준다. 면접 시 자본시장 활성화에 따른 자산관리(WM) 및 ETF 관련 대응 전략으로 활용하기 좋다.",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=64135",
+          "publishedAt": "2026-09-10T22:26:00.000Z"
+        },
+        {
+          "headline": "Sh수협은행, 상반기 순이익 2034억 원 달성하며 성장세",
+          "whatHappened": "Sh수협은행의 상반기 세전 당기순이익이 전년 동기 대비 3.6% 늘어난 2034억 원을 기록했다. 총자산은 지난해 말보다 6조 7000억 원 늘어난 70조 원으로 집계됐다.",
+          "whyMatters": "수익성과 자산 규모 확대를 바탕으로 금융지주사 전환 및 비은행 포트폴리오 다각화를 추진 중이다. 면접 시 시중은행 대비 경쟁력 확보 전략으로 언급할 수 있다.",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=827698",
+          "publishedAt": "2026-09-10T22:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG생활건강, 에이본 매각하고 북미 사업 구조 재편",
+          "whatHappened": "LG생활건강이 적자가 누적된 에이본을 매각하고 북미 사업을 재편한다. 성장성이 높은 닥터그루트, 빌리프 등 자체 브랜드와 R&D 중심으로 현지 자원을 집중 조율할 계획이다.",
+          "whyMatters": "비효율 자산을 정리하고 수익성 중심으로 현지 전략을 전환하는 유의미한 변화다. LG생활건강 면접에서 북미 시장 재도약 방안이나 브랜드 포트폴리오 효율화 전략으로 활용 가능하다.",
+          "link": "http://www.lkp.news/news/articleView.html?idxno=83897",
+          "publishedAt": "2026-09-10T23:04:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽, 비올메디컬 지분 확보하며 에스테틱 강화",
+          "whatHappened": "아모레퍼시픽이 비올메디컬 지분 5%를 확보하며 메디컬 에스테틱을 강화한다. 더마 브랜드 에스트라의 국내 매출 비중을 7%에서 10%로 늘리고 의료기기 신사업을 추진한다.",
+          "whyMatters": "전통 화장품을 넘어 더마와 의료기기로 사업 영역을 확장하는 전략이다. 아모레퍼시픽 지원 시 뉴뷰티 비전과 연계해 신성장동력 분야에 대한 이해도를 어필하기에 적합하다.",
+          "link": "https://www.youthdaily.co.kr/news/article.html?no=226855",
+          "publishedAt": "2026-09-10T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 8월 오프라인 사업부 매출 성장률 올해 최고치 경신",
+          "whatHappened": "이마트 8월 잠정 실적 공시에 따르면 할인점 11.6%, 트레이더스 10.6%, 에브리데이 16.6% 성장하며 3개 사업부 모두 올해 최고 성장률을 기록했다.",
+          "whyMatters": "오프라인 채널의 본업 경쟁력 강화와 가격 정책 효과를 입증한 결과다. 면접에서 유통업체의 오프라인 매장 효율화 및 집객 전략 사례로 활용할 수 있다.",
+          "link": "https://www.newspim.com/news/view/20260911000037",
+          "publishedAt": "2026-09-10T22:27:00.000Z"
+        },
+        {
+          "headline": "BGF리테일, 우체국 공간 활용한 CU 출점 등 인프라 협력 확대",
+          "whatHappened": "BGF리테일이 우체국 유휴 공간을 활용한 CU 매장 출점과 집배원 휴게소 운영 등 전국 단위 협력 서비스를 확대한다. 기존 인프라를 연계해 효율을 높이는 방식이다.",
+          "whyMatters": "입지 한계를 극복하는 입점 전략이자 공공 기관과의 상생 협력 모델이다. 편의점 영업·개발 직무 면접에서 신규 점포 발굴 아이디어로 제시하기 적합하다.",
+          "link": "http://www.lawissue.co.kr/view.php?ud=20260910213659436204ead0791_12",
+          "publishedAt": "2026-09-10T12:38:00.000Z"
+        }
+      ]
+    }
+  ]
+}
