@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-16",
+  "generatedAt": "2026-09-15T23:07:54.198Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "아시아 반도체 185조 증설 추진 속 인구소멸로 인력난 직면",
+          "whatHappened": "아시아 주요 반도체 기업들이 2026년 설비 확충에 1,360억 달러(약 185조 원) 이상을 집행하지만 인구소멸로 인한 숙련 인력 부족에 직면했다.",
+          "whyMatters": "대규모 설비 투자에도 불구하고 후공정 및 패키징 분야의 인력 확보가 핵심 과제로 떠올랐다.",
+          "link": "https://www.g-enews.com/view.php?ud=202609160731072114fbbec65dfb_1",
+          "publishedAt": "2026-09-15T22:40:00.000Z"
+        },
+        {
+          "headline": "원익로보틱스, 삼성전자 반도체 공장에 휴머노이드 로봇 공급 추진",
+          "whatHappened": "원익로보틱스가 삼성전자 반도체 생산 공장에 휴머노이드 로봇 공급을 추진하며 최종 납품 검토 단계에 진입했다.",
+          "whyMatters": "반도체 제조 공정 내 무인화 및 AI·로봇 융합 기술이 필수 요소로 자리 잡고 있음을 보여준다.",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=62336",
+          "publishedAt": "2026-09-15T22:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "엘앤에프, 4680 직납과 LFP 증설로 목표가 상향",
+          "whatHappened": "엘앤에프가 연 3만 톤 이상의 4680 배터리 직접 납품 물량을 확보했다. 또한 LFP 생산 능력을 2028년 9만 톤까지 늘리고 북미 신규 공급처 두 곳을 더했다.",
+          "whyMatters": "고객사 다변화와 LFP 시장 진출로 양극재 경쟁력을 크게 강화했다. 면접 시 배터리 소재 포트폴리오 확장 및 탈중국 공급망 대응 사례로 활용하기 좋다.",
+          "link": "https://www.etoday.co.kr/news/view/2625997",
+          "publishedAt": "2026-09-15T22:58:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, ESS와 EV 라인 정상화로 3분기 반전",
+          "whatHappened": "LG에너지솔루션이 북미 ESS 사업의 수익성을 개선하며 3분기 실적 반전에 나선다. 발목을 잡던 전기차 배터리 생산 라인도 다시 작동하기 시작했다.",
+          "whyMatters": "캐즘 여파를 ESS 사업 호조와 가동률 회복으로 극복하는 모습이다. 지원자는 실적 개선 요인인 ESS 포트폴리오 다변화 전략을 자소서에 강조할 수 있다.",
+          "link": "https://view.asiae.co.kr/article/2026091515541908358",
+          "publishedAt": "2026-09-15T22:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오게임즈, 980억 원에 미투온 인수하며 포트폴리오 다각화",
+          "whatHappened": "카카오게임즈가 코스닥 상장사인 미투온을 980억 원에 인수하며 최대주주 지위를 확보했다.",
+          "whyMatters": "게임사의 안정적 현금 창출력 확보 전략을 보여주는 사례다. 취준생은 플랫폼 기업의 M&A를 통한 사업 다각화 및 수익 구조 개선 방안을 분석해 면접 시 기획 역량 어필에 활용할 수…",
+          "link": "https://www.globale.co.kr/news/articleView.html?idxno=40415",
+          "publishedAt": "2026-09-15T21:58:00.000Z"
+        },
+        {
+          "headline": "네이버와 토스, '포인트 보상형 검색' 둘러싸고 법적 갈등 격화",
+          "whatHappened": "네이버가 토스의 금전적 보상형 검색 유도 마케팅에 대해 검색 결과 왜곡이라며 강력 대응에 나섰다.",
+          "whyMatters": "플랫폼 검색 생태계의 신뢰성과 핀테크 리워드 마케팅 간 충돌을 보여준다. 취준생은 플랫폼 트래픽 확보 경쟁과 데이터 공정성 이슈를 파악해 IT 서비스 기획 면접 질문에 대비해야 한…",
+          "link": "https://www.yna.co.kr/view/AKR20260915166700017?input=1195m",
+          "publishedAt": "2026-09-15T21:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 차기 회장 후보로 이재근 부문장 낙점",
+          "whatHappened": "KB금융그룹이 역대 최대 실적을 달성했음에도 현 양종희 회장 대신 이재근 부문장을 차기 회장 후보로 선정했다.",
+          "whyMatters": "금융권 전반에 세대교체 바람이 불며 리더십 변화가 본격화됨을 보여준다. 취준생은 면접 시 KB금융의 미래 먹거리 창출 전략과 신규 사업 방향성에 초점을 맞춰 준비할 필요가 있다.",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=720749",
+          "publishedAt": "2026-09-15T22:54:00.000Z"
+        },
+        {
+          "headline": "교보생명, 자회사 라이프플래닛 흡수합병 추진",
+          "whatHappened": "교보생명이 자회사인 디지털 보험사 라이프플래닛의 흡수합병 절차를 거쳐 내년 4월에 합병을 완료할 예정이다.",
+          "whyMatters": "강화되는 자본 규제와 환경 변화 속에서 보험업계의 체질 개선 및 효율화가 가속화되고 있다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=865571",
+          "publishedAt": "2026-09-15T22:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "로레알, 립스틱 효과 힘입어 LVMH 제치고 파리 시총 1위 등극",
+          "whatHappened": "올해 로레알 주가는 5% 상승한 반면 LVMH는 35% 넘게 하락하며 파리 시총 1위가 교체됐다.",
+          "whyMatters": "명품 대비 대중 뷰티 브랜드의 경기 방어적 강점이 입증된 사례다. 뷰티기업 면접 시 불황기 포트폴리오 다각화 전략 및 글로벌 소비 트렌드 변화에 대응하는 마케팅 역량을 강조할 수…",
+          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=880888",
+          "publishedAt": "2026-09-15T22:40:00.000Z"
+        },
+        {
+          "headline": "달바글로벌, 상반기 미스트·선케어 호조로 실적 고성장",
+          "whatHappened": "달바글로벌의 상반기 미스트 매출은 1514억원(42.4%), 선케어는 907억원(25.3%)을 기록했다.",
+          "whyMatters": "특화 품목 집중을 통한 K뷰티 브랜드의 성장성과 카테고리 확장 과제를 보여준다.",
+          "link": "https://www.dailian.co.kr/news/view/1690673/?sc=Naver",
+          "publishedAt": "2026-09-15T22:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데백화점 잠실점, 38년 만에 대규모 리뉴얼 본격 추진",
+          "whatHappened": "롯데쇼핑 경영진이 잠실점 투자안을 최종 승인하며 38년 만에 대규모 재단장에 나섰다. 잠실점을 매출 4조 원 달성 및 국내 백화점 매출 1위 점포로 키울 계획이다.",
+          "whyMatters": "오프라인 점포의 대형화와 공간 재구성을 통해 백화점 경쟁력을 극대화하려는 전략이다. 면접 시 백화점 업계의 점포 리뉴얼 및 매출 증대 방안으로 제시하기 적합하다.",
+          "link": "https://www.sedaily.com/article/20091298?ref=naver",
+          "publishedAt": "2026-09-15T22:01:00.000Z"
+        },
+        {
+          "headline": "백화점 3사, 올해 1~8월 TD 패션 매출 17.8% 증가",
+          "whatHappened": "올해 1~8월 롯데·신세계·현대백화점의 TD 패션 매출이 전년 동기 대비 평균 17.8% 증가했다. 2024년 2.1%에 그쳤던 증가율이 급등하며 매출을 견인하고 있다.",
+          "whyMatters": "남성 패션 고도화 및 캐주얼 수요 확대가 백화점 주요 매출원으로 부상하고 있음을 보여준다. 자소서나 면접에서 백화점 MD 전략 및 상품군별 성장 분석 사례로 활용 가능하다.",
+          "link": "https://view.asiae.co.kr/article/2026091421045886841",
+          "publishedAt": "2026-09-15T21:30:00.000Z"
+        }
+      ]
+    }
+  ]
+}
