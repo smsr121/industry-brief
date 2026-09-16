@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-17",
+  "generatedAt": "2026-09-16T23:07:29.863Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 인텔과의 미 현지 메모리 생산 협력설에 미정 입장 밝혀",
+          "whatHappened": "SK하이닉스가 인텔의 미국 오하이오주 공장을 활용해 현지 생산을 논의 중이라는 외신 보도에 결정된 바 없다고 밝혔다. 회사는 인디애나주 HBM 패키징 공장 건립을 진행 중이다.",
+          "whyMatters": "미 반도체법 대응과 지정학적 리스크 완화를 위한 해외 투자의 중요성을 보여준다. 면접 시 글로벌 생산 거점 다변화 전략과 후공정 투자 맥락을 이해하고 있음을 어필할 수 있다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202609170002",
+          "publishedAt": "2026-09-16T23:04:00.000Z"
+        },
+        {
+          "headline": "삼성전자·SK하이닉스, 한전의 25조 원 전기요금 선납 요청 거절",
+          "whatHappened": "삼성전자와 SK하이닉스가 한국전력의 5년 치 전기요금 25조 원 선납 제안을 거절했다. 한전은 선납금을 국가 전력망 건설에 우선 투입하려 했으나 기업의 자금 부담으로 무산됐다.",
+          "whyMatters": "반도체 제조사의 막대한 전력 인프라 비용과 현금 흐름 관리 기조를 보여준다. 자기소개서에서 반도체 클러스터의 전력 수급 문제와 재무적 리스크 관리 관점을 제시하기에 적합하다.",
+          "link": "https://www.electimes.com/news/articleView.html?idxno=372487",
+          "publishedAt": "2026-09-16T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데에너지머티리얼즈, 동박 수요 회복으로 판매 확대 전망",
+          "whatHappened": "북미 EV와 삼성SDI ESS, AI 수요에 힘입어 동박 판매량이 올해 2만 9000톤, 내년 4만 4000톤을 기록하며 회복세를 보일 전망이다.",
+          "whyMatters": "2차전지 소재의 적용처가 ESS 및 AI 분야로 다변화되는 흐름을 보여주며, 면접에서 소재 기업의 전방 산업 다각화 전략을 설명할 때 활용하기 좋다.",
+          "link": "https://www.itooza.com/common/iview.php?no=2026091707505760414",
+          "publishedAt": "2026-09-16T22:52:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 대미 투자로 외화부채 16조원 급증",
+          "whatHappened": "LG에너지솔루션의 올해 상반기 외화부채가 미국 현지 공장 투자 차입 확대의 영향으로 전년 동기 대비 28% 증가한 16조 8000억원을 기록했다.",
+          "whyMatters": "대규모 투자에 따른 재무적 부담과 금리 리스크 대응이 핵심 과제임을 보여주며, 면접 시 해외 투자 효율화와 재무 관리 중요성 강조에 유용하다.",
+          "link": "https://www.mk.co.kr/article/12154900",
+          "publishedAt": "2026-09-16T19:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오페이, 스테이블코인 과열 논란에 주가 11.69% 급락",
+          "whatHappened": "카카오페이 주가가 원화 스테이블코인 사업 기대감 과열 논란으로 전 거래일 대비 11.69% 급락한 4만 400원을 기록했다.",
+          "whyMatters": "핀테크 테마주 변동성이 입증된 사례다. 면접에서 신사업 기대감과 실제 수익성 간의 갭을 분석하고, 플랫폼의 안정적 수익 모델 구축 방안을 제시할 때 활용하기 좋다.",
+          "link": "https://www.fntimes.com/html/view.php?ud=202609170712223734141825007d_18",
+          "publishedAt": "2026-09-16T22:48:00.000Z"
+        },
+        {
+          "headline": "카카오AI, 2030년 매출 6조 원 달성 청사진 공개",
+          "whatHappened": "카카오는 AI 사업을 전담하는 카카오AI의 매출을 지난해 2조 7천억 원에서 2030년 6조 원 이상으로 늘릴 청사진을 발표했다.",
+          "whyMatters": "플랫폼 기업의 AI 상업화 전략과 대규모 매출 목표를 보여준다. 자기소개서 작성 시 IT 플랫폼의 신성장 동력 확보 방안 및 비즈니스 모델 재편 관점에서 활용 가능하다.",
+          "link": "https://biz.sbs.co.kr/article_hub/20000335117?division=NAVER",
+          "publishedAt": "2026-09-16T21:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "환율 하락에 4대 금융지주 연말 주주환원 확대 기대감 고조",
+          "whatHappened": "원/달러 환율이 1300원대로 떨어지며 4대 금융지주의 자본 여력이 개선됐다.",
+          "whyMatters": "환율 안정은 금융사의 자본비율 안정화와 주가 상승으로 이어진다. 면접 시 금융지주의 밸류업 프로그램 이행 및 자본배분 전략에 대한 이해도를 어필하는 핵심 주제다.",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=720942",
+          "publishedAt": "2026-09-16T22:54:00.000Z"
+        },
+        {
+          "headline": "교보생명, 3690억 적자 라이프플래닛 13년 만에 흡수합병",
+          "whatHappened": "교보생명이 3,690억 원을 투입했으나 누적 적자가 지속된 디지털 자회사 라이프플래닛을 흡수합병하기로 했다. 비대면 영업 한계와 규제 변화 속에서 수익성을 개선하려는 조치다.",
+          "whyMatters": "단순 디지털 채널 확장이 아닌 실질적 수익성이 중요해졌음을 보여준다. 금융권 취업 준비 시 디지털 전환 전략의 실효성과 비대면 채널 효율화 방안을 논리적으로 제시할 수 있다.",
+          "link": "https://www.smartbizn.com/news/articleView.html?idxno=154093",
+          "publishedAt": "2026-09-16T22:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국, 세계 최초 화장품 규제기관장 협의체 초대 의장국 선출",
+          "whatHappened": "서울에서 세계 최초 화장품 규제기관장 협의체가 출범하고 한국이 초대 의장국으로 선출됐다. 브라질과 민관 합동 진출지원단을 합의하는 등 수출 장벽 해소에 실질적인 성과를 거두었다.",
+          "whyMatters": "K-뷰티의 지속 가능한 성장과 해외 비관세 장벽 해소를 위한 핵심 기반이 마련됐다. 뷰티 대기업의 해외 시장 진출 전략과 글로벌 규제 대응 방안을 면접에서 논의하기에 유용하다.",
+          "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510977274",
+          "publishedAt": "2026-09-16T12:40:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽, 멀티브랜드 전략 강화로 체질 개선 속도",
+          "whatHappened": "아모레퍼시픽이 라네즈, 일리윤 등 멀티브랜드 실적 가시화에 힘입어 체질 개선과 성장 궤도 진입에 성공했다.",
+          "whyMatters": "주력 브랜드 의존도를 낮추고 포트폴리오를 세분화하여 수익 구조를 개선한 핵심 사례다. 자소서나 면접에서 뷰티 대기업의 차세대 브랜드 육성 및 글로벌 다변화 전략으로 활용 가능하다.",
+          "link": "https://www.news2day.co.kr/article/20260916500246",
+          "publishedAt": "2026-09-16T21:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계그룹, 10개 계열사 신입 공채 개시 및 인턴십 폐지",
+          "whatHappened": "신세계그룹이 이마트, 백화점 등 10개 주요 계열사의 신입사원 공개 채용을 시작했다. 기존의 인턴십 전형을 폐지하고 교육 성적 우수자를 내년 1월에 즉시 채용하는 방식으로 바꿨다.",
+          "whyMatters": "대기업의 채용 전형 변화는 유통업계 전반의 인재 확보 전략 수정을 의미한다. 지원자는 인턴 기간 없이 바로 실무에 투입되는 만큼 직무 역량과 실무 이해도를 자소서에서 강조해야 한다…",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=751030",
+          "publishedAt": "2026-09-16T21:06:00.000Z"
+        },
+        {
+          "headline": "이마트, 체류형 마트 변신으로 매출 28% 증가 성과 달성",
+          "whatHappened": "이마트가 기존 대형마트를 체험·체류형 공간인 스타필드 마켓으로 리뉴얼한 후 매출이 28% 증가했다. 온라인으로 이탈한 비식품 수요를 잡고 오프라인 매장의 경쟁력을 높인 결과다.",
+          "whyMatters": "오프라인 유통 채널이 체류형 공간으로 진화하며 공간 기획과 고객 경험 혁신이 핵심 과제로 떠올랐다.",
+          "link": "https://www.kukinews.com/article/view/kuk202609160111",
+          "publishedAt": "2026-09-16T21:02:00.000Z"
+        }
+      ]
+    }
+  ]
+}
