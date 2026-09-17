@@ -1,0 +1,93 @@
+{
+  "date": "2026-09-18",
+  "generatedAt": "2026-09-17T23:06:05.490Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "젠슨 황 칩 판매 2배 전망에 SK하이닉스 등 반도체주 급등",
+          "whatHappened": "젠슨 황 엔비디아 CEO가 내년 AI 칩 판매량이 2배로 늘어날 것이라 밝혀 SK하이닉스 ADR이 4.6%, 마이크론이 5.5% 급등했다.",
+          "whyMatters": "AI 반도체 및 HBM 수요 지속성이 확인되어 메모리 반도체 기업의 실적 호조 기대감이 높아졌다. 면접에서 AI 생태계 확장과 HBM 기술 경쟁력의 중요성을 강조할 수 있다.",
+          "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=53041",
+          "publishedAt": "2026-09-17T22:38:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스, 전력 문제로 국내 투자 묶여 미·일 해외 눈돌려",
+          "whatHappened": "SK하이닉스가 호남권에 400조 원 규모의 반도체 클러스터 투자를 예고했으나 전력망 구축 및 부지 문제로 착공이 불투명해졌다.",
+          "whyMatters": "글로벌 반도체 공급망 재편 속에서 인프라와 규제가 기업 투자의 핵심 변수로 작용함을 보여준다. 자소서 및 면접 시 글로벌 생산 거점 다변화 전략 및 대응책을 논리화하기 좋다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092170376",
+          "publishedAt": "2026-09-17T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK온, 엘앤에프와 1600억 원 규모 LFP 양극재 계약",
+          "whatHappened": "SK온이 엘앤에프와 1600억 원 규모의 ESS용 LFP 양극재 공급 계약을 체결했다. 하이니켈 중심에서 LFP로 포트폴리오를 다변화하며 비중국 공급망을 강화하기 위함이다.",
+          "whyMatters": "미국 탈중국 기조 속에서 국산 LFP 소재 경쟁력을 확보한 점이 핵심이다. 면접 시 ESS 배터리 시장 확대와 소재 다변화 전략의 연계성을 강조할 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10877719?ref=naver",
+          "publishedAt": "2026-09-17T22:11:00.000Z"
+        },
+        {
+          "headline": "배터리 업계, 2029년 전고체 배터리 상용화 속도",
+          "whatHappened": "LG에너지솔루션과 SK온이 황화물계 전고체 배터리 상용화 목표 시점을 2029년으로 제시했다. 차세대 배터리 시장을 선점하고 캐즘 돌파구를 마련하려는 취지다.",
+          "whyMatters": "기술 격차를 통한 미래 시장 선점 전략이 핵심이다. 면접에서 차세대 전고체 배터리 기술의 개발 현황과 상용화 시점, 경쟁력 확보 방안에 대해 답변할 때 유용하다.",
+          "link": "https://www.seoul.co.kr/news/economy/car/2026/09/18/20260918029004?wlog_tag3=naver",
+          "publishedAt": "2026-09-17T20:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 배달의민족 8조 원 빅딜 무산되며 온·오프라인 전략 수정",
+          "whatHappened": "네이버가 추진하던 8조 원 규모의 배달의민족 인수가 4개월 만에 무산되었다. 최수연 대표는 N페이 커넥트 단말기 보급 등을 통해 온·오프라인 데이터 경쟁력을 확장할 계획이다.",
+          "whyMatters": "대규모 M&A 철회로 빅테크의 오프라인 데이터 확보 방식에 변화가 생겼다. IT·플랫폼 면접 시 플랫폼 기업의 M&A 실패 리스크 대응 및 신규 확장 전략을 논하기에 적합하다.",
+          "link": "https://www.smartbizn.com/news/articleView.html?idxno=154228",
+          "publishedAt": "2026-09-17T23:00:00.000Z"
+        },
+        {
+          "headline": "네이버페이, 인터넷은행 3사 개인사업자 대출 비교 연계 완성",
+          "whatHappened": "네이버페이가 카카오뱅크 개인사업자 대출을 추가하며 인터넷전문은행 3사의 SOHO 대출을 한 번에 비교하는 서비스를 완성했다.",
+          "whyMatters": "금융 플랫폼 주도권을 둘러싼 빅테크의 SOHO 금융 서비스 확보전이 격화되고 있다. 자기소개서에서 네이버페이의 금융 생태계 확장 및 데이터 기반 신사업 분석 소재로 활용 가능하다.",
+          "link": "http://www.segyebiz.com/newsView/20260917518709?OutUrl=naver",
+          "publishedAt": "2026-09-17T22:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
