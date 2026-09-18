@@ -1,0 +1,108 @@
+{
+  "date": "2026-09-19",
+  "generatedAt": "2026-09-18T23:09:41.057Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성·SK, 미국 투자 확대와 대외 역량 강화 추진",
+          "whatHappened": "삼성전자가 370억 달러(약 50조 원)를 들여 미국 테일러에 짓는 파운드리 1공장을 올해 가동할 예정이다.",
+          "whyMatters": "대규모 해외 투자는 반도체 공급망 재편에 대응하는 핵심 전략이다. 취업준비생은 면접에서 삼성전자의 글로벌 파운드리 거점 확보 및 대외 리스크 관리 방안에 대한 이해도를 보여줄 수…",
+          "link": "https://www.newsis.com/view/NISX20260918_0003795934",
+          "publishedAt": "2026-09-18T23:00:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 수율 개선 바탕 퀄컴 2나노 수주 추진",
+          "whatHappened": "삼성전자가 파운드리 수율을 안정화하며 퀄컴의 차세대 2나노미터 공정 수주에 집중하고 있다. 수율은 전체 생산품 중 정상품 비율로, 파운드리 사업의 수익성을 결정짓는 핵심 지표다.",
+          "whyMatters": "선단 공정 수율 확보는 TSMC와의 격차를 줄이기 위한 파운드리 사업부의 최우선 과제다.",
+          "link": "https://news.mtn.co.kr/news-detail/2026091813284311873",
+          "publishedAt": "2026-09-18T22:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 카카오AI와 카카오X로 인적분할 본격 추진",
+          "whatHappened": "카카오가 카카오톡·광고·AI의 카카오AI와 지분관리의 카카오X로 인적분할을 추진한다. 투자 계열사인 카카오인베스트먼트도 카카오X에 합쳐지며 구조 개편을 본격화한다.",
+          "whyMatters": "핵심인 AI 사업 집중과 지배구조 개편을 통한 체질 개선 노림수다. 면접에서 빅테크 플랫폼의 리스크 관리 및 사업구조 효율화 전략 사례로 활용하기 적합하다.",
+          "link": "https://www.chosun.com/economy/tech_it/2026/09/19/QOZX3G3R5NHZDFG4VEU3XYQHS4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-09-18T21:26:00.000Z"
+        },
+        {
+          "headline": "카카오게임즈, 980억원에 미투온 지분 35.56% 인수 결정",
+          "whatHappened": "카카오게임즈가 약 980억원을 투입해 미투온 지분 35.56%를 인수하기로 결의했다. 이 소식에 미투온 주가는 54.01% 급등한 4,420원을 기록하며 매수세가 집중됐다.",
+          "whyMatters": "대규모 투자를 통한 콘텐츠 및 신사업 포트폴리오 다각화 행보다. IT·게임 플랫폼 기업의 M&A 기반 성장 전략을 면접에서 입체적으로 설명하는 자료로 쓰인다.",
+          "link": "https://www.etoday.co.kr/news/view/2627439",
+          "publishedAt": "2026-09-18T21:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "올리브영, 8개월 만에 외국인 구매액 1조 원 돌파",
+          "whatHappened": "CJ올리브영의 올해 1~8월 오프라인 매장 외국인 누적 구매액이 1조 원을 넘었다. 지난해 11월 기록한 1조 원 달성을 3개월 이상 단축하며 급성장했다.",
+          "whyMatters": "방한 외국인의 쇼핑 중심지가 면세점에서 화장품 전문점으로 전환되었음을 보여준다. 올리브영 등 뷰티 유통기업 지원 시 글로벌 고객 유치 전략 분석에 유용한 자료다.",
+          "link": "https://www.chosun.com/economy/market_trend/2026/09/19/4SN2PTVLWBE47CCDGXVDWTNRSI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-09-18T15:37:00.000Z"
+        },
+        {
+          "headline": "에이피알, 해외 IR 개최 및 매출 포트폴리오 공개",
+          "whatHappened": "에이피알이 글로벌 투자자 유치를 위한 IR을 개최하고, 화장품 브랜드 매출 비중이 80.9%, 홈 뷰티 디바이스 매출 비중이 18%를 기록했다고 밝혔다.",
+          "whyMatters": "K뷰티 화장품과 뷰티 디바이스의 동반 성장 가능성을 보여준 사례다. 뷰티 테크 기업의 성장 동력과 해외 사업 확장 전략을 면접 및 자기소개서에 활용할 수 있다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=107127",
+          "publishedAt": "2026-09-18T21:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "BGF리테일, 역대 최대 2600억 투자로 물류 경쟁력 강화",
+          "whatHappened": "편의점 CU를 운영하는 BGF리테일이 역대 최대 규모인 2,600억 원을 물류 인프라에 투자한다.",
+          "whyMatters": "포화 상태인 편의점 시장에서 물류 효율성을 높여 수익성을 개선하려는 시도다. 면접 시 편의점 업계의 점포망 활용 전략과 물류 혁신 방안을 제시할 때 유용한 정보다.",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5063825",
+          "publishedAt": "2026-09-18T23:00:00.000Z"
+        },
+        {
+          "headline": "갤러리아 타임월드 매각 추진, 롯데백화점 인수 유력",
+          "whatHappened": "대전의 주요 백화점인 갤러리아 타임월드가 매각 수순을 밟고 있으며 롯데백화점이 유력 인수 후보로 거론된다. 대전신세계 출범 이후 지역 매출 1위를 내주며 입지가 축소된 영향이다.",
+          "whyMatters": "백화점 업계의 지역 거점 재편 및 M&A 동향을 보여준다. 지원자는 면접에서 경쟁 심화에 따른 오프라인 점포 재배치와 유통 대기업의 인프라 확장 전략을 분석하는 데 활용할 수 있다…",
+          "link": "https://www.tjb.co.kr/news05/bodo/view/id/103834",
+          "publishedAt": "2026-09-18T11:44:00.000Z"
+        }
+      ]
+    }
+  ]
+}
