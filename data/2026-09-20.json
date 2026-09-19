@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-20",
+  "generatedAt": "2026-09-19T23:07:07.454Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 차세대 HBM 하이브리드 본딩 수율 90% 달성 목표",
+          "whatHappened": "SK하이닉스가 차세대 HBM 양산을 위해 하이브리드 본딩 기술의 수율을 90%까지 끌어올린다는 목표를 제시했다. 주요 장비사들과 협력해 적층 한계를 극복하려는 취지다.",
+          "whyMatters": "HBM 적층 경쟁이 심화하는 가운데 초격차 패키징 기술 확보는 핵심 경쟁력이다. 면접 시 차세대 메모리 공정 및 수율 개선 전략 이해도를 보여주기 좋은 주제다.",
+          "link": "https://biz.heraldcorp.com/article/10878772?ref=naver",
+          "publishedAt": "2026-09-19T22:31:00.000Z"
+        },
+        {
+          "headline": "타타·PSMC, 인도 최초 반도체 팹에 9100억 루피 대규모 투자",
+          "whatHappened": "타타일렉트로닉스가 대만 PSMC와 합작해 9,100억 루피를 투입하고 인도 최초의 상업용 웨이퍼 전공정 팹을 건설한다. 탈중국 공급망 재편에 대응하는 차원이다.",
+          "whyMatters": "글로벌 반도체 생산 거점이 다변화되면서 파운드리 공급망 지형이 변화하고 있다. 해외 진출 및 글로벌 반도체 생태계 변동을 자기소개서에 녹여내기 유용하다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026092001165765920c8c1c064d_1",
+          "publishedAt": "2026-09-19T21:56:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK온, 2분기 영업이익 8218억원 기록하며 흑자전환 성공",
+          "whatHappened": "SK온이 올해 2분기 영업이익 8218억 원을 기록하며 7개 분기 만에 흑자전환에 성공했다. 전기차 속도 조절 악재 속에서도 수익성을 대폭 개선했다.",
+          "whyMatters": "배터리 업황 악화 속에서 원가 절감과 수익성 방어 능력을 입증했다. 면접에서 캐즘 돌파를 위한 사업 운영 및 실적 반등 전략 사례로 활용할 수 있다.",
+          "link": "https://www.asiatime.co.kr/article/20260918500207",
+          "publishedAt": "2026-09-19T21:02:00.000Z"
+        },
+        {
+          "headline": "LG엔솔, 연 8000톤 탄산리튬 10년 장기 계약으로 공급망 강화",
+          "whatHappened": "LG에너지솔루션이 미국 스맥오버리튬과 10년간 연간 8000톤 규모의 탄산리튬 공급 계약을 체결했다. 아칸소산 물량으로 LFP 배터리 생산에 투입된다.",
+          "whyMatters": "미국의 탈중국 공급망 규제에 선제 대응하여 핵심 광물을 확보했다. 자기소개서에서 글로벌 공급망 안보 및 IRA 대응 역량을 강조할 때 유용하다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026091815430671786",
+          "publishedAt": "2026-09-19T06:43:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버 클립, 숏폼 기반 쇼핑 전환 매출 5.8배 성장",
+          "whatHappened": "네이버 숏폼 서비스 클립의 쇼핑 전환 매출이 5.8배 증가했다. 창작자가 상품을 알리고 수익을 공유하는 쇼핑커넥트 서비스가 성장을 이끌어낸 결과다.",
+          "whyMatters": "콘텐츠와 커머스를 결합해 신규 수익원을 창출한 성공 사례다. 네이버 지원 시 플랫폼 내 창작자 생태계와 커머스 시너지 전략의 예시로 활용 가능하다.",
+          "link": "https://www.mt.co.kr/tech/2026/09/20/2026091717141898264",
+          "publishedAt": "2026-09-19T21:00:00.000Z"
+        },
+        {
+          "headline": "인터넷은행 개인사업자 대출 8.3조원 달성… 1년 새 50% 급증",
+          "whatHappened": "상반기 인터넷전문은행의 개인사업자 대출 규모가 8조 3000억 원으로 전년 대비 50% 증가했다. 카카오뱅크 등은 담보대출 대환 등으로 영역을 넓혔다.",
+          "whyMatters": "개인 금융을 넘어 소상공인 금융 플랫폼으로의 확장성을 입증했다. 금융 플랫폼 취업 면접에서 여신 포트폴리오 다각화 및 신규 고객 확보 전략으로 제시하기 좋다.",
+          "link": "https://www.yna.co.kr/view/AKR20260919052300002?input=1195m",
+          "publishedAt": "2026-09-19T20:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데카드, 상반기 순이익 55.5% 증가하며 2조 원대 매각 추진",
+          "whatHappened": "롯데카드의 올해 상반기 연결 기준 순이익이 647억 원으로 전년 동기 대비 55.5% 증가했다.",
+          "whyMatters": "실적 개선은 몸값 2조 원 유지와 성공적인 인수합병에 핵심 요소다. 카드사 입사를 노리는 취준생은 M&A에 따른 지배구조 변화와 수익성 강화 전략을 면접 질문에 대비해야 한다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202609180178",
+          "publishedAt": "2026-09-19T23:02:00.000Z"
+        },
+        {
+          "headline": "SC제일은행, ELS 충당금 환입으로 2분기 순이익 230.5% 급증",
+          "whatHappened": "SC제일은행이 홍콩 ELS 과징금 경감 대비 충당금 중 1102억 원을 환입했다.",
+          "whyMatters": "일회성 환입과 자산관리 실적 호조가 은행 수익성에 미치는 영향이 확인됐다. 은행권 지원자는 충당금 회계 처리와 WM(자산관리) 비즈니스 모델의 중요성을 자소서에 활용할 수 있다.",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=447571",
+          "publishedAt": "2026-09-19T21:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브영, 상반기 매출 3조 돌파 및 점유율 역대 최고",
+          "whatHappened": "CJ올리브영이 올해 상반기 국내 뷰티 소매 시장 점유율 21.5%로 역대 최고를 기록했다. 상반기 매출은 3조 3349억 원으로 반기 기준 처음 3조 원을 돌파했다.",
+          "whyMatters": "뷰티 유통 플랫폼 독주 체제가 공고해졌음을 입증한 결과다. 면접 시 올리브영의 독점적 유통 파워와 옴니채널 마케팅 전략에 대한 이해도를 어필할 수 있다.",
+          "link": "https://www.imaeil.com/page/view/2026092007150109849",
+          "publishedAt": "2026-09-19T22:22:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽·LG생건, 13조 멕시코 시장 겨냥 중남미 공략",
+          "whatHappened": "아모레퍼시픽과 LG생활건강이 13조 원 규모의 중남미 최대 화장품 시장인 멕시코 K-박람회에 참가했다. 대표 브랜드를 앞세워 북미·유럽에 이어 시장을 다변화한다.",
+          "whyMatters": "중국 의존도를 낮추고 중남미 등 신흥 시장을 개척하려는 업계의 흐름을 보여준다. 자소서와 면접에서 글로벌 해외 진출 및 현지화 전략 아이디어를 제시하기 좋다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=107179",
+          "publishedAt": "2026-09-19T21:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "갤러리아 타임월드 매각 추진으로 대전 유통 지형 격변",
+          "whatHappened": "대전 갤러리아 타임월드 매각이 추진되며 롯데 인수 시 대전 백화점 시장이 신세계·롯데 양강 구도로 재편된다. 타임월드는 기존 목표 대비 매출 실적이 40% 수준에 불과했다.",
+          "whyMatters": "지방 거점 백화점 매각을 통한 유통 재편과 롯데·신세계 독과점 구도 형성이 주요 이슈다. 면접에서 지역별 유통망 개편과 대형 유통사의 거점 점포 전략을 설명할 때 활용할 수 있다.",
+          "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=415243",
+          "publishedAt": "2026-09-19T13:00:00.000Z"
+        },
+        {
+          "headline": "BGF리테일, 카자흐스탄 점포 70개 확대하며 중앙아 확장",
+          "whatHappened": "BGF리테일이 카자흐스탄 진출 2년 반 만에 편의점 CU를 70개점까지 늘리며 중앙아시아 전초기지를 구축했다. 현지 파트너와의 협력 모델을 통해 인접국 진출 기반도 함께 확보했다.",
+          "whyMatters": "국내 편의점 시장 포화 속에서 해외 신시장을 개척하는 글로벌 사업 확장 전략을 보여준다. 자소서와 면접에서 편의점사의 해외 진출 모델 및 신시장 침투 전략 분석에 유용한 사례다.",
+          "link": "https://www.huffingtonpost.kr/article/260648",
+          "publishedAt": "2026-09-19T22:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
