@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-21",
+  "generatedAt": "2026-09-20T23:07:50.716Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, HBM4·4E 생산량 2배 확대 추진",
+          "whatHappened": "삼성전자가 차세대 고대역폭메모리인 HBM4 및 HBM4E 생산량을 기존 대비 2배 늘리기로 했다. AI 에이전트 시장 개막에 맞춰 차세대 메모리 주도권을 잡기 위한 전략적 조치다.",
+          "whyMatters": "차세대 HBM 시장에서 기술 및 생산 우위를 점하기 위한 핵심 행보다. 면접에서 삼성전자의 반도체(DS) 부문 미래 경쟁력 확보 방안을 논할 때 핵심 사례로 활용 가능하다.",
+          "link": "https://www.yna.co.kr/view/AKR20260921009300011?input=1195m",
+          "publishedAt": "2026-09-20T23:00:00.000Z"
+        },
+        {
+          "headline": "D램 가격 18배 급등 및 내년 HBM 수요 62% 증가 전망",
+          "whatHappened": "D램 가격이 작년 3월 1.35달러에서 올해 8월 25달러로 18배 급등했다.",
+          "whyMatters": "메모리 업황의 강력한 반등과 HBM 시장 성장세를 입증하는 지표다. 반도체 기업 지원 시 업황 변화와 고부가가치 제품 중심의 실적 개선 흐름을 분석하는 데 유용하다.",
+          "link": "https://biz.sbs.co.kr/article_hub/20000335778?division=NAVER",
+          "publishedAt": "2026-09-20T22:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, AI 데이터센터 ESS 성장에 목표가 80만원 상향",
+          "whatHappened": "iM증권은 삼성SDI의 3분기 어닝 서프라이즈와 AI 데이터센터향 ESS 성장세를 반영해 목표주가를 기존 59만원에서 80만원으로 상향했다.",
+          "whyMatters": "전기차 둔화 속 ESS가 배터리사의 새로운 성장 동력으로 부상했음을 보여준다.",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645582416&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "publishedAt": "2026-09-20T22:54:00.000Z"
+        },
+        {
+          "headline": "상반기 글로벌 ESS 배터리 출하 71% 급증…LG엔솔 파우치 확대",
+          "whatHappened": "상반기 글로벌 ESS 배터리 출하가 71% 급증해 각형 비중이 94%에 달했다.",
+          "whyMatters": "ESS 시장 주류가 각형임에도 LG엔솔이 파우치 기술력으로 북미 시장을 개척하는 흐름을 보여준다.",
+          "link": "https://www.yna.co.kr/view/AKR20260918181100003?input=1195m",
+          "publishedAt": "2026-09-20T21:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, AI와 투자 사업으로 인적분할 결정",
+          "whatHappened": "카카오는 카카오AI와 카카오X로 인적분할을 추진하며 2030년까지 카카오AI 매출 6조 원, 카카오X 주요 사업 매출 10조 원 이상을 목표로 제시했다.",
+          "whyMatters": "주가 재평가와 AI 사업 수익화 검증이 핵심 과제로 떠올랐다. 면접 시 플랫폼 기업의 인적분할 목적과 AI 전담 조직 개편이 사업 전문성에 미치는 영향을 분석하는 데 활용할 수 있…",
+          "link": "https://www.etoday.co.kr/news/view/2627703",
+          "publishedAt": "2026-09-20T23:02:00.000Z"
+        },
+        {
+          "headline": "네이버, 1분기 결제액 24조원 달성하며 AI 연계 강화",
+          "whatHappened": "네이버는 올해 1분기 Npay 결제액 24조 2000억 원을 기록하며 검색, 커머스, 결제 인프라를 연결하는 전략을 강조했다.",
+          "whyMatters": "단순 결제를 넘어 AI 기술을 플랫폼 내 커머스 흐름에 이식하는 생태계 경쟁이다.",
+          "link": "https://www.datasom.co.kr/news/articleView.html?idxno=210018",
+          "publishedAt": "2026-09-20T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "OK저축은행 순익 넘어선 4000억 배당 단행",
+          "whatHappened": "OK저축은행은 올 상반기 순이익 2,291억 원보다 1,709억 원 많은 4,000억 원의 현금배당을 시행했다. 과도한 배당으로 인해 자본이 2,428억 원 줄어들었다.",
+          "whyMatters": "과도한 배당으로 인한 건전성 악화는 금융사의 자본 적정성 관리 중요성을 보여준다. 면접 시 저축은행의 리스크 관리 및 자본 건전성 강화 대책을 논할 때 활용하기 좋다.",
+          "link": "https://dealsite.co.kr/articles/169163",
+          "publishedAt": "2026-09-20T23:02:00.000Z"
+        },
+        {
+          "headline": "KB국민은행 인니 법인 상반기 순익 95% 급감",
+          "whatHappened": "KB국민은행의 인도네시아 자회사 KB뱅크의 올 상반기 순이익이 전년 대비 95% 급감했다. 순이자이익이 36% 넘게 증가했으나 최종 순이익은 큰 폭으로 떨어졌다.",
+          "whyMatters": "글로벌 진출 과정에서 해외 법인의 건전성 관리와 충당금 부담이 실적의 핵심 변수임을 보여준다. 시중은행 면접에서 글로벌 사업 리스크 관리 전략 답변으로 유용하다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=90469",
+          "publishedAt": "2026-09-20T22:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, 국내 수출 호조에 3분기 영업익 53% 증가 전망",
+          "whatHappened": "한국투자증권은 코스맥스가 국내 화장품 수출 호조에 힘입어 3분기 영업이익이 53% 증가할 것으로 전망했다.",
+          "whyMatters": "글로벌 K뷰티 인디브랜드 확산에 따른 OEM/ODM 수혜가 실적으로 증명됐다. 면접 시 글로벌 수출 다변화와 생산 파트너십의 중요성을 강조하는 소재로 활용 가능하다.",
+          "link": "https://www.fnnews.com/news/202609210747525270",
+          "publishedAt": "2026-09-20T23:00:00.000Z"
+        },
+        {
+          "headline": "K-뷰티 주요 25개사 상반기 합산 매출 14조 원 돌파",
+          "whatHappened": "K-뷰티 상장사 등 25개사의 올해 상반기 합산 매출이 14조 원을 돌파했다.",
+          "whyMatters": "대기업 간 글로벌 시장 성과에 따른 양극화 현상이 명확해지고 있다. 자소서 작성 시 북미·유럽 등 서구권 유통망 확장의 중요성과 기업별 시장 전략 차이를 비교 분석할 수 있다.",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202609201114343340777",
+          "publishedAt": "2026-09-20T21:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "마트·슈퍼, 퀵커머스에 사활…이마트 관련 매출 100% 급증",
+          "whatHappened": "대형마트와 슈퍼가 퀵커머스 배송에 집중하고 있다. 올해 상반기 이마트의 퀵커머스 매출은 100% 증가했고, 이마트 에브리데이는 52.2% 성장하며 실적 상승세를 이끌었다.",
+          "whyMatters": "오프라인 매장의 배송 거점화가 유통가의 핵심 경쟁력으로 떠올랐다. 지원자는 대형마트 및 SSM 지원 시 퀵커머스 물류 효율화와 서비스 차별화 방안을 면접 답변으로 활용할 수 있다.",
+          "link": "https://economist.co.kr/article/view/ecn202609160033",
+          "publishedAt": "2026-09-20T22:01:00.000Z"
+        },
+        {
+          "headline": "GS리테일, 우량 입지 중심 출점으로 매출 11조9574억원 달성",
+          "whatHappened": "편의점 업계가 우량 입지 중심으로 출점 전략을 전환했다. GS리테일의 지난해 매출은 전년 대비 3.3% 늘어난 11조9574억 원, 영업이익은 14.1% 증가한 2921억 원을 달…",
+          "whyMatters": "점포 수 경쟁보다 수익성 위주의 효율 경영이 강조되는 추세다. 영업관리 및 MD 직무 지원 시 점포당 매출 극대화와 내실 성장에 중점을 둔 지원 동기를 작성하는 데 유용하다.",
+          "link": "https://www.fntimes.com/html/view.php?ud=20260918223721481dd55077bc2_18",
+          "publishedAt": "2026-09-20T15:02:00.000Z"
+        }
+      ]
+    }
+  ]
+}
