@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-22",
+  "generatedAt": "2026-09-22T01:26:22.533Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한미반도체, AI 패키징 장비 FC 본더 75 첫 출하",
+          "whatHappened": "한미반도체가 AI 반도체용 2.5D 패키징 장비인 FC 본더 75의 첫 출하를 시작했다. 기존 TC 본더 중심에서 파운드리 및 OSAT 등으로 수요처를 확대한다.",
+          "whyMatters": "첨단 패키징 기술이 AI 반도체 성능의 핵심으로 떠오르고 있음을 보여준다. 면접에서 후공정 기술 트렌드 및 OSAT 생태계 확장 대응 전략을 설명할 수 있다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=674195",
+          "publishedAt": "2026-09-22T01:12:00.000Z"
+        },
+        {
+          "headline": "9월 반도체 수출 341억 달러로 전년 대비 259% 급증",
+          "whatHappened": "9월 1~20일 반도체 수출액이 341억 달러로 전년 동기 대비 259.4% 급증했다. 메모리 가격 상승 및 수요 호조가 국내 주요 반도체 기업 실적 전망을 끌어올렸다.",
+          "whyMatters": "메모리 반도체 업황의 강력한 회복세와 AI 반도체 랠리 지속을 증명한다. 자기소개서에서 글로벌 반도체 경기 사이클과 실적 모멘텀에 대해 논리적으로 제시할 수 있다.",
+          "link": "https://biz.sbs.co.kr/article_hub/20000336104?division=NAVER",
+          "publishedAt": "2026-09-22T01:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG엔솔, 엔비디아 AI 팩토리 BESS 파트너 선정",
+          "whatHappened": "LG에너지솔루션 BESS가 LG전자의 2.5㎿급 설비와 함께 엔비디아 AI 팩토리 규격을 충족했다.",
+          "whyMatters": "배터리 적용처가 전기차에서 AI 전력 인프라로 확장되는 계기다. 면접 시 전기차 캐즘 극복을 위한 ESS 사업 다각화 전략과 AI 생태계 연결성을 강조하는 카드로 활용할 수 있다.",
+          "link": "https://www.seoultimes.news/news/article.html?no=2000100158",
+          "publishedAt": "2026-09-22T01:09:00.000Z"
+        },
+        {
+          "headline": "정부·배터리 업계, K-배터리에 8.4조원 투입",
+          "whatHappened": "정부와 배터리 업계가 8.4조 원 투입 로드맵을 발표했다. R&D 4000억 원을 신설해 중국 공세에 대응하고 나트륨·전고체 배터리 기술을 집중 육성한다.",
+          "whyMatters": "글로벌 배터리 주도권을 다투는 기술 패권 경쟁 대응책이다. 면접 시 차세대 전고체·나트륨 배터리의 기술적 특징과 국내 기업의 R&D 전략을 연결지어 답변하기에 유용하다.",
+          "link": "https://biz.heraldcorp.com/article/10881667?ref=naver",
+          "publishedAt": "2026-09-22T01:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, AI 에너지 관리로 데이터센터 냉방비 23% 절감",
+          "whatHappened": "카카오는 안산 데이터센터에 AI 기반 관리를 적용해 지난해 냉방 전력비를 23% 절감했다. 이를 통해 온실가스 4,753tCO₂eq를 감축하며 운영 효율성을 증대시켰다.",
+          "whyMatters": "AI 데이터센터의 전력난 속에서 친환경 인프라 기술 경쟁력을 증명한 사례다. 면접에서 기술을 활용한 ESG 경영 및 비용 절감 방안으로 제시하기 적합하다.",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2118515",
+          "publishedAt": "2026-09-22T01:12:00.000Z"
+        },
+        {
+          "headline": "KT, '모두의 AI' 컨소시엄 출범… 10월 베타서비스 출시",
+          "whatHappened": "KT가 국내 AI 기업들과 컨소시엄을 구축해 오는 10월 국민 체감형 AI 베타서비스를 출시한다. 기업 간 협력으로 AI 모델과 인프라를 통합 관리하는 체계를 마련한다.",
+          "whyMatters": "빅테크에 맞서 국내 AI 생태계 연합으로 산업 주도권을 확보하려는 시도다. 지원자는 면접 시 플랫폼 기업의 AI 생태계 확장 및 협력 전략으로 활용할 수 있다.",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=447770",
+          "publishedAt": "2026-09-22T01:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "거래대금 증가로 미래에셋증권 등 증권사 실적·주가 상승",
+          "whatHappened": "코스피 상승과 증시 거래대금 증가로 미래에셋증권 등 주요 증권사 주가가 급등했다. 특히 미래에셋증권은 올해 1분기 국내 증권사 최초로 분기 순이익 1조 원을 돌파했다.",
+          "whyMatters": "증시 활성화가 증권사의 브로커리지 및 IB 실적을 견인하는 구조를 보여준다. 금융권 취준생은 증권사의 수익 구조 다변화와 거래대금 변화에 따른 실적 변동성을 면접에서 활용할 수 있…",
+          "link": "https://www.sedaily.com/article/20093810?ref=naver",
+          "publishedAt": "2026-09-22T01:02:00.000Z"
+        },
+        {
+          "headline": "금융위, 온투업 개인 투자한도 5000만원으로 상향",
+          "whatHappened": "금융위원회가 온투업 개인 투자 한도를 기존 4000만 원에서 5000만 원으로 확대했다. 중저신용자 대출 실적이 우수한 업체는 자기자금 투자 한도를 20%에서 40%로 상향했다.",
+          "whyMatters": "핀테크 및 온투업권 자금 유입을 촉진해 중저신용 대출 공급이 확대될 전망이다. 금융권 면접 시 포용적 금융 정책과 핀테크 규제 완화 트렌드의 대표 사례로 언급하기 적합하다.",
+          "link": "https://www.dailian.co.kr/news/view/1693386/?sc=Naver",
+          "publishedAt": "2026-09-22T01:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "파마리서치 리쥬란, 상반기 화장품 수출 704억 기록하며 K뷰티 확장",
+          "whatHappened": "파마리서치는 올해 상반기 화장품 매출로 내수 319억 원, 수출 704억 원을 달성했다. 기존 주력인 스킨부스터 사업의 성장에 더해 화장품 수출을 대폭 늘리며 외형을 키우고 있다.",
+          "whyMatters": "미용 의료기기와 화장품 간 시너지를 통한 해외 시장 공략 성과를 입증한다. 취업준비생은 면접 시 바이오-뷰티 융합 및 글로벌 매출 다변화 전략의 핵심 사례로 제시할 수 있다.",
+          "link": "https://www.sedaily.com/article/20093824?ref=naver",
+          "publishedAt": "2026-09-22T01:18:00.000Z"
+        },
+        {
+          "headline": "에이피알, 북미·유럽 시장 성장과 뷰티테크 기기로 실적 확대 가속",
+          "whatHappened": "에이피알은 북미와 유럽 시장을 중심으로 화장품과 메디큐브, AGE-R 등 홈 뷰티 기기 사업을 강화하며 가파른 성장세를 이어가고 있다. 향후 미용 의료 영역까지 진출을 모색한다.",
+          "whyMatters": "뷰티와 IT를 결합한 뷰티테크 트렌드의 성장을 보여주는 대표적 사례다. 지원자는 자기소개서나 면접에서 글로벌 디바이스 시장 진출과 기술 융합 사업 모델 분석에 활용할 수 있다.",
+          "link": "https://news.bizwatch.co.kr/article/market/2026/09/22/0006",
+          "publishedAt": "2026-09-22T01:13:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브네트웍스, 기프트카드 B2B 확대로 취급고 33% 증가",
+          "whatHappened": "CJ올리브네트웍스의 올해 상반기 기프트카드 취급고가 전년 대비 33% 증가했다.",
+          "whyMatters": "외부 채널 제휴 및 B2B 리워드 시장 확장이 플랫폼 실적을 이끄는 핵심 동력임을 보여준다.",
+          "link": "https://www.koreaittimes.com/news/articleView.html?idxno=157407",
+          "publishedAt": "2026-09-22T01:20:00.000Z"
+        },
+        {
+          "headline": "삼성물산 비이커, 영국 브랜드 마가렛 호웰 독점 유통",
+          "whatHappened": "삼성물산 패션의 편집숍 비이커가 영국 마가렛 호웰과 독점 유통 계약을 체결했다.",
+          "whyMatters": "편집숍 검증 후 독점 수입으로 넓히는 패션 유통의 성숙된 포트폴리오 전략을 보여준다.",
+          "link": "https://www.g-enews.com/view.php?ud=20260922094424632056c162803_1",
+          "publishedAt": "2026-09-22T00:50:00.000Z"
+        }
+      ]
+    }
+  ]
+}
