@@ -1,0 +1,108 @@
+{
+  "date": "2026-09-24",
+  "generatedAt": "2026-09-24T01:01:34.019Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "TSMC, 내년 1월 파운드리 웨이퍼 가격 3~6% 인상",
+          "whatHappened": "세계 1위 파운드리 TSMC가 AI 수요 증가를 반영해 내년 1월 웨이퍼 가격을 3~6% 인상한다. 이는 글로벌 팹리스 기업들의 제조 비용 상승으로 이어진다.",
+          "whyMatters": "파운드리 1위 기업의 강력한 가격 결정력을 보여준다. 면접에서 파운드리 시장 구도 및 삼성전자 파운드리 사업부의 가격 경쟁률 확보 전략을 설명할 때 유용하다.",
+          "link": "https://zdnet.co.kr/view/?no=20260924070304",
+          "publishedAt": "2026-09-24T00:21:00.000Z"
+        },
+        {
+          "headline": "모빌린트, 2세대 칩 양산 지연으로 매출 목표 50% 하향",
+          "whatHappened": "온디바이스 AI 반도체 팹리스 모빌린트가 2세대 칩 양산 시점을 6개월 연기했다. 이에 따라 올해 매출 목표액을 300억 원에서 150억 원으로 하향 조정했다.",
+          "whyMatters": "반도체 팹리스의 양산 지연이 매출에 미치는 타격을 보여준다. 자기소개서나 면접에서 파운드리 협력 및 수율 관리의 중요성을 논할 때 활용하기 좋은 사례다.",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=62731",
+          "publishedAt": "2026-09-24T00:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "포스코퓨처엠, SK온과 1.1조 원 규모 LFP 양극재 공급 계약",
+          "whatHappened": "포스코퓨처엠이 SK온과 2027년부터 2029년까지 1조 1,000억 원 규모의 LFP 양극재 공급 계약을 체결했다.",
+          "whyMatters": "삼원계 중심에서 중저가 LFP 포트폴리오로 다변화했다는 점에서 의미가 크다. 면접 시 소재사의 제품 다변화 전략과 공급망 다각화 성공 사례로 활용하기 적합하다.",
+          "link": "https://www.yeongnam.com/web/view.php?key=20260923020540538",
+          "publishedAt": "2026-09-23T12:56:00.000Z"
+        },
+        {
+          "headline": "정부 ESS 중앙계약시장 1.18GW 확대에 배터리 3사 수주 경쟁",
+          "whatHappened": "기후에너지환경부가 2026년 ESS 중앙계약시장을 1.18GW 규모로 열며 이전 입찰 대비 사업 규모를 2배 이상 키웠다.",
+          "whyMatters": "전기차 수요 둔화 속에서 ESS가 배터리 업계의 핵심 수익원으로 부상하고 있음을 보여준다. 지원자는 면접 시 차세대 ESS 시장 공략 방안에 대한 이해도를 어필할 수 있다.",
+          "link": "https://www.kmib.co.kr/article/view.asp?arcid=9000017033&cp=nv",
+          "publishedAt": "2026-09-23T15:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오 김범수, SM 시세조종 혐의 항소심서 징역 15년 구형",
+          "whatHappened": "검찰이 SM엔터 시세조종 의혹을 받는 카카오 김범수 창업자에게 징역 15년을 구형했다.",
+          "whyMatters": "기업 거버넌스 리스크가 플랫폼의 미래 신사업 추진 및 투자에 미치는 파급력을 보여준다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=867987",
+          "publishedAt": "2026-09-23T23:14:00.000Z"
+        },
+        {
+          "headline": "SKT·카카오·KT 컨소시엄, 정부 '모두의 AI' 사업 최종 선정",
+          "whatHappened": "SKT·카카오·KT 컨소시엄이 과기정통부의 전 국민 AI 서비스 보편적 활용 지원 사업 수행기관으로 최종 선정됐다.",
+          "whyMatters": "대형 플랫폼사들이 AI 에이전트 중심의 실질적 서비스 경쟁에 본격 돌입했음을 보여준다.",
+          "link": "https://zdnet.co.kr/view/?no=20260923154625",
+          "publishedAt": "2026-09-23T23:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국씨티은행, 상반기 순이익 3,196억원 역대 최대",
+          "whatHappened": "한국씨티은행의 올 상반기 당기순이익이 전년 대비 75% 늘어난 3,196억 원을 기록했다. 2분기 비이자수익만 2,571억 원에 달하며 실적 성장을 이끌었다.",
+          "whyMatters": "이자이익 중심에서 비이자 수익 구조로 전환하는 은행권의 포트폴리오 다각화 성과다. 금융권 취업 시 자산관리 및 비이자 사업 역량의 중요성을 입증하는 사례다.",
+          "link": "https://www.fntimes.com/html/view.php?ud=2026092312241080675e6e69892f_18",
+          "publishedAt": "2026-09-23T22:02:00.000Z"
+        },
+        {
+          "headline": "신한금융, 원화국제결제망 참여로 글로벌 투자 확장",
+          "whatHappened": "신한은행이 한국은행의 24시간 원화국제결제망 시범은행에 참여하며 외국인 투자 유치에 나섰다. 신한금융의 그룹 순이익 중 글로벌 비중은 13.7%를 차지했다.",
+          "whyMatters": "금융그룹의 신성장 동력인 글로벌 사업과 자산관리 협력 체계를 잘 보여준다. 면접에서 금융사의 해외 진출 및 외국인 고객 확보 전략 관련 질문에 활용하기 좋다.",
+          "link": "http://sateconomy.co.kr/news/view/1065568743987291",
+          "publishedAt": "2026-09-23T23:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
