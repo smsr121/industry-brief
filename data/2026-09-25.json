@@ -1,0 +1,138 @@
+{
+  "date": "2026-09-25",
+  "generatedAt": "2026-09-25T01:06:04.292Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 미스트랄 AI 투자 및 공정 AI 공동 개발",
+          "whatHappened": "삼성전자가 미스트랄 AI의 시리즈 D 투자를 주도하며 파트너십을 맺었다. 반도체 공정에 특화된 자체 AI 모델을 공동 개발해 제조 수율과 생산 효율을 높일 계획이다.",
+          "whyMatters": "AI를 반도체 제조 공정에 접목하는 첨단 공정 혁신 사례다. 면접 및 자기소개서에서 반도체 수율 개선 및 AI 융합 기술에 대한 이해도를 보여주기 좋은 소재다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=90729",
+          "publishedAt": "2026-09-25T00:42:00.000Z"
+        },
+        {
+          "headline": "삼성전기, AI 서버 수요 급증에 고부가 MLCC 확대",
+          "whatHappened": "AI 서버 가속기의 전력 소비 증가로 고용량·고신뢰성 MLCC 수요가 급증했다. 삼성전기는 GPU 및 HBM 시장 성장에 발맞춰 고부가 MLCC 공급을 확대하고 있다.",
+          "whyMatters": "AI 특수가 반도체에서 적층세라믹캐패시터 등 전자부품 전반으로 확산됨을 보여준다. 전자부품 업계 수혜 구조를 파악해 부품사 면접 준비에 효과적으로 활용할 수 있다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026092313310699525",
+          "publishedAt": "2026-09-25T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "포스코퓨처엠, SK온과 1조 원대 LFP 양극재 공급 계약 체결",
+          "whatHappened": "포스코퓨처엠이 SK온과 1조 원 규모의 LFP 양극재 공급 계약을 체결했다. 이로써 기존 LG에너지솔루션과 삼성SDI에 이어 SK온까지 국내 배터리 3사 모두를 고객사로 확보하게…",
+          "whyMatters": "특정 고객사 의존도를 낮추고 양극재 공급처를 다변화했다는 점에서 의미가 크다. 면접 준비 시 배터리 소재 기업의 고객 포트폴리오 다각화 및 ESS 시장 대응 사례로 활용하기 좋다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=490173",
+          "publishedAt": "2026-09-24T05:28:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 엔비디아 AI 팩토리 인프라 파트너사 선정",
+          "whatHappened": "LG에너지솔루션이 엔비디아의 AI 팩토리 인프라 프로그램인 DSX 레디 파트너사로 선정됐다.",
+          "whyMatters": "전기차 수요 둔화를 극복하고 급성장하는 AI 데이터센터 ESS 시장을 선점하는 계기다.",
+          "link": "http://www.econonews.co.kr/news/articleView.html?idxno=444827",
+          "publishedAt": "2026-09-24T05:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 카카오AI와 카카오X로 인적분할 추진",
+          "whatHappened": "카카오가 카카오톡·AI 전담 신설법인 카카오AI와 존속법인 카카오X로 인적분할을 추진한다. 국민 메신저 플랫폼에 AI 기술을 직접 결합해 서비스 경쟁력을 높이려는 전략이다.",
+          "whyMatters": "IT 플랫폼 기업이 AI 중심으로 구조를 재편하는 대표 사례다. 지원 시 플랫폼의 AI 서비스 상용화 전략과 조직 효율화 방안을 분석하는 면접 자료로 활용하기 좋다.",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436459",
+          "publishedAt": "2026-09-25T00:02:00.000Z"
+        },
+        {
+          "headline": "쿠팡, GS25와 실물 기프트카드 출시하며 영토 확장",
+          "whatHappened": "쿠팡이 전국 GS25 편의점에서 신용카드 결제가 가능한 실물 기프트카드를 선보인다. 기존 온라인 배달 및 e커머스 지배력을 오프라인 유통 접점으로 연계하는 옴니채널 확장 전략이다.",
+          "whyMatters": "온라인 플랫폼이 오프라인 거점을 확보하며 결제 및 고객 접점을 다변화하는 흐름을 보여준다. 커머스 기업 면접에서 옴니채널 연계와 고객 확보 전략에 대한 답변으로 활용할 수 있다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=320052",
+          "publishedAt": "2026-09-25T00:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "현대차증권 등 증권사 상반기 순익 263% 증가 후 하락 우려",
+          "whatHappened": "국내 증권사들은 상반기 주가 상승에 힘입어 순이익이 전년 대비 263% 증가하는 최대 실적을 냈다. 다만 하반기에는 금리 인상과 거래대금 급감으로 실적이 악화될 전망이다.",
+          "whyMatters": "주식 시장 변동성에 따른 증권사 수익 구조의 한계를 보여준다. 면접 시 리테일 수수료 의존도를 낮추고 자산관리 및 IB 사업을 강화하는 전략을 제시할 수 있다.",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=550541",
+          "publishedAt": "2026-09-25T00:46:00.000Z"
+        },
+        {
+          "headline": "카카오페이손보 등 미니보험 61% 급증하며 새 수익원 부상",
+          "whatHappened": "2024년 골프 미니보험 신계약 건수가 5만 5083건으로 전년 대비 61.4% 증가했다. 단순 미끼 상품을 넘어 보험사의 실적과 신규 고객 확보를 이끄는 핵심으로 부상했다.",
+          "whyMatters": "디지털 기술 기반의 틈새시장 공략 전략과 실적 개선 효과를 입증한다. 자소서 작성 시 생활밀착형 상품 개발 및 디지털 고객 접점 확대 아이디어로 활용하기 좋다.",
+          "link": "https://www.topdaily.kr/articles/112095",
+          "publishedAt": "2026-09-24T23:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, 업계 최초 '2억달러 수출의 탑' 수상",
+          "whatHappened": "코스맥스는 10년 만에 매출 4.5배, 수출 3배 성장을 이루며 2024년 화장품 ODM 업계 최초로 '2억달러 수출의 탑'을 수상했다.",
+          "whyMatters": "글로벌 화장품 시장 내 한국 ODM 기업의 기술 및 제조 경쟁력을 입증한 사례다.",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=64881",
+          "publishedAt": "2026-09-25T00:46:00.000Z"
+        },
+        {
+          "headline": "CJ올리브영, 국내 뷰티 시장 점유율 20% 돌파",
+          "whatHappened": "CJ올리브영의 상반기 국내 소매형 카테고리 취급고가 2조 9433억 원을 기록하며 시장 점유율 21.5%를 달성했다. 외국인 관광객과 온라인 수요 증가가 독주 성장을 견인했다.",
+          "whyMatters": "뷰티 유통 시장 내 독주 체제를 구축했으나 수익성 개선이 과제로 떠올랐다. 취준생은 뷰티 플랫폼의 옴니채널 경쟁력과 글로벌 고객 유치를 위한 유통 전략 분석에 활용할 수 있다.",
+          "link": "https://www.peoplewatch.co.kr/article/view/ppw202609210015",
+          "publishedAt": "2026-09-24T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 상반기 별도 매출 8조 5033억원 기록하며 실적 반등을 이뤘다.",
+          "whatHappened": "이마트의 올해 상반기 별도 매출은 전년 동기 대비 3.3% 증가한 8조 5033억원을 기록했다. 영업이익도 기존 1489억원 수준에서 개선세를 나타내며 본업 경쟁력을 입증했다.",
+          "whyMatters": "오프라인 본업 중심의 체질 개선이 실제 수익성 회복으로 이어짐을 보여준다. 유통업계 면접에서 이마트의 본업 강화 전략과 수익성 구조 개편 사례로 언급하기 적합하다.",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1725540",
+          "publishedAt": "2026-09-24T21:02:00.000Z"
+        },
+        {
+          "headline": "롯데, 추석 앞두고 1만 2천여 파트너사에 9495억 대금을 조기 지급했다.",
+          "whatHappened": "롯데는 27개 계열사를 통해 1만 2000여개 파트너사에 9495억원의 납품 대금을 평균 8일 앞당겨 지급한다. 이는 명절을 앞두고 내수 활성화와 상생을 도모하기 위한 조치다.",
+          "whyMatters": "대기업 유통사의 동반성장 정책과 공급망 ESG 관리 실행력을 보여주는 사례다. 자소서나 면접에서 유통 생태계 내 협력사 상생 방안을 논할 때 구체적 예시로 활용 가능하다.",
+          "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=522931",
+          "publishedAt": "2026-09-25T00:32:00.000Z"
+        }
+      ]
+    }
+  ]
+}
