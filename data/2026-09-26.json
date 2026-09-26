@@ -1,0 +1,123 @@
+{
+  "date": "2026-09-26",
+  "generatedAt": "2026-09-26T01:06:55.516Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스 솔리다임, 기업가치 204조원 규모 美 상장 추진",
+          "whatHappened": "SK하이닉스 자회사 솔리다임이 기업가치 최대 1500억 달러(약 204조 원) 규모로 내년 미국 상장을 추진한다.",
+          "whyMatters": "이번 상장은 SK하이닉스의 낸드 사업 경쟁력 강화와 재무적 유동성 확보에 크게 기여한다.",
+          "link": "https://www.newsis.com/view/NISX20260926_0003803649",
+          "publishedAt": "2026-09-26T00:51:00.000Z"
+        },
+        {
+          "headline": "천안·아산 반도체 소부장 특화단지 지정…4100억 투입",
+          "whatHappened": "충남도와 천안·아산 7개 산단이 반도체 소부장 특화단지로 지정되어 총 4,100억 원의 예산이 투입된다. 이번 사업은 삼성전자의 56조 원 규모 투자 등과 연계해 추진된다.",
+          "whyMatters": "중부권 후공정(패키징) 핵심 거점으로 육성되며 반도체 생태계 전반의 공급망이 강화된다. 삼성전자 및 소부장 기업 지원 시 후공정 기술과 지역 클러스터 연계 역량을 강조할 수 있다.",
+          "link": "https://www.seoul.co.kr/news/economy/2026/09/21/20260921500381?wlog_tag3=naver",
+          "publishedAt": "2026-09-26T01:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "배터리 3사 흑자 전환 중 삼성SDI만 보조금 없이 본업 흑자",
+          "whatHappened": "국내 배터리 3사가 영업흑자를 냈으나 보조금과 보상금을 제외하면 삼성SDI만 유일하게 본업 흑자를 기록했다. 이는 7개 분기 만의 동반 흑자 속에서 삼성SDI의 차별화된 실적이다.",
+          "whyMatters": "전기차 캐즘 속에서 보수적인 투자와 ESS 중심 수익성 확보 전략의 중요성을 보여준다. 면접 시 단순 외형 확장보다 내실 경영과 수익성 중심 포트폴리오 전략을 강조할 수 있다.",
+          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=363737",
+          "publishedAt": "2026-09-25T07:08:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 연내 북미 ESS 생산능력 50GWh 확대 추진",
+          "whatHappened": "LG에너지솔루션이 연말까지 북미 ESS 생산능력을 50GWh 이상으로 늘린다. 이를 위해 신규 공장 신설 대신 기존 전기차 배터리 생산라인의 ESS 전환 작업을 연내 마무리한다.",
+          "whyMatters": "전기차 수요 둔화에 대응해 라인 전환으로 유연성과 수익성을 높이는 사업 전략이다. 면접 시 시장 변화에 따른 공정 유연화와 ESS 시장 대응 역량을 지원 동기로 제시하기 좋다.",
+          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=363738",
+          "publishedAt": "2026-09-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오뱅크, 사업자대출 확장 속 연체율 0.51%로 건전성 개선",
+          "whatHappened": "카카오뱅크의 개인사업자대출 중 담보·보증 비중이 69%를 기록했고 연체율은 0.51%로 전년 대비 0.01%p 개선됐다. 인터넷은행들은 대출 포트폴리오를 점차 다변화하는 추세다.",
+          "whyMatters": "포트폴리오 다변화와 건전성 관리를 동시에 입증한 사례다. IT·핀테크 지원자는 건전성 기반의 대출 상품 기획 및 데이터 활용 전략을 면접 답변으로 활용할 수 있다.",
+          "link": "https://www.viva100.com/article/20260908500954",
+          "publishedAt": "2026-09-26T00:02:00.000Z"
+        },
+        {
+          "headline": "SKT·카카오·KT, 정부 '모두의 AI' 사업으로 플랫폼 접점 확충",
+          "whatHappened": "정부의 '모두의 AI' 사업에 선정된 SKT·카카오·KT 컨소시엄이 AI 서비스 전략을 구체화했다.",
+          "whyMatters": "기존 메신저와 통신 인프라를 활용해 AI 대중화를 선점하려는 전략이다. 플랫폼 지원자는 독자적 주요 채널과 AI를 결합하는 서비스 기획 관점을 면접에서 강조할 수 있다.",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=423861",
+          "publishedAt": "2026-09-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "상반기 호실적 기록한 증권가, 하반기 8곳 이상 신입 채용",
+          "whatHappened": "주요 증권사들이 상반기 주식 거래 증가로 호실적을 올리며 하반기 8곳 이상에서 신입 공채를 진행한다.",
+          "whyMatters": "증권사의 실적 호조가 신입 채용 확대로 연결되어 취준생에게 기회가 넓어졌다. 자소서와 면접에서 브로커리지 수익 구조 및 증시 모멘텀 분석 능력을 제시하면 채용 경쟁력을 높일 수 있…",
+          "link": "https://biz.sbs.co.kr/article_hub/20000336755?division=NAVER",
+          "publishedAt": "2026-09-26T00:44:00.000Z"
+        },
+        {
+          "headline": "은행권 기업대출 연체율 10년 만에 최고, 건전성 관리 부담",
+          "whatHappened": "은행권 기업대출 연체율이 10년 만에 최고치를 기록하며 당기순이익 감소와 자본비율 하락 압력이 커졌다.",
+          "whyMatters": "대출 확대 정책이 은행 자산건전성에 미치는 영향과 리스크 관리의 중요성을 보여준다.",
+          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1408745",
+          "publishedAt": "2026-09-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트 추석 선물 매출 중 주류 비중 9.2%로 상승",
+          "whatHappened": "이마트 분석 결과 추석 선물 중 주류 매출 비중이 6.2%에서 9.2%로 상승하며 4위를 기록했다. 특히 양주 선물세트 매출은 전년 대비 22.2% 증가했다.",
+          "whyMatters": "명절 선물 트렌드가 실용품에서 개인 취향 중심으로 변화하고 있다. 면접 시 유통사의 고단가·특화 상품 기획 및 타깃 마케팅 전략에 활용할 수 있다.",
+          "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=366113",
+          "publishedAt": "2026-09-26T00:50:00.000Z"
+        },
+        {
+          "headline": "편의점 업계, AI 도입과 앱 활성화로 경쟁력 강화",
+          "whatHappened": "편의점 출점 경쟁 둔화 속에 우리동네GS MAU가 284만 명에서 469.5만 명으로 두 배 늘었다. 이에 업계는 AI를 상품 개발과 판매에 적극 도입하고 있다.",
+          "whyMatters": "앱 기반 고객 확보와 AI 데이터 활용이 핵심 경쟁력으로 떠올랐다. 유통업계 취업 준비 시 리테일테크 기반의 O4O 전략 및 디지털 전환 사례로 활용 가능하다.",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=638557",
+          "publishedAt": "2026-09-25T04:30:00.000Z"
+        }
+      ]
+    }
+  ]
+}
