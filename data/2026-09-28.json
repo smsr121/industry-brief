@@ -1,0 +1,78 @@
+{
+  "date": "2026-09-28",
+  "generatedAt": "2026-09-28T01:21:51.683Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성·SK 총수, 엔비디아와 AI 반도체 삼각동맹 강화",
+          "whatHappened": "삼성전자 이재용 회장과 SK 최태원 회장이 뉴욕에서 엔비디아 젠슨 황 CEO와 만났다. 3개 기업은 AI 반도체 공급망과 메모리 분야 협력을 구체화했다.",
+          "whyMatters": "AI 생태계 내 국내 반도체 기업의 핵심 입지를 증명한다. 면접 시 글로벌 AI 반도체 공급망 개편과 기업 간 파트너십 전략을 분석하는 데 중요한 자료다.",
+          "link": "https://www.smartbizn.com/news/articleView.html?idxno=154908",
+          "publishedAt": "2026-09-28T01:12:00.000Z"
+        },
+        {
+          "headline": "삼성전자·SK하이닉스, 배당과 자사주 소각으로 주주가치 제고",
+          "whatHappened": "반도체 호황 속에 삼성전자는 3분기 약 30조원의 현금배당을 제시했다. SK하이닉스는 40조원 규모의 자사주 매입 및 소각을 결정해 주당 가치를 끌어올렸다.",
+          "whyMatters": "호황기 대규모 이익을 활용하는 두 기업의 재무 및 주주환원 전략 차이를 보여준다. 면접에서 반도체 기업의 수익 구조와 주주가치 제고 정책을 비교할 때 유용하다.",
+          "link": "https://www.businessplus.kr/news/articleView.html?idxno=117358",
+          "publishedAt": "2026-09-28T01:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, LFP 배터리 ESS 'SBB 2.0' 글로벌 화재 안전 인증 획득",
+          "whatHappened": "삼성SDI의 ESS 솔루션 'SBB 2.0'이 글로벌 인증기관 UL 솔루션즈의 대형 화재 테스트를 통과했다. AI 데이터센터 증가로 전력망 안전성이 중요해진 환경이 배경이다.",
+          "whyMatters": "안전성이 검증된 LFP ESS 제품으로 글로벌 수주 경쟁에서 유리한 고지를 선점했다. 면접 시 배터리 안전 기술 및 ESS 시장 대응 전략의 핵심 사례로 제시하기 적합하다.",
+          "link": "https://www.etnews.com/20260928000128",
+          "publishedAt": "2026-09-28T01:12:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 북미 ESS 생산능력 2028년 50GWh로 확대 추진",
+          "whatHappened": "삼성SDI가 북미 ESS 수요에 맞춰 2028년까지 생산능력을 50GWh로 확대한다.",
+          "whyMatters": "북미 친환경 전력 시장 성장에 맞춰 캐파를 선제적으로 확대해 시장 지배력을 강화하고 있다. 자소서 작성 시 글로벌 ESS 캐파 확장과 영업 전략을 연계해 활용할 수 있다.",
+          "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=81367",
+          "publishedAt": "2026-09-28T00:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
