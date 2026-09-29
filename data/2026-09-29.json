@@ -1,0 +1,78 @@
+{
+  "date": "2026-09-29",
+  "generatedAt": "2026-09-29T02:27:29.199Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성 6개사, 美 AI 인프라 기업 헬릭스에 10억달러 투자",
+          "whatHappened": "삼성전자 등 그룹 6개 계열사가 미국 AI 인프라 기업 헬릭스에 10억 달러를 투자했다. 삼성전자는 최첨단 반도체와 데이터센터 냉각 솔루션을 공급하며 사업 외연을 확장한다.",
+          "whyMatters": "반도체 단품 공급을 넘어 데이터센터 전반으로 경쟁력을 늘리는 행보다. 면접 시 단순 칩 제조를 넘어 AI 인프라 종합 솔루션 기업으로의 도약 전략을 강조할 수 있다.",
+          "link": "https://www.mk.co.kr/article/12163527",
+          "publishedAt": "2026-09-29T02:20:00.000Z"
+        },
+        {
+          "headline": "한미반도체, UTAC 태국 법인에 79억 원 규모 반도체 장비 공급",
+          "whatHappened": "한미반도체가 OSAT 업체인 UTAC 태국 법인과 79억 원 규모의 반도체 장비 공급 계약을 체결했다. 이번 장비는 차량용 및 산업용 반도체 패키징 공정에 활용될 예정이다.",
+          "whyMatters": "후공정(OSAT) 시장 내 장비 경쟁력을 입증하며 글로벌 고객사를 다변화했다. 면접 시 반도체 패키징 장비 기술력과 해외 매출처 다변화 성과를 분석용 사례로 활용 가능하다.",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=448142",
+          "publishedAt": "2026-09-29T02:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI·LG엔솔·SK온, 1180MW 규모 ESS 수주전 돌입",
+          "whatHappened": "정부가 1,180MW 규모의 3차 ESS 중앙계약시장 입찰을 시작했다. 이는 1·2차 합산보다 큰 역대 최대 규모로, LG에너지솔루션·삼성SDI·SK온 등 배터리 3사가 수주 경쟁…",
+          "whyMatters": "국내 ESS 시장 확대로 전기차 캐즘을 극복할 전력망 사업 역량이 핵심 변수로 떠올랐다. 자소서나 면접에서 ESS 시장 확대 대응 전략 및 가격 경쟁력 요소로 활용할 수 있다.",
+          "link": "https://news.tf.co.kr/read/economy/2370626.htm",
+          "publishedAt": "2026-09-29T01:54:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, AI 데이터센터용 원통형 LFP 배터리 최초 공개",
+          "whatHappened": "삼성SDI가 DCWA 2026에서 AI 데이터센터를 겨냥한 원통형 LFP 배터리를 최초 공개했다. 무정전 전원장치와 배터리 백업 유닛 등 관련 전력 솔루션 라인업도 함께 선보였다.",
+          "whyMatters": "급증하는 AI 인프라 전력 수요에 대응해 고부가가치 배터리 응용처를 다변화하는 계기다. 면접 시 차세대 LFP 제품군 및 데이터센터 전력 솔루션 확장 전략으로 제시하기 좋다.",
+          "link": "http://www.kdfnews.com/news/articleView.html?idxno=188581",
+          "publishedAt": "2026-09-29T02:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
