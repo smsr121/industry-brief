@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-01",
+  "generatedAt": "2026-10-01T01:45:26.440Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "정부, 삼성·SK 팹 증설 관련 7.9조 원 투자 지원",
+          "whatHappened": "정부가 삼성전자와 SK하이닉스 등의 팹 증설을 돕기 위해 7.9조 원 규모의 투자 규제를 푼다.",
+          "whyMatters": "설비 적기 투자를 통한 반도체 생산 경쟁력 강화가 기대된다. 면접 시 정부 정책 지원에 따른 기업의 설비 투자 속도 향상과 생산 효율화 전략을 연계해 설명하기 좋은 주제다.",
+          "link": "http://sateconomy.co.kr/news/view/1065576700875748",
+          "publishedAt": "2026-10-01T01:34:00.000Z"
+        },
+        {
+          "headline": "이재용 삼성 회장, ASML 등 반도체 파트너 CEO 연쇄 회동",
+          "whatHappened": "이재용 삼성전자 회장이 런던에서 ASML, 머크, 자이스, 아이멕 등 글로벌 반도체 핵심 파트너 CEO들과 만났다.",
+          "whyMatters": "EUV 등 첨단 공정 생태계 파트너십 강화를 통한 기술 초격차 확보 전략이다.",
+          "link": "https://www.etnews.com/20261001000156",
+          "publishedAt": "2026-10-01T01:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 3분기 영업이익 4,909억 원 전망으로 기대치 하회",
+          "whatHappened": "네이버의 3분기 매출은 전년 대비 11.7% 늘어난 3조 5061억 원, 영업이익은 4909억 원으로 시장 기대치를 밑돌 전망이다. 단기 수익성 부담이 주요 원인이다.",
+          "whyMatters": "IT 플랫폼의 AI 투자와 단기 수익성 간 상충 관계를 보여준다. 면접에서 빅테크 기업의 비용 효율화 및 신사업 수익화 방안을 논리적으로 설명하는 데 유용하다.",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=448369",
+          "publishedAt": "2026-10-01T01:42:00.000Z"
+        },
+        {
+          "headline": "카카오그룹, 한국투자증권과 디지털자산 공동 개발 협력",
+          "whatHappened": "카카오·카카오뱅크·카카오페이가 한국투자증권과 디지털자산 발행 및 유통 인프라 구축을 위한 MOU를 체결했다. 원화 스테이블코인과 토큰증권 금융서비스 확장이 핵심이다.",
+          "whyMatters": "플랫폼 생태계와 전통 금융의 결합으로 차세대 핀테크 주도권 확보를 노린다. 자소서 작성 시 금융 IT 플랫폼의 신규 비즈니스 모델 발굴 역량으로 연계할 수 있다.",
+          "link": "https://news.dealsitetv.com/articles/176550",
+          "publishedAt": "2026-10-01T01:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한화생명, 4,400억 원에 애큐온 인수하며 종합금융그룹 도약",
+          "whatHappened": "한화생명이 4400억 원에 애큐온캐피탈을 인수해 자회사인 애큐온저축은행까지 품게 되었다. 상반기 순이익 456억 원 규모의 여신업체를 확보해 종합금융그룹으로의 다각화를 추진한다.",
+          "whyMatters": "보험 중심의 사업 구조를 여신 및 저축은행으로 확장하며 그룹 차원의 시너지를 노린다. 면접에서 금융지주사의 사업 다각화 및 신사업 진출 전략을 설명할 때 유용한 사례다.",
+          "link": "http://www.joseilbo.com/news/news_read.php?uid=576662&class=18&grp=",
+          "publishedAt": "2026-10-01T01:31:00.000Z"
+        },
+        {
+          "headline": "종투사 7곳, 2분기 모험자본 11.6조 원 공급으로 규제 비율 충족",
+          "whatHappened": "종투사 7곳이 2분기 모험자본 11.6조 원을 공급하며 전 분기 대비 2조 원 늘렸다. 평균 공급비율은 19.5%로 올해 의무 규제비율인 10%를 웃돌며 자금 공급을 확대했다.",
+          "whyMatters": "내년 20%, 2028년 25%로 강화되는 모험자본 의무비율에 맞춘 증권사의 대응이다.",
+          "link": "https://www.etoday.co.kr/news/view/2631366",
+          "publishedAt": "2026-10-01T01:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
