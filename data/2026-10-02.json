@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-02",
+  "generatedAt": "2026-10-02T01:56:18.643Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "글로벌 전기차 배터리 성장 속 K배터리 점유율 지속 하락",
+          "whatHappened": "올해 1~8월 세계 전기차 배터리 사용량은 20% 성장했으나 국내 3사 점유율은 하락했다. LG에너지솔루션은 사용량 68.3GWh로 점유율 8.1%를 기록하며 성장이 정체됐다.",
+          "whyMatters": "중국의 물량 공세로 K배터리의 시장 지배력이 위협받는 구도를 보여준다. 면접에서 기술 격차 유지와 LFP 등 포트폴리오 다변화를 통한 원가 경쟁력 확보 방안을 제시하기 좋다.",
+          "link": "https://www.yna.co.kr/view/AKR20261002051900003?input=1195m",
+          "publishedAt": "2026-10-02T01:18:00.000Z"
+        },
+        {
+          "headline": "포스코퓨처엠, K배터리 3사에 양·음극재 공급망 구축 완료",
+          "whatHappened": "포스코퓨처엠이 LG엔솔, 삼성SDI, SK온에 모두 양·음극재를 공급하게 됐다. 기존 음극재 중심이던 SK온과 대규모 LFP 양극재 공급 협업을 확대하며 포트폴리오를 다변화했다.",
+          "whyMatters": "소재 기업이 특정 고객사 의존도를 낮추고 안정적 공급망을 확보했음을 의미한다. 자소서나 면접에서 배터리 소재 산업의 공급망 다변화 및 LFP 대응 전략 사례로 활용할 수 있다.",
+          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=129789",
+          "publishedAt": "2026-10-02T01:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오뱅크, 개인사업자 대출 잔액 4조원 돌파",
+          "whatHappened": "카카오뱅크의 개인사업자 대출 잔액이 출시 3년 11개월 만에 4조 원을 돌파했다. 비대면 신청 편의성과 금리 경쟁력을 앞세워 소상공인 고객을 대폭 늘렸다.",
+          "whyMatters": "인터넷전문은행의 플랫폼 경쟁력이 대출 시장으로 확장됨을 보여준다. 자소서 및 면접에서 비대면 금융 플랫폼의 성장 전략과 소상공인 대상 서비스 사례로 활용할 수 있다.",
+          "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=366540",
+          "publishedAt": "2026-10-02T01:52:00.000Z"
+        },
+        {
+          "headline": "네이버, 웨일 브라우저에 'AI Chat' 정식 출시",
+          "whatHappened": "네이버가 웨일 브라우저 출시 10년 차를 맞아 'AI Chat' 기능을 정식 출시했다. 검색 및 웹 브라우저 등 주요 플랫폼 전반에 생성형 AI 기술을 접목해 고도화한다.",
+          "whyMatters": "빅테크 간 AI 주도권 경쟁 속에서 자사 플랫폼 결합을 통한 유저 확보 전략이다. IT 면접에서 AI 상용화 서비스 트렌드 및 유저 경험 개선 사례로 제시하기 좋다.",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3437343",
+          "publishedAt": "2026-10-02T01:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 자본시장 둔화에도 비이자이익 41.6% 증가하며 견조",
+          "whatHappened": "KB금융은 자본시장 둔화 우려 속에서도 비이자이익이 전년 대비 41.6% 증가하며 안정적인 실적을 유지했다. 향상된 이익 체력을 바탕으로 견조한 성과를 기록했다.",
+          "whyMatters": "금융지주 간 비이자이익 경쟁력과 기초 체력의 중요성을 보여준다. 면접 시 금융사의 포트폴리오 다변화 및 수익 구조 개선 전략 사례로 활용하기 좋다.",
+          "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=60845",
+          "publishedAt": "2026-10-02T01:36:00.000Z"
+        },
+        {
+          "headline": "한화생명, 애큐온저축은행 편입하며 자회사 순이익 비중 55% 달성",
+          "whatHappened": "한화생명이 애큐온저축은행을 새로 편입하며 사업 영역을 확장했다. 올해 상반기 자회사 순이익은 5010억원으로 전체 순이익의 55%를 차지하며 성장세를 보였다.",
+          "whyMatters": "보험 외 캐피탈·증권 등으로 영역을 넓히는 금융 포트폴리오 다각화 사례다. 면접에서 한화그룹 금융 계열사 간 시너지 및 사업 다변화 전략을 설명하기에 적합하다.",
+          "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=62798",
+          "publishedAt": "2026-10-02T01:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
