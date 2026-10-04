@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-04",
+  "generatedAt": "2026-10-04T02:19:08.193Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자·SK하이닉스, 메모리 호황에 3분기 역대급 실적 기대",
+          "whatHappened": "메모리 반도체 호황에 힘입어 SK하이닉스의 3분기 영업이익 전망치는 77조 2,214억 원으로 분기 최대를 경신할 전망이다.",
+          "whyMatters": "AI 인프라 수요 확대로 메모리 중심의 실적 반등이 입증되었다. 면접 시 사업부별 실적 격차와 비메모리 분야의 과제를 파악하고 대응책을 제시하는 데 활용할 수 있다.",
+          "link": "https://www.sidae.com/article/2026100409352639412",
+          "publishedAt": "2026-10-04T01:08:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 퀄컴 몸값 폭등에 엑시노스 2700 조기 양산 승부수",
+          "whatHappened": "퀄컴의 2나노 공정 가격 폭등으로 모바일 칩 원가 부담이 커지자 삼성전자가 엑시노스 2700 조기 양산 카드를 꺼냈다. 이는 모바일과 파운드리 가치사슬 전반의 수익성을 결정짓는다.",
+          "whyMatters": "시스템반도체 및 파운드리 경쟁력 확보가 자체 AP 원가 절감과 직결됨을 보여준다. 지원자는 자소서에서 파운드리 수율 향상과 밸류체인 강화의 중요성을 강조할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=202610041055325394fbbec65dfb_1",
+          "publishedAt": "2026-10-04T02:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "엘앤에프, 삼성SDI·SK온과 1.7조 규모 LFP 공급계약",
+          "whatHappened": "엘앤에프는 삼성SDI와 1조 6067억 원 규모의 LFP 양극재 공급계약을 체결했다. 이어 SK온과도 1600억 원 규모의 계약을 연이어 성사시키며 포트폴리오를 넓혔다.",
+          "whyMatters": "삼원계 중심에서 가격 경쟁력을 갖춘 LFP 소재로 사업 영역을 넓힌 성과다. 지원 시 2차전지 소재 다변화 및 수주 실적을 입증하는 분석 자료로 활용하기 좋다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=674904",
+          "publishedAt": "2026-10-04T00:00:00.000Z"
+        },
+        {
+          "headline": "LG엔솔·삼성SDI, 전기차 라인을 ESS용 배터리로 전환",
+          "whatHappened": "LG에너지솔루션은 950억 원을 투입해 미국 테네시 공장을 ESS용 LFP 생산 라인으로 전환했다. 삼성SDI도 북미 공장 라인을 ESS용까지 유연하게 확장하고 있다.",
+          "whyMatters": "전기차 수요 둔화 여파를 급성장하는 ESS 시장으로 극복하려는 유연한 생산 전략이다. 면접에서 캐즘 돌파를 위한 생산라인 다변화 사례로 언급하기 적합하다.",
+          "link": "http://www.yonhapnewstv.co.kr/news/MYH20261004102216gvR",
+          "publishedAt": "2026-10-04T01:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 월 4900원 멤버십 출시로 구독 경쟁 본격화",
+          "whatHappened": "카카오가 월 4900원 유료 멤버십을 출시하며 구독 시장에 참전했다. 올해 2분기 카카오의 톡비즈 커머스 통합 거래액은 전년 동기 대비 9% 증가한 2조 7000억원을 기록했다.",
+          "whyMatters": "플랫폼 간 사용자 록인 경쟁이 치열해지는 가운데 커머스와 AI 생태계 결합이 중요해졌다. 면접에서 카카오의 수익화 모델 및 유료 멤버십 전략 분석 사례로 활용하기 좋다.",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3437737",
+          "publishedAt": "2026-10-04T02:00:00.000Z"
+        },
+        {
+          "headline": "LG CNS, 상반기 1조원 수주 달성 및 AI 인프라 투자 확대",
+          "whatHappened": "LG CNS가 상반기 1조원 이상의 대형 DBO 사업을 수주하고 AI 인프라 투자를 늘리고 있다. 2분기 매출은 1조 5208억원을 기록하며 신사업 확장을 본격화했다.",
+          "whyMatters": "IT서비스 기업이 단순 개발을 넘어 AI·클라우드 인프라 투자로 영토를 넓히는 추세를 보여준다. 지원서 작성 시 IT서비스 업계의 기술 투자 트렌드 파악에 도움이 된다.",
+          "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=240464",
+          "publishedAt": "2026-10-04T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
