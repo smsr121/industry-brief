@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-05",
+  "generatedAt": "2026-10-05T01:29:30.707Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG전자, 가전 구독 매출 2.5조 돌파하며 사업 체질 개선",
+          "whatHappened": "LG전자의 가전 구독 매출이 지난해 전년 대비 29% 증가해 2조5000억 원에 육박했다. 올해 1분기 매출도 6400억 원으로 전년 동기 대비 15% 늘어나며 성장세를 지속했다.",
+          "whyMatters": "단순 제조업에서 구독형 서비스로 사업 구조를 전환하는 성과를 입증했다. LG전자 지원 시 서비스 결합형 비즈니스 모델 및 고객 경험 전략을 설명하기 적합하다.",
+          "link": "https://sports.hankooki.com/news/articleView.html?idxno=6940778",
+          "publishedAt": "2026-10-05T01:00:00.000Z"
+        },
+        {
+          "headline": "국민연금, 삼성전자 8000억 순매도·SK하이닉스 1.6조 순매수",
+          "whatHappened": "국민연금이 7월 이후 삼성전자를 8000억 원 순매도한 반면 SK하이닉스는 1조6000억 원 순매수했다. AI 반도체 시장 주도권 차이에 따른 기관 투자자의 시각 차를 보여준다.",
+          "whyMatters": "HBM 등 핵심 메모리 기술력이 주가와 기업가치를 가르는 기준이 되고 있다. 두 기업 지원 시 기술 경쟁력 분석 및 경쟁사 대비 차별화된 시장 대응 전략을 제시해야 한다.",
+          "link": "https://economist.co.kr/article/view/ecn202610050004",
+          "publishedAt": "2026-10-05T00:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG엔솔, 테슬라와 5.8조원 규모 LFP 배터리 계약 추진",
+          "whatHappened": "테슬라가 LG에너지솔루션과 43억 달러(약 5조 8000억 원) 규모의 LFP 배터리 셀 구매 계약을 추진한다.",
+          "whyMatters": "중국이 독점하던 LFP 시장에서 K-배터리의 입지를 다지는 계기다. 면접 시 삼원계 중심에서 LFP로 포트폴리오를 다변화하는 사업 전략의 성과로 제시할 수 있다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=107790",
+          "publishedAt": "2026-10-04T22:32:00.000Z"
+        },
+        {
+          "headline": "중국 2030년 전고체 배터리 양산 발표로 K배터리 압박",
+          "whatHappened": "중국 정부가 전고체 배터리 상용화 시점을 2030년으로 공식화하고 민간 인프라 동맹을 결성했다. 이에 따라 국내 배터리 3사의 차세대 기술 개발과 비용 절감 경쟁이 거세졌다.",
+          "whyMatters": "차세대 배터리 주도권을 둘러싼 기술 격차 축소 위기를 의미한다. 지원자는 면접에서 전고체 상용화 시기를 앞당기기 위한 기술적 차별화 방안을 제시할 수 있어야 한다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026100505530020382bd56fbc3c_1",
+          "publishedAt": "2026-10-04T21:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오뱅크, 개인사업자 대출 잔액 4조 원 돌파",
+          "whatHappened": "카카오뱅크의 개인사업자 대출 잔액이 4조 원을 넘어섰다. 낮은 금리 경쟁력을 바탕으로 중·저신용자 비중을 늘리며 개인사업자 금융 시장을 빠르게 흡수했다.",
+          "whyMatters": "인터넷은행의 포트폴리오 다변화와 포용금융 성과를 보여준다. 면접 시 여신 포트폴리오 확장 전략과 리스크 관리 역량의 중요성을 강조하는 소재로 활용할 수 있다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=321101",
+          "publishedAt": "2026-10-05T01:26:00.000Z"
+        },
+        {
+          "headline": "LG유플러스, 뱅고와 손잡고 유독의 AI 서비스 확대",
+          "whatHappened": "LG유플러스가 글로벌 기업 뱅고와 협력해 구독 플랫폼 '유독'에 해외 AI 서비스를 도입한다. DVM 기술로 신규 서비스 연동 및 상품 출시 절차를 크게 효율화한다.",
+          "whyMatters": "통신사의 구독 서비스 경쟁력과 AI 유통 생태계 확장을 보여준다. 자소서와 면접에서 AI 제휴 플랫폼 구축 및 구독 모델 고도화 전략을 설명할 때 활용 가능하다.",
+          "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=89790",
+          "publishedAt": "2026-10-05T01:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "우리금융, 1조원 유상증자로 증권사 종투사 도약 박차",
+          "whatHappened": "우리금융지주가 2023년 말 5000억원을 투입한 데 이어 올해 4월 1조원 규모 유상증자를 단행했다. 이는 자기자본 확충을 통해 종합금융투자사업자 진입을 가속화하기 위함이다.",
+          "whyMatters": "대형 증권사의 자본력 경쟁이 심화되는 가운데 초대형 IB 진입이 성장 동력이 된다. 면접에서 증권사의 IB 사업 확장 및 수익성 개선 전략에 대한 이해도를 어필할 수 있다.",
+          "link": "http://www.metroseoul.co.kr/article/20261004500005",
+          "publishedAt": "2026-10-05T01:24:00.000Z"
+        },
+        {
+          "headline": "금융위, AI 해킹 대응 위해 망분리 완화 대상 75곳 확대",
+          "whatHappened": "금융위원회가 AI 해킹 방어를 위해 보안 목적의 2차 망분리 규제 완화를 확정했다. 대상은 금융회사와 전자금융업자 75곳으로 1차보다 26곳 늘었다.",
+          "whyMatters": "금융권의 AI 활용과 디지털 전환에서 보안 정책의 변화를 보여준다. 자기소개서나 면접 시 금융 디지털화에 따른 내부통제 강화와 선제적 AI 보안 대응의 중요성을 강조할 수 있다.",
+          "link": "https://www.sidae.com/article/2026100423160669954",
+          "publishedAt": "2026-10-05T01:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, K뷰티 인디브랜드 호조로 생산량 2년새 46% 증가",
+          "whatHappened": "코스맥스의 상반기 기초제품 생산량이 약 2억 8000만 개로 전년 연간의 75%를 기록했다. K뷰티 인디브랜드의 해외 진출 확대에 힘입어 전체 생산량이 2년 새 46% 증가했다.",
+          "whyMatters": "K뷰티 구조가 인디브랜드 중심으로 재편되며 OEM·ODM 기업의 중요성이 증대되고 있음을 보여준다. 뷰티 업계 면접에서 글로벌 공급망 변화와 기업 성장 동력을 설명하기 적합하다.",
+          "link": "https://www.g-enews.com/view.php?ud=202610021442437667740eacf404_1",
+          "publishedAt": "2026-10-05T00:00:00.000Z"
+        },
+        {
+          "headline": "올리브영 첫 투자 브랜드 헤브블루, 올해 매출 300억 목표",
+          "whatHappened": "올리브영이 지분 7%를 확보한 첫 기초 브랜드 헤브블루가 올해 매출 300억 원 달성을 추진한다.",
+          "whyMatters": "플랫폼 기업이 유망 브랜드를 직접 발굴·투자하여 함께 성장하는 생태계 구축 전략을 보여준다. 유통 및 뷰티 기업 자소서에서 브랜드 인큐베이팅 전략의 중요성을 강조할 수 있다.",
+          "link": "http://www.beyondpost.co.kr/view.php?ud=2026100216573957259aeda69934_30",
+          "publishedAt": "2026-10-04T23:56:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
