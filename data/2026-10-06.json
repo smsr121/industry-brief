@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-06",
+  "generatedAt": "2026-10-06T02:38:31.991Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "에코프로비엠·삼성SDI, 전고체 배터리 소재 개발 및 2027년 상용화 추진",
+          "whatHappened": "에코프로비엠이 삼성SDI와 황화물계 전고체 배터리용 소재 개발 협약을 체결했다. 양사는 차세대 핵심 기술을 확보해 2027년 상용화를 목표로 공동 개발을 진행한다.",
+          "whyMatters": "꿈의 배터리 시장을 선점하기 위한 소재와 셀 기업의 전략적 협력이다. 면접에서 차세대 배터리 기술 동향과 공급망 동맹 사례로 제시하기 적합하다.",
+          "link": "http://www.joseilbo.com/news/news_read.php?uid=576876&class=17&grp=",
+          "publishedAt": "2026-10-06T02:23:00.000Z"
+        },
+        {
+          "headline": "엠플러스, 유럽 배터리 기업과 각형 노칭·스태킹 장비 공급 계약",
+          "whatHappened": "엠플러스가 유럽 배터리 기업과 각형 노칭 및 스태킹 장비 공급 계약을 맺었다. 이번 수주는 방산 등 다목적 특수 배터리 생산용 장비를 공급하는 건이다.",
+          "whyMatters": "유럽 시장 진출과 더불어 특수 배터리 분야로 장비 포트폴리오를 다변화했다. 자기소개서 작성 시 배터리 장비 산업의 해외 고객 확대 성과로 활용할 수 있다.",
+          "link": "https://www.newsis.com/view/NISX20261006_0003815323",
+          "publishedAt": "2026-10-06T02:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 3분기 영업익 4789억 추정… AI 투자로 수익성 주춤",
+          "whatHappened": "네이버의 3분기 매출은 3조 4979억 원, 영업이익은 4789억 원으로 추정된다. AI 및 결제 부문 투자 확대 영향으로 수익성은 잠시 주춤한 상태다.",
+          "whyMatters": "단순 커머스를 넘어 AI 인프라 중심의 신사업 투자가 본격화됨을 보여준다. 면접 시 네이버의 AI 데이터센터 추진 방향과 AI 수익화 전략을 연계해 답변을 준비할 필요가 있다.",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1726789",
+          "publishedAt": "2026-10-06T02:24:00.000Z"
+        },
+        {
+          "headline": "카카오모빌리티, 고려대와 국방 AI·자율주행 협력",
+          "whatHappened": "카카오모빌리티가 고려대와 협력해 AI 수요예측, 라우팅, 자율주행 기술을 국방 분야로 확장한다.",
+          "whyMatters": "민간 플랫폼 기술이 B2G 및 방산이라는 새로운 영역으로 사업 기반을 확장하는 사례다.",
+          "link": "https://www.dailian.co.kr/news/view/1698135/?sc=Naver",
+          "publishedAt": "2026-10-06T02:35:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
