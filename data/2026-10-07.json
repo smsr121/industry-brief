@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-07",
+  "generatedAt": "2026-10-07T01:57:35.489Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 반도체 초호황에 3분기 영업익 100조 원 달성 전망",
+          "whatHappened": "삼성전자가 범용 메모리 가격 상승과 HBM 경쟁력 회복에 힘입어 분기 영업이익 100조 원 돌파가 예상된다.",
+          "whyMatters": "메모리 업황 회복과 HBM 시장 내 입지 강화는 삼성전자의 수익성을 입증한다. 면접 시 반도체 사업부의 실적 반등 요인과 기술 경쟁력을 연계해 설명할 수 있다.",
+          "link": "https://www.kyeonggi.com/article/20261007580116",
+          "publishedAt": "2026-10-07T01:48:00.000Z"
+        },
+        {
+          "headline": "중국 YMTC 가격 인상, 2029년까지 낸드 공급난 전망",
+          "whatHappened": "중국 YMTC가 가격을 올리고 고마진 전략으로 전환하며 2029년까지 낸드 공급난이 이어질 전망이다.",
+          "whyMatters": "중국 반도체 기업의 맹추격과 공급망 변화는 국내 메모리 기업에 위협이자 기회다. 지원자는 낸드 시장 재편과 공급망 대응 전략을 자소서 및 면접 주제로 활용 가능하다.",
+          "link": "https://www.g-enews.com/view.php?ud=202610071045205187fbbec65dfb_1",
+          "publishedAt": "2026-10-07T01:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "포스코퓨처엠, 삼성SDI와 6조원 규모 LFP 양극재 공급계약",
+          "whatHappened": "포스코퓨처엠이 삼성SDI와 6조원 규모의 LFP 양극재 장기 공급계약을 체결했다. 기존 NCA 양극재 위주에서 LFP, LMO, 인조흑연 등으로 소재 공급 라인업을 확장한 결과다.",
+          "whyMatters": "LFP 배터리 시장 확대에 대응하는 보급형 제품군 다변화 성과다. 면접 시 배터리 소재 밸류체인 다변화 및 포트폴리오 확장 전략을 제시할 자소서 소재로 유용하다.",
+          "link": "http://www.snmnews.com/news/articleView.html?idxno=575585",
+          "publishedAt": "2026-10-07T01:40:00.000Z"
+        },
+        {
+          "headline": "K배터리 3사, 비중국 시장 점유율 26.8%로 11.1%p 하락",
+          "whatHappened": "올해 1~8월 중국 제외 글로벌 시장에서 국내 배터리 3사 점유율은 26.8%로 전년 대비 11.1%p 하락했다.",
+          "whyMatters": "중국 업체들의 글로벌 공세로 업계 경쟁이 심화하고 있다. 면접 시 국내 기업의 원가 경쟁력 확보 및 제품 투트랙 전략 필요성을 논리적으로 설명하는 근거로 유용하다.",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=448784",
+          "publishedAt": "2026-10-07T01:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
