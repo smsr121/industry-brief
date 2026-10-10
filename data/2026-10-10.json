@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-10",
+  "generatedAt": "2026-10-10T02:02:41.540Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, AMD와 HBM 및 파운드리 협력 확대 논의",
+          "whatHappened": "AMD 리사 수 CEO가 삼성전자 전영현 DS부문장을 만나 HBM 공급 및 파운드리 협력 방안을 논의했다. AI 칩 수요 증가 속 고객사 다변화를 위한 협력 강화다.",
+          "whyMatters": "메모리와 파운드리를 아우르는 턴키 솔루션 경쟁력을 입증하는 계기다. 면접 시 삼성전자의 AI 반도체 고객사 확보 전략 및 사업부 간 시너지 사례로 활용 가능하다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026100810261240113084322ec9_1",
+          "publishedAt": "2026-10-10T01:00:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스·삼성전자, 호남 팹에 800조원 투입 추진",
+          "whatHappened": "SK하이닉스와 삼성전자가 호남 지역에 총 800조 원을 투자해 반도체 팹 4기를 건설한다. 최태원 회장은 현장을 방문해 용수·전력 등 기반시설의 조기 구축을 당부했다.",
+          "whyMatters": "용인 클러스터와 함께 생산 거점을 확장하는 대규모 투자 프로젝트다. 지원자는 자소서 및 면접에서 반도체 제조 인프라 확충과 설비 투자 가능성을 제시할 수 있다.",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000072165",
+          "publishedAt": "2026-10-10T01:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 3분기 영업익 7,560억으로 어닝 서프라이즈 기록",
+          "whatHappened": "LG에너지솔루션이 3분기 매출 9조 6,434억 원, 영업이익 7,560억 원을 기록했다.",
+          "whyMatters": "캐즘 우려 속에도 깜짝 실적을 내며 기술 경쟁력을 입증했다. 면접 시 수익성 중심의 사업 전략 및 글로벌 시장 대응 방안을 논리적으로 피력할 수 있다.",
+          "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=209196",
+          "publishedAt": "2026-10-09T13:30:00.000Z"
+        },
+        {
+          "headline": "SK온, 미국 배터리 공장 인원 감축으로 보조금 환수 위기",
+          "whatHappened": "SK온이 포드와 합작을 청산한 미국 배터리 공장의 인력을 축소했다. 잔류 인원이 30명 수준으로 감소해 1조 2천억 원 규모의 보조금 환수 위기에 직면했다.",
+          "whyMatters": "전기차 캐즘 및 정책 변화에 따른 해외 거점 운용 리스크를 나타낸다. 면접에서 북미 시장 정책 대응과 ESS 중심의 포트폴리오 다각화 전략을 강조하기 유용하다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=91464",
+          "publishedAt": "2026-10-09T22:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오엔터, 실적 감소에 웹툰·페이지 11월 통합",
+          "whatHappened": "카카오엔터는 매출 1조 7384억 원으로 4% 감소하고 영업이익은 620억 원으로 23% 줄었다.",
+          "whyMatters": "플랫폼 비즈니스의 효율성 재편과 수익성 중심 기조 전환을 보여준다. 면접 준비 시 콘텐츠 플랫폼 통합을 통한 비용 절감과 체질 개선 전략을 주요 시사점으로 활용할 수 있다.",
+          "link": "http://www.inews24.com/view/2013472",
+          "publishedAt": "2026-10-09T22:19:00.000Z"
+        },
+        {
+          "headline": "정부, SKT·카카오·KT에 B200 GPU 512장 지원",
+          "whatHappened": "과기정통부는 모두의 AI 사업 수행기관으로 SKT·카카오·KT 컨소시엄을 선정했다. 정부는 올해 엔비디아 B200 GPU 총 512장을 지원하며 2027년부터 서비스를 제공한다.",
+          "whyMatters": "국가 차원의 AI 인프라 확보가 국내 플랫폼 기업의 기술 주권에 미치는 파급력을 보여준다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026100909090199289",
+          "publishedAt": "2026-10-09T21:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "금융지주 상반기 순익 17.6조 기록…금투 부문 73% 급증",
+          "whatHappened": "2026년 상반기 금융지주회사 당기순이익이 17조 6,000억 원을 기록했다.",
+          "whyMatters": "이자 이익 중심의 은행 사업 한계를 극복하고 비은행·비이자 부문 포트폴리오를 다변화하는 흐름을 보여준다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026101009415125904",
+          "publishedAt": "2026-10-10T00:42:00.000Z"
+        },
+        {
+          "headline": "한화생명 해외 순이익 576억 달성…보험사 해외 진출 결실",
+          "whatHappened": "한화생명이 인도네시아 노부은행과 미국 벨로시티를 인수하며 상반기 해외 순이익 576억 원을 거뒀다.",
+          "whyMatters": "포화된 국내 보험 시장을 넘어 글로벌 종합금융그룹으로 도약하기 위한 M&A 전략을 보여준다.",
+          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=129965",
+          "publishedAt": "2026-10-10T00:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, 인디 브랜드 수출 확대로 3분기 최대 실적 달성",
+          "whatHappened": "코스맥스가 국내외 주요 고객사 주문과 해외 인디 브랜드 수출 증가로 3분기 최대 실적을 달성했다. 특히 국내 매출이 45% 성장하며 계절적 비수기를 극복했다.",
+          "whyMatters": "K뷰티의 글로벌 입지 확대로 OEM·ODM 기업의 중요성이 증대됨을 보여준다. 면접 시 글로벌 시장 다변화 및 ODM 수주 확대 전략을 연결해 강조할 수 있다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=494060",
+          "publishedAt": "2026-10-10T00:50:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽·한국콜마 등 K뷰티, 수익성 중심 체질 개선",
+          "whatHappened": "아모레퍼시픽, 한국콜마, 달바글로벌이 매출보다 높은 영업이익 증가율을 전망했다. 과거 중국 의존에서 벗어나 고부가가치 해외 수출을 늘려 수익성을 대폭 개선했다.",
+          "whyMatters": "화장품 업계가 단순 외형 성장보다 내실 경영에 집중하고 있음을 보여준다. 자기소개서 작성 시 글로벌 채널 다변화와 수익성 개선 전략을 연결하면 효과적이다.",
+          "link": "https://www.thepowernews.co.kr/view.php?ud=202610081634012654de3f0aa1be_7",
+          "publishedAt": "2026-10-10T00:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
