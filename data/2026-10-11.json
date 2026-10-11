@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-11",
+  "generatedAt": "2026-10-11T01:28:40.044Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG전자, 3분기 영업이익 7818억 원 기록하며 호실적 달성",
+          "whatHappened": "LG전자는 올해 3분기 연결 기준 매출 23조8270억 원, 영업이익 7818억 원을 기록했다. 이는 전년 동기 대비 매출은 8.9%, 영업이익은 13.5% 증가한 수치다.",
+          "whyMatters": "글로벌 경기 둔화 속에서도 가전 등 주력 사업의 경쟁력을 입증했다. 면접 시 LG전자의 수익성 개선 전략과 북미 시장 라인업 확대에 대한 이해도를 보여줄 수 있다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=494131",
+          "publishedAt": "2026-10-11T01:00:00.000Z"
+        },
+        {
+          "headline": "삼성·SK, HBM 이어 로봇용 D램 시장이 새 성장동력 부상",
+          "whatHappened": "AI 데이터센터용 HBM에 이어 로봇용 D램이 메모리 업계의 새 동력으로 떠올랐다. 카운터포인트리서치에 따르면 로봇용 D램 수요는 2030년까지 20배 성장할 전망이다.",
+          "whyMatters": "메모리 반도체 응용처가 AI 서버에서 휴머노이드 로봇으로 다변화됨을 뜻한다. 자기소개서 작성 시 차세대 반도체 수요처 발굴과 포트폴리오 다각화 전략 분석에 활용할 수 있다.",
+          "link": "https://www.yna.co.kr/view/AKR20261011015200003?input=1195m",
+          "publishedAt": "2026-10-11T01:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 캐나다산 리튬 정광 24만톤 확보로 북미 공급망 강화",
+          "whatHappened": "LG에너지솔루션이 캐나다산 리튬 정광 24만톤을 확보해 북미 공급망을 강화했다. 확보한 원재료는 전기차와 ESS용 배터리로 유연하게 활용해 전방 수요 변화에 대응한다.",
+          "whyMatters": "미국 IRA 요건 충족과 핵심 원자재 공급망 내재화 측면에서 업계 내 중요성이 크다. 면접에서 북미 시장 대응을 위한 원자재 공급망 다변화 전략으로 활용 가능하다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=321661",
+          "publishedAt": "2026-10-11T00:12:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 9분 만에 80% 충전 가능한 전고체 배터리 양산 가속",
+          "whatHappened": "삼성SDI가 9분 만에 배터리 용량의 80%를 충전할 수 있는 전고체 배터리 양산 준비에 돌입했다. 차세대 배터리 시장 주도권을 선점하기 위한 기술 개발을 가속화한다.",
+          "whyMatters": "차세대 배터리 기술 격차를 넓히고 프리미엄 시장을 선점하는 데 결정적이다. 자기소개서와 면접에서 기술 혁신 및 초격차 상용화 경쟁력의 대표 사례로 제시할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026101023212130472bd56fbc3c_1",
+          "publishedAt": "2026-10-10T19:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 카카오모빌리티 10억달러 규모 미국 IPO 무산",
+          "whatHappened": "한국거래소가 카카오의 종속회사 카카오모빌리티의 10억달러 규모 미국 기업공개(IPO)를 승인하지 않으면서 중복상장이 무산됐다.",
+          "whyMatters": "쪼개기 상장에 대한 시장과 당국의 규제 시각을 보여주는 사례다. IT 빅테크의 지배구조 개편 및 자금 조달 전략 변화를 이해하고 면접에서 기업가치 방어 방안을 논할 수 있다.",
+          "link": "https://view.asiae.co.kr/article/2026100808530873592",
+          "publishedAt": "2026-10-11T01:11:00.000Z"
+        },
+        {
+          "headline": "카카오, 연내 카톡 기반 AI 플랫폼 공개로 수익화 시동",
+          "whatHappened": "카카오는 정부의 '모두의 AI' 사업 주관사로 선정되어 카카오톡 기반 AI 플랫폼을 연내 공개한다.",
+          "whyMatters": "단순 기술 도입을 넘어 카톡이라는 거대 플랫폼을 통한 AI 서비스의 실질적 수익화 모델 타진이다. 면접 시 플랫폼 기업의 AI 상용화 및 서비스 차별화 전략 질문에 유용하다.",
+          "link": "https://news.bizwatch.co.kr/article/mobile/2026/10/08/0032",
+          "publishedAt": "2026-10-11T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "10개 금융지주 상반기 순익 17조 달성, 비은행이 성장을 견인",
+          "whatHappened": "금융감독원에 따르면 10개 금융지주의 상반기 순이익이 17조 원을 돌파했다. 은행 이자이익 성장이 주춤한 사이 증권과 보험 등 비은행 계열사가 실적 상승을 이끌어낸 결과다.",
+          "whyMatters": "금융지주의 비은행 포트폴리오 다변화와 비이자이익 확대 전략의 중요성을 보여준다. 금융권 취준생은 면접에서 비은행 부문 강화 및 자산관리 영업 전략과 연계해 답변할 수 있다.",
+          "link": "https://www.mydaily.co.kr/page/view/2026100814352202602",
+          "publishedAt": "2026-10-11T01:01:00.000Z"
+        },
+        {
+          "headline": "한국은행, 환율 상승에 외화자산 수익 16조9천억 역대 최대",
+          "whatHappened": "한국은행이 지난해 외화자산 운용으로 역대 최대인 16조 9,000억 원의 수익을 거뒀다.",
+          "whyMatters": "환율 변동성 속에서 중앙은행의 외환 자산 운용 역량을 잘 보여준 사례다. 금융권 면접 준비 시 환율 변동이 자산 운용과 금융사 수익 구조에 미치는 영향을 파악하는 데 유용하다.",
+          "link": "https://www.dt.co.kr/article/12088282?ref=naver",
+          "publishedAt": "2026-10-11T00:47:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "아모레퍼시픽과 에이피알, 북미 실적 호조로 글로벌 영역 확대",
+          "whatHappened": "아모레퍼시픽 에스트라의 2분기 미주 매출이 세 자릿수 성장했다. 에이피알은 뷰티 매출이 전년 동기 대비 185.5% 증가하며 전체의 85%를 차지했다.",
+          "whyMatters": "K뷰티 기업들의 북미 시장 공략이 실질적 성과로 이어지고 있다. 면접 시 글로벌 시장 다변화 전략과 더마 코스메틱 성장세를 연계해 설명하기 좋다.",
+          "link": "https://www.g-enews.com/view.php?ud=202610081615366174740eacf404_1",
+          "publishedAt": "2026-10-11T00:32:00.000Z"
+        },
+        {
+          "headline": "신세계면세점, 두피·헤어케어 매출 65% 급증하며 뷰티 확장",
+          "whatHappened": "신세계면세점의 지난 8월 두피 및 헤어케어 관련 매출이 전년 대비 65% 증가했다. 스킨케어를 넘어 웰니스 영역으로 소비 트렌드가 확대된 결과다.",
+          "whyMatters": "뷰티 유통업계가 기존 화장품에서 웰니스와 헤어케어로 포트폴리오를 넓히고 있다. 자소서 작성 시 뷰티 시장의 카테고리 확장성 및 MD 전략에 활용할 수 있다.",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=772450",
+          "publishedAt": "2026-10-11T00:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계그룹, 워너브라더스 인수에 1조 4000억 원 투자",
+          "whatHappened": "신세계그룹이 파라마운트 등과 연합해 워너브라더스 인수에 총 10억 달러(약 1조 4000억 원)를 투자한다. 유통 채널과 글로벌 콘텐츠를 결합하는 대규모 사업 시도다.",
+          "whyMatters": "오프라인 유통의 체험형 매장 강화 및 I.P 마케팅 관점에서 경쟁력을 확보하는 전략이다. 면세·백화점 전략이나 유통 공간 혁신 관련 자소서 및 면접 소재로 유용하다.",
+          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=129949",
+          "publishedAt": "2026-10-11T00:36:00.000Z"
+        },
+        {
+          "headline": "이마트 등 대형마트, 추석 특수로 6개월 만에 매출 반등",
+          "whatHappened": "이마트의 추석 선물세트 사전예약 매출이 전년 동기 대비 10.3% 증가했다. 이에 힘입어 8월 대형마트 전체 식품 매출도 전년 대비 5.4% 늘어 6개월 만에 반등했다.",
+          "whyMatters": "소비 위축 속에서 할인전과 필수재 중심 식품 마케팅이 실적 방어에 기여함을 보여준다. 대형마트MD 및 영업관리 직무 준비 시 본업 경쟁력 강화 전략의 사례로 활용 가능하다.",
+          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=129964",
+          "publishedAt": "2026-10-11T00:46:00.000Z"
+        }
+      ]
+    }
+  ]
+}
