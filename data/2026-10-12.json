@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-12",
+  "generatedAt": "2026-10-12T02:00:05.501Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성·SK, 호남에 800조 원 규모 반도체 공장 4기 조성",
+          "whatHappened": "삼성전자와 SK하이닉스가 광주 일대에 메모리 반도체 공장 4기를 신설하는 800조 원 규모 프로젝트를 추진한다. 여기에 중흥건설이 100억 원을 기탁하며 지자체 협력이 가속화됐다.",
+          "whyMatters": "대규모 국내 투자 계획은 메모리 생산 능력 및 클러스터 경쟁력을 끌어올리는 계기다. 면접 시 지역 균형 발전과 대규모 생산 라인 증설 관련 질문에 대응할 수 있다.",
+          "link": "https://www.globalepic.co.kr/view.php?ud=20261012104356154648439a4874_29",
+          "publishedAt": "2026-10-12T01:46:00.000Z"
+        },
+        {
+          "headline": "TSMC, 2027년부터 파운드리 가격 5~10% 인상",
+          "whatHappened": "세계 최대 파운드리 TSMC가 원자재와 장비 가격 상승을 이유로 2027년부터 생산 가격을 5~10% 올린다. 이는 완제품 및 팹리스 업계 전반의 원가 부담으로 이어질 전망이다.",
+          "whyMatters": "파운드리 독점력 강화와 완제품 원가 상승 여파를 보여주는 사건이다. 삼성전자 파운드리 사업부의 가격 경쟁력 확보 및 수주 전략을 분석할 때 중요한 면접 소재다.",
+          "link": "https://news.tf.co.kr/read/economy/2374969.htm",
+          "publishedAt": "2026-10-12T01:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "엘앤에프, 삼성SDI·SK온과 대규모 LFP 공급 계약 체결",
+          "whatHappened": "엘앤에프는 삼성SDI와 3년간 1조 6067억원 규모의 LFP 양극재 계약을 체결하고 SK온과도 1600억원 계약을 땄다.",
+          "whyMatters": "삼원계 위주에서 LFP로 확장되는 시장 구도를 나타낸다. 취업준비생은 면접 시 국내 소재사의 LFP 양극재 다변화 및 포트폴리오 대응 전략을 주요 분석으로 제시할 수 있다.",
+          "link": "https://dealsite.co.kr/articles/170388",
+          "publishedAt": "2026-10-12T01:02:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 캐나다 리튬 확보로 북미 공급망 강화",
+          "whatHappened": "LG에너지솔루션이 캐나다산 리튬 정광을 조달해 북미 배터리 공급망을 강화했다. 원료 조달과 현지 생산을 연계해 전기차 및 ESS 수요에 대응하며 공급망 리스크를 낮추는 맥락이다.",
+          "whyMatters": "북미 현지 공급망 구축이 배터리 업계의 핵심 경쟁력임을 보여준다. 지원자는 면접 시 원자재 공급망 안정화와 ESS 시장 확대 대응 전략을 주요 이슈로 활용할 수 있다.",
+          "link": "http://www.snmnews.com/news/articleView.html?idxno=575744",
+          "publishedAt": "2026-10-12T01:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
