@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-16",
+  "generatedAt": "2026-10-16T00:56:50.508Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스피 7.57% 폭락 속 삼성전자·SK하이닉스 주가 급변동",
+          "whatHappened": "AI 반도체 불확실성으로 코스피가 7.57% 폭락하며 서킷브레이커가 발동됐다. 미국 빅테크의 데이터센터 투자로 메모리 수요는 늘었으나 수급 우려가 커진 영향이다.",
+          "whyMatters": "AI 인프라 투자 지속성에 대한 시장의 의구심을 보여준다. 면접 시 반도체 업황의 변동성과 고성능 메모리 시장의 중장기 수요 흐름을 분석할 때 유용한 사례다.",
+          "link": "https://www.geconomy.co.kr/news/article.html?no=324414",
+          "publishedAt": "2026-10-16T00:54:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스, OCP서 메모리 중심 AI 서버 청사진 공개",
+          "whatHappened": "SK하이닉스가 OCP 행사에서 차세대 메모리 기술을 적용한 AI 서버 시스템을 발표했다. 여러 서버가 메모리를 공유해 AI 서버의 데이터 병목과 전력 부담을 줄이는 기술이다.",
+          "whyMatters": "AI 시대 전력 및 병목 문제를 해결할 핵심 기술 방향성을 제시한다. SK하이닉스 지원 시 차세대 AI 메모리 솔루션 역량을 강조하는 자소서 및 면접 소재로 활용 가능하다.",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2119863",
+          "publishedAt": "2026-10-16T00:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "포스코퓨처엠, 삼성SDI와 6조원대 LFP 양극재 계약",
+          "whatHappened": "포스코퓨처엠이 삼성SDI와 2027년부터 6년간 약 6조 원 규모의 LFP 양극재 공급계약을 체결했다. 기존 합의 물량을 2배 이상 늘려 LFP 소재 사업을 대폭 강화했다.",
+          "whyMatters": "삼원계 중심 배터리 시장이 가성비 LFP로 다변화되는 흐름을 입증한 사례다. 면접에서 배터리 소재사의 제품 포트폴리오 다변화 및 수주 경쟁력 확보 전략으로 활용할 수 있다.",
+          "link": "https://news.mtn.co.kr/article/2026101522094894186",
+          "publishedAt": "2026-10-15T23:06:00.000Z"
+        },
+        {
+          "headline": "골드만삭스, 배터리 과잉 공급에 주요사 목표가 하향",
+          "whatHappened": "골드만삭스가 배터리 과잉 공급 장기화를 이유로 LG에너지솔루션 목표주가를 48만 원, 삼성SDI를 63만 원으로 내렸다. LG화학 목표가도 43만 원으로 10.4% 하향했다.",
+          "whyMatters": "배터리 업황 둔화 장기화에 따른 수익성 관리 필요성을 시사한다. 자기소개서나 면접에서 ESS 확대 등 비전기차 사업 다변화 및 원가 절감 대응책을 논리적으로 제시할 수 있다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=108331",
+          "publishedAt": "2026-10-16T00:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
