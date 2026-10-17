@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-17",
+  "generatedAt": "2026-10-17T00:57:50.661Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "국내 배터리 3사, LFP 양극재 국산화 가속",
+          "whatHappened": "국내 배터리 3사가 미 규제와 ESS 시장 대응을 위해 LFP 양극재 국산화에 속도를 내고 있다. 삼성SDI는 올해 초 엘앤에프와 약 1조 원 규모의 공급계약을 맺었다.",
+          "whyMatters": "중국이 독점하던 LFP 양극재의 공급망 안정성과 가격 경쟁력을 확보하는 계기다. 면접에서 미국 FEOC 규제 극복 및 배터리 포트폴리오 다변화 전략으로 제시하기 좋다.",
+          "link": "https://www.mediawatch.kr/news/article.html?no=261384",
+          "publishedAt": "2026-10-16T07:44:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 2027년 전고체 배터리 양산 목표",
+          "whatHappened": "글로벌 배터리 기업들의 전고체 배터리 상용화 경쟁이 가열되는 가운데, 한국의 삼성SDI는 울산 사업장을 중심으로 2027년 하반기 양산 체제 구축을 예고했다.",
+          "whyMatters": "게임체인저로 꼽히는 전고체 배터리의 시장 주도권을 선점하기 위한 핵심 행보다. 지원자가 삼성SDI 등 배터리사 면접 시 차세대 기술력 분석 소재로 활용할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026101709004028950c8c1c064d_1",
+          "publishedAt": "2026-10-17T00:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오게임즈 '도깨비의세계' 구글 매출 1위 달성",
+          "whatHappened": "카카오게임즈의 신작 MMORPG '도깨비의세계'가 출시 닷새 만에 구글플레이 매출 1위에 올랐다. 이용자의 성장 부담을 낮춘 시스템이 초기 흥행을 이끌었다.",
+          "whyMatters": "신작 흥행으로 플랫폼 실적 반등 발판을 마련하고 글로벌 진출을 추진한다. 면접 시 사용자 친화적 사업 모델 및 콘텐츠 플랫폼 전략 사례로 활용할 수 있다.",
+          "link": "https://www.newsis.com/view/NISX20261016_0003828547",
+          "publishedAt": "2026-10-17T00:00:00.000Z"
+        },
+        {
+          "headline": "네이버·카카오·토스, 255억 잠자는 선불충전금 환급",
+          "whatHappened": "금융당국과 네이버, 카카오, 토스가 255억 원 규모의 미사용 선불충전금 환급 절차를 진행한다. 앱 알림과 알림톡으로 잔액을 알리고 바로 환급을 지원한다.",
+          "whyMatters": "주요 간편결제 플랫폼의 금융 소비자 보호와 서비스 신뢰를 강화하는 계기다. 면접에서 빅테크 플랫폼의 ESG 경영 및 결제 서비스 개선 사례로 활용 가능하다.",
+          "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=266565",
+          "publishedAt": "2026-10-17T00:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신한금융, 롯데손보 인수에 1.2조원 투입하며 비은행 강화",
+          "whatHappened": "신한금융지주가 롯데손해보험 인수에 약 1조 2,000억 원을 투입했다. 투입 자본과 정상화 비용을 고려할 때 성패는 인수 후 실적과 통합 성과에 달려 있다.",
+          "whyMatters": "비은행 포트폴리오를 다각화해 금융그룹 간 경쟁 우위를 확보하려는 목적이다. 면접에서 금융지주의 M&A를 통한 비은행 강화 전략과 시너지 창출 방안으로 활용할 수 있다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=873538",
+          "publishedAt": "2026-10-16T23:00:00.000Z"
+        },
+        {
+          "headline": "카드론 금리 15% 육박…카드사 이자비용 순익 12.8% 압박",
+          "whatHappened": "기준금리 인상 여파로 카드론 금리가 15%에 육박했다. 대출 차환 과정에서 늘어난 이자비용은 카드사 당기순이익의 12.8%에 달해 조달 부담이 가중되고 있다.",
+          "whyMatters": "여신전문금융사의 조달비용 증가가 수익성에 직격탄을 주는 구조적 위험을 보여준다. 카드사 자소서 작성 시 금리 변동기 리스크 관리와 신사업 전략 논거로 유용하다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092172167",
+          "publishedAt": "2026-10-17T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 월 수출 12억 달러 돌파 속 수익성 과제",
+          "whatHappened": "K뷰티 화장품 월 수출액이 12억 달러를 돌파했으나 원화 강세와 물류비 상승으로 3분기 수익성 부담이 커졌다. 주요 ODM 기업들은 연말까지 생산 시설을 전량 가동 중이다.",
+          "whyMatters": "외형 성장과 함께 원가 관리 및 글로벌 유통망 효율화가 업계 핵심 과제로 떠올랐다. 면접에서 K뷰티의 글로벌 확장성 및 수익성 구조 개선 전략을 설명할 때 유용한 정보다.",
+          "link": "https://www.etoday.co.kr/news/view/2636582",
+          "publishedAt": "2026-10-16T22:00:00.000Z"
+        },
+        {
+          "headline": "한국 화장품, 폴란드 수출 2억 8240만 달러 달성",
+          "whatHappened": "식약처에 따르면 한국 화장품의 폴란드 수출액은 2억 8240만 달러(약 3775억 원)에 달하며 급성장했다. 폴란드는 유럽연합 내 최대 K뷰티 수입국으로 자리매김했다.",
+          "whyMatters": "기존 미·중 중심에서 유럽 신흥 시장으로 수출 다변화가 성공적으로 진행됨을 보여준다. 지원서 작성 시 K뷰티의 글로벌 영토 확장 및 현지화 마케팅 방안을 제시하기 좋다.",
+          "link": "https://www.g-enews.com/view.php?ud=202610170740179868fbbec65dfb_1",
+          "publishedAt": "2026-10-16T22:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
