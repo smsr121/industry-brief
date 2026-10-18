@@ -1,0 +1,93 @@
+{
+  "date": "2026-10-18",
+  "generatedAt": "2026-10-18T00:33:01.808Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자·SK하이닉스 주가 급락에 국민연금 평가액 182조 원 감소",
+          "whatHappened": "반도체 대형주 하락으로 국민연금 주식 평가액이 182조 원 감소했다. 삼성전자와 SK하이닉스에서만 131조 971억 원의 손실이 발생해 전체 감소액의 71.8%를 차지했다.",
+          "whyMatters": "글로벌 경기 불확실성과 반도체 업황 변동성이 주요 원인이다. 면접 시 반도체 사이클의 변동성에 대한 이해와 주가·실적 변동 대응 전략을 제시하는 데 활용할 수 있다.",
+          "link": "http://www.srtimes.kr/news/articleView.html?idxno=215050",
+          "publishedAt": "2026-10-18T00:08:00.000Z"
+        },
+        {
+          "headline": "삼성전자와 SKT, 저전력 AI 반도체 NPU 투자 확대",
+          "whatHappened": "AI 시장 성장에 따라 저전력 NPU 수요가 늘자 삼성전자는 딥엑스 출자 펀드에 72억 원을 유치했다. SKT와 포스코도 NPU 적용 및 AX 사업을 강화하고 있다.",
+          "whyMatters": "메모리를 넘어 AI 반도체 생태계 전반으로 기업들의 주도권 경쟁이 확대됨을 뜻한다. 자소서 작성 시 NPU 등 차세대 반도체 기술 동향 및 대응 역량을 강조할 수 있다.",
+          "link": "https://www.mk.co.kr/article/12178641",
+          "publishedAt": "2026-10-18T00:21:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 3분기 영업이익 7560억 원으로 실적 반등",
+          "whatHappened": "LG에너지솔루션이 3분기 매출 9조 6434억 원, 영업이익 7560억 원을 기록했다. 미국 AMPC 수혜금 4169억 원을 제외하고도 3391억 원의 영업이익을 거두며 반등했다.",
+          "whyMatters": "ESS 판매 호조로 전기차 수요 둔화를 극복하고 실적 회복 기반을 마련했다. 면접 시 배터리 기업의 포트폴리오 다변화 및 수익성 방어 전략을 설명하는 사례로 활용하기 좋다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026101803215291766",
+          "publishedAt": "2026-10-17T23:46:00.000Z"
+        },
+        {
+          "headline": "SK온, LFP 원가 낮추는 신공정 등 연구 성과 300여 편 공유",
+          "whatHappened": "SK온이 학술대회에서 LFP 원가를 낮추는 CNT 파우더 공정 등 300여 편의 연구 성과를 공유했다. 전고체 및 셀투팩 등 차세대 배터리 핵심 기술 개발에 박차를 가하고 있다.",
+          "whyMatters": "LFP 배터리 가격 경쟁력을 확보해 완성차 고객사를 다변화하려는 전략이다. 면접에서 K-배터리의 LFP 진출 및 차세대 기술 경쟁력 확보 방안을 논리적으로 제시할 때 유용하다.",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=281016",
+          "publishedAt": "2026-10-18T00:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 카톡 AI 12월 시범 운영 및 2030년 매출 1조 달성 추진",
+          "whatHappened": "카카오는 카카오톡 기반 AI 서비스를 12월 시범 운영한다. 이를 통해 2028년 AI 매출 비중 두 자릿수, 2030년 매출 1조 원 달성을 목표로 제시했다.",
+          "whyMatters": "메신저 중심에서 AI 플랫폼으로 전환하려는 핵심 비전이다. 카카오 및 IT 플랫폼 기업의 AI 직무 면접 시 사업 전략 분석 자료로 활용하기 적합하다.",
+          "link": "http://www.inews24.com/view/2016013",
+          "publishedAt": "2026-10-17T23:01:00.000Z"
+        },
+        {
+          "headline": "네이버·시스코, AI 반도체 기업 딥엑스에 8,200억 원 투자",
+          "whatHappened": "AI 반도체 기업 딥엑스가 네이버와 시스코 등으로부터 약 8,200억 원 규모의 시리즈D 투자를 유치했다. DX-M1 양산에 이어 글로벌 실적을 늘리고 있다.",
+          "whyMatters": "플랫폼 기업의 AI 반도체 생태계 확장 의지를 보여준다. 빅테크의 AI 인프라 및 테크 투자 전략을 파악해 자소서 작성과 면접 답변에 활용할 수 있다.",
+          "link": "https://www.mk.co.kr/article/12178641",
+          "publishedAt": "2026-10-18T00:21:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
