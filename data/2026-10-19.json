@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-19",
+  "generatedAt": "2026-10-19T00:41:16.580Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 소부장에 2조원 지원 및 8700억 팹 구축",
+          "whatHappened": "SK하이닉스가 소부장 기업에 2조원 규모 금융지원을 제공한다. 용인 반도체 클러스터에는 8700억원을 투입해 트리니티 팹을 구축할 예정이다.",
+          "whyMatters": "반도체 생태계 강화와 공급망 안정화를 위한 대규모 투자다. 면접 시 SK하이닉스의 상생 경영 및 국내 생산 인프라 확보 전략 사례로 활용할 수 있다.",
+          "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=322717",
+          "publishedAt": "2026-10-19T00:36:00.000Z"
+        },
+        {
+          "headline": "한미반도체, 미국 실리콘밸리에 법인 설립해 패키징 공략",
+          "whatHappened": "한미반도체가 미국 실리콘밸리에 현지 법인 한미USA를 개소했다. 북미 시장 내 첨단 패키징 장비 수요 증가와 현지 고객사 대응력을 높이기 위함이다.",
+          "whyMatters": "HBM 등 후공정 시장 확대에 따른 글로벌 거점 확보 행보다. 자소서나 면접에서 반도체 장비사의 해외 진출 및 첨단 패키징 시장 대응 사례로 언급하기 좋다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026101909302033123084322ec9_1",
+          "publishedAt": "2026-10-19T00:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "엘앤에프, 2027년까지 LFP 양극재 6만톤 생산능력 확보",
+          "whatHappened": "엘앤에프가 삼성SDI, SK온과 LFP 공급 계약을 맺고 2027년 상반기까지 연 6만톤 생산능력을 확보합니다. NCM과 LFP 투트랙 전략으로 시장 수요에 대응할 계획입니다.",
+          "whyMatters": "삼원계 중심에서 중저가 LFP로 사업 영역을 확장하는 양극재 업계의 포트폴리오 다변화 사례입니다. 면접에서 고객사 다변화 및 제품 라인업 확장 대응 전략으로 활용하기 좋습니다.",
+          "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/10/19/2026101980039.html",
+          "publishedAt": "2026-10-19T00:38:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 2027년 하반기 전고체 배터리 양산 가속화",
+          "whatHappened": "삼성SDI가 2027년 하반기 전고체 배터리 양산을 목표로 핵심 소재 공급망을 강화합니다. 해당 배터리를 전기차에 앞서 휴머노이드 로봇에 우선 적용해 초기 시장 선점에 나섭니다.",
+          "whyMatters": "꿈의 배터리로 불리는 전고체 상용화를 주도하며 적용 분야를 로보틱스로 넓히는 전략입니다. 면접 시 차세대 배터리 기술 격차 확보와 신시장 개척 사례로 활용할 수 있습니다.",
+          "link": "https://www.e-science.co.kr/news/articleView.html?idxno=137147",
+          "publishedAt": "2026-10-19T00:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDS, 2조원 규모 수주전 앞두고 노사 갈등 봉착",
+          "whatHappened": "삼성SDS가 3분기 실적 발표 전 2조 원 규모 금융·국방 사업 수주전을 치르는 상황에서 노사 갈등에 직면했다.",
+          "whyMatters": "대형 수주전은 실적과 시장 주도권에 직결되므로 취준생은 B2B 클라우드 시장의 경쟁 구도를 파악해야 한다. 면접에서 기업의 리스크 관리 및 경쟁사 대응 전략 논의에 활용 가능하다.",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=714552",
+          "publishedAt": "2026-10-19T00:38:00.000Z"
+        },
+        {
+          "headline": "M83, AI 인프라 수요로 반년 만에 매출 969억원 달성",
+          "whatHappened": "M83이 생성형 AI 확산에 따른 GPU 서버 수요 급증으로 지난해 연 매출인 969억 원을 반년 만에 달성했다.",
+          "whyMatters": "AI 인프라 수요가 IT·플랫폼 생태계의 실적 개선으로 이어지는 흐름을 입증한다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=675761",
+          "publishedAt": "2026-10-19T00:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "BNK금융지주, 3분기 실적 발표 맞춰 600억 자사주 매입 추진",
+          "whatHappened": "BNK금융지주가 오는 26일 3분기 실적 발표를 계기로 600억원 규모의 자사주 매입 계획을 공개할 예정이다. 주가 반등과 주주환원 정책 강화를 목표로 한다.",
+          "whyMatters": "금융지주사들의 자사주 매입 등 주주환원 정책 확대 기조를 보여준다. 금융권 취업 준비 시 은행권의 밸류업 프로그램 및 주주가치 제고 전략을 이해하는 데 유용하다.",
+          "link": "http://www.press9.kr/news/articleView.html?idxno=84448",
+          "publishedAt": "2026-10-19T00:06:00.000Z"
+        },
+        {
+          "headline": "핀다, 대원저축은행 품고 AI 기반 금융사 도약",
+          "whatHappened": "대출비교 플랫폼 핀다가 대원저축은행 인수를 위한 금융당국의 최종 승인 절차를 앞두고 있다. 인수가 완료되면 핀테크 기업 최초의 저축은행 인수 사례가 된다.",
+          "whyMatters": "핀테크와 전통 저축은행의 결합으로 AI 기반 금융 서비스 확대가 기대된다. 면접 시 핀테크 기업의 사업 다각화 및 규제 대응 전략의 사례로 활용할 수 있다.",
+          "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=322695",
+          "publishedAt": "2026-10-19T00:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 수출 111억 달러 돌파에 CJ온스타일 글로벌 공략 가속",
+          "whatHappened": "올해 1~3분기 화장품 수출액이 전년 대비 31.1% 증가한 111억 달러를 기록했다. 이에 CJ온스타일은 뷰티 상품을 앞세워 글로벌 시장 공략에 속도를 내고 있다.",
+          "whyMatters": "K뷰티 수출 호조 속 유통 플랫폼의 해외 진출 전략을 잘 보여준다. 면접에서 글로벌 이커머스 역량 및 K뷰티 판로 확대 방안을 제시하는 데 활용할 수 있다.",
+          "link": "https://www.newsq.co.kr/news/articleView.html?idxno=500483",
+          "publishedAt": "2026-10-19T00:26:00.000Z"
+        },
+        {
+          "headline": "원텍, 2445억 원 투자해 과천 신사옥 구축 및 뷰티 사업 확장",
+          "whatHappened": "원텍은 지난해 매출 1568억 원, 영업이익 517억 원을 기록한 뒤 2445억 원을 투자하기로 했다. 대표 브랜드 올리지오를 홈케어와 화장품으로 넓힐 계획이다.",
+          "whyMatters": "뷰티 의료기기 기업의 홈케어·화장품 분야 사업 다각화 행보를 입증한다. 뷰티테크 및 미용기기 연계 화장품 시장 분석 시 주요 사례로 제시하기 적합하다.",
+          "link": "https://www.news1.kr/bio/pharmaceutical-bio/6324031",
+          "publishedAt": "2026-10-19T00:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 3분기 영업이익 48.3% 증가하며 본업 경쟁력 회복 전망",
+          "whatHappened": "이마트 3분기 별도 총매출은 전년 대비 11.1% 증가한 5조 1035억 원, 영업이익은 48.3% 늘어난 1683억 원으로 전망됐다.",
+          "whyMatters": "오프라인 유통의 본업 경쟁력 강화가 수익성 개선의 핵심임을 보여준다. 유통업계 면접에서 할인점·창고형 마트의 효율화 전략과 자회사 수익성 개선 연계 방안을 설명할 때 활용할 수 있…",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=136368",
+          "publishedAt": "2026-10-19T00:08:00.000Z"
+        },
+        {
+          "headline": "롯데온, 창립 30주년 '온쇼페' 초반 방문 트래픽 20% 증가",
+          "whatHappened": "롯데온의 창립 30주년 행사 트래픽이 전년 동기 대비 20% 증가하고 신규 회원 수도 10% 늘었다. 30% 포인트백 등 차별화된 쇼핑 혜택 제공이 흥행으로 이어졌다.",
+          "whyMatters": "치열한 이커머스 시장에서 파격적 혜택을 통한 고객 유입과 플랫폼 활성화 효과를 보여준다. 자기소개서에서 이커머스 플랫폼의 회원 확보 및 마케팅 집객 전략 사례로 언급하기 좋다.",
+          "link": "https://www.etnews.com/20261019000041",
+          "publishedAt": "2026-10-19T00:23:00.000Z"
+        }
+      ]
+    }
+  ]
+}
