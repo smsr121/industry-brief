@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-21",
+  "generatedAt": "2026-10-21T01:11:47.037Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 테슬라 22조원 파운드리 수주 속 머스크 '테라팹' 속도전",
+          "whatHappened": "테슬라가 2028년 반도체 양산을 위해 장비 인도를 앞당긴다. 삼성전자는 지난해 테슬라와 22조 7,648억 원 규모의 파운드리 공급 계약을 맺은 주요 파트너다.",
+          "whyMatters": "빅테크의 반도체 생산 속도전은 파운드리 수주 확대와 기술 검증의 기회다. 면접에서 파운드리 첨단 공정 경쟁력과 글로벌 고객사 확보 전략을 제시할 수 있다.",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=754353",
+          "publishedAt": "2026-10-21T01:02:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스 협력사에 4대 은행 2조 원 규모 금융 지원",
+          "whatHappened": "4대 시중은행이 SK하이닉스 협력기업에 총 2조 원 규모의 금융 지원을 진행한다. 이번 지원은 국내 반도체 생태계의 자금난 해소와 상생 협력을 목적으로 추진된다.",
+          "whyMatters": "반도체 생태계 안정화와 소부장 협업이 기업 경쟁력의 핵심으로 부상했다. 자기소개서나 면접에서 공급망 상생 관리 및 반도체 벨트 구축 이슈로 활용하기 좋다.",
+          "link": "https://www.sedaily.com/article/20104147?ref=naver",
+          "publishedAt": "2026-10-21T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}

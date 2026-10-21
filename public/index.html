@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#eeeeef">
-<meta name="description" content="취업 준비를 위한 산업별 핵심 변화 — 2026-10-20">
-<title>오늘의 산업 브리핑 · 2026-10-20</title>
+<meta name="description" content="취업 준비를 위한 산업별 핵심 변화 — 2026-10-21">
+<title>오늘의 산업 브리핑 · 2026-10-21</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -225,14 +225,90 @@ body{
 <div class="frame">
 
   <header class="head">
-    <p class="head-date">2026-10-20</p>
+    <p class="head-date">2026-10-21</p>
     <h1 class="head-title">오늘의 산업 브리핑</h1>
   </header>
 
   
-  <main class="stage stage-empty">
-    <p class="empty">오늘은 정리된 소식이 없습니다.</p>
+  <main class="stage" id="stage">
+    <div class="peek peek-prev" id="peekPrev" aria-hidden="true"></div>
+    <div class="peek peek-next" id="peekNext" aria-hidden="true"></div>
+
+    <button class="nav nav-prev" id="navPrev" type="button" aria-label="이전 카테고리">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="nav nav-next" id="navNext" type="button" aria-label="다음 카테고리">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+
+    <div class="deck" id="deck">
+      <article class="card is-active" style="--hue:250;--img:url('https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="0" data-item="0">
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">반도체/전자</span>
+            <div class="front-foot">
+              <h2 class="headline">삼성전자, 테슬라 22조원 파운드리 수주 속 머스크 '테라팹' 속도전</h2>
+              <p class="card-date">2026.10.21</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 삼성전자, 테슬라 22조원 파운드리 수주 속 머스크 '테라팹' 속도전"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">반도체/전자</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">테슬라가 2028년 반도체 양산을 위해 장비 인도를 앞당긴다. 삼성전자는 지난해 테슬라와 22조 7,648억 원 규모의 파운드리 공급 계약을 맺은 주요 파트너다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">빅테크의 반도체 생산 속도전은 파운드리 수주 확대와 기술 검증의 기회다. 면접에서 파운드리 첨단 공정 경쟁력과 글로벌 고객사 확보 전략을 제시할 수 있다.</p>
+              </div>
+              <a class="src" href="https://www.econovill.com/news/articleView.html?idxno=754353" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:250;--img:url('https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="0" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">반도체/전자</span>
+            <div class="front-foot">
+              <h2 class="headline">SK하이닉스 협력사에 4대 은행 2조 원 규모 금융 지원</h2>
+              <p class="card-date">2026.10.21</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: SK하이닉스 협력사에 4대 은행 2조 원 규모 금융 지원"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">반도체/전자</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">4대 시중은행이 SK하이닉스 협력기업에 총 2조 원 규모의 금융 지원을 진행한다. 이번 지원은 국내 반도체 생태계의 자금난 해소와 상생 협력을 목적으로 추진된다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">반도체 생태계 안정화와 소부장 협업이 기업 경쟁력의 핵심으로 부상했다. 자기소개서나 면접에서 공급망 상생 관리 및 반도체 벨트 구축 이슈로 활용하기 좋다.</p>
+              </div>
+              <a class="src" href="https://www.sedaily.com/article/20104147?ref=naver" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <button class="vpeek" id="vpeek" type="button" aria-label="같은 카테고리의 다음 소식">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
   </main>
+
+  <p class="catlabel" id="catLabel" aria-live="polite">반도체/전자</p>
+
+  <div class="dots" id="catDots" aria-hidden="true"><span class="dot is-on" data-catdot="0"></span></div>
+  <div class="dots dots-sm" id="cardDots" aria-hidden="true"></div>
+
+  <script id="briefData" type="application/json">[{"label":"반도체/전자","hue":250,"count":2}]</script>
 
   <footer class="foot">
     <a class="foot-link" href="./archive.html">지난 브리핑 보기</a>
@@ -240,6 +316,165 @@ body{
 
 </div>
 </div>
+<script>
+(function(){
+  var data = JSON.parse(document.getElementById('briefData').textContent);
+  var deck = document.getElementById('deck');
+  var stage = document.getElementById('stage');
+  var peekPrev = document.getElementById('peekPrev');
+  var peekNext = document.getElementById('peekNext');
+  var vpeek = document.getElementById('vpeek');
+  var catLabel = document.getElementById('catLabel');
+  var catDots = document.getElementById('catDots');
+  var cardDots = document.getElementById('cardDots');
+  var cards = Array.prototype.slice.call(deck.querySelectorAll('.card'));
 
+  var cat = 0, item = 0, locked = false, unlockTimer = 0;
+  var sx = 0, sy = 0, tracking = false, swiped = false;
+  var SETTLE = 'transform .55s cubic-bezier(.22,1,.36,1), opacity .5s ease';
+
+  function show(){
+    cards.forEach(function(el){
+      var on = +el.dataset.cat === cat && +el.dataset.item === item;
+      el.hidden = !on;
+      el.classList.toggle('is-active', on);
+      el.classList.remove('is-flipped');
+      var back = el.querySelector('.flip-back');
+      var src = el.querySelector('.src');
+      if (back) back.tabIndex = -1;
+      if (src) src.tabIndex = -1;
+      var front = el.querySelector('.flip-front');
+      if (front){
+        front.tabIndex = on ? 0 : -1;
+        front.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    var n = data.length;
+    peekPrev.style.setProperty('--hue', data[(cat - 1 + n) % n].hue);
+    peekNext.style.setProperty('--hue', data[(cat + 1) % n].hue);
+    vpeek.style.setProperty('--hue', data[cat].hue);
+    catLabel.textContent = data[cat].label;
+
+    Array.prototype.forEach.call(catDots.children, function(d, i){
+      d.classList.toggle('is-on', i === cat);
+    });
+
+    var count = data[cat].count;
+    cardDots.innerHTML = '';
+    for (var i = 0; i < count; i++){
+      var d = document.createElement('span');
+      d.className = 'dot' + (i === item ? ' is-on' : '');
+      cardDots.appendChild(d);
+    }
+
+    vpeek.hidden = count < 2;
+    vpeek.classList.toggle('is-up', item > 0);
+    vpeek.setAttribute('aria-label', item > 0 ? '이전 소식으로' : '같은 카테고리의 다음 소식');
+  }
+
+  // 백그라운드 탭에서는 requestAnimationFrame이 멈춘다.
+  // rAF로 되돌리면 카드가 opacity:0 상태로 갇히므로, 강제 리플로우로 동기 처리한다.
+  function slide(dx, dy){
+    if (locked) return false;
+    locked = true;
+
+    deck.style.transition = 'none';
+    deck.style.transform = 'translate(calc(-50% + ' + dx + 'px), calc(-50% + ' + dy + 'px)) scale(.92)';
+    deck.style.opacity = '0';
+    show();
+
+    void deck.offsetWidth; // 위 상태를 확정시킨다
+
+    deck.style.transition = SETTLE;
+    deck.style.transform = 'translate(-50%,-50%) scale(1)';
+    deck.style.opacity = '1';
+
+    clearTimeout(unlockTimer);
+    unlockTimer = setTimeout(unlock, 600);
+    return true;
+  }
+
+  // 타이머가 지연돼도 전환이 끝나면 즉시 잠금을 푼다.
+  function unlock(){
+    clearTimeout(unlockTimer);
+    locked = false;
+    deck.style.opacity = '1';
+    deck.style.transform = 'translate(-50%,-50%) scale(1)';
+  }
+  deck.addEventListener('transitionend', function(e){
+    if (e.target === deck && e.propertyName === 'transform') unlock();
+  });
+
+  // 탭에 다시 돌아왔을 때 전환이 중간에 멈춰 있었다면 복구한다.
+  document.addEventListener('visibilitychange', function(){
+    if (!document.hidden) unlock();
+  });
+
+  function nextCat(){ if(locked) return; var n=data.length; cat=(cat+1)%n; item=0; slide(90,0); }
+  function prevCat(){ if(locked) return; var n=data.length; cat=(cat-1+n)%n; item=0; slide(-90,0); }
+  function toggleItem(){
+    if (locked) return;
+    var count = data[cat].count;
+    if (count < 2) return;
+    var down = item === 0;
+    item = down ? 1 : 0;
+    slide(0, down ? 90 : -90);
+  }
+
+  document.getElementById('navNext').addEventListener('click', nextCat);
+  document.getElementById('navPrev').addEventListener('click', prevCat);
+  vpeek.addEventListener('click', toggleItem);
+
+  deck.addEventListener('click', function(e){
+    // 스와이프 직후에도 click이 뒤따라 발생해 카드가 의도치 않게 뒤집히는 것을 막는다.
+    if (swiped){ swiped = false; return; }
+    var btn = e.target.closest('.flip');
+    if (!btn) return;
+    var card = btn.closest('.card');
+    var flipped = card.classList.toggle('is-flipped');
+    var front = card.querySelector('.flip-front');
+    var back = card.querySelector('.flip-back');
+    var src = card.querySelector('.src');
+    front.setAttribute('aria-expanded', String(flipped));
+    front.tabIndex = flipped ? -1 : 0;
+    back.tabIndex = flipped ? 0 : -1;
+    if (src) src.tabIndex = flipped ? 0 : -1;
+    (flipped ? back : front).focus();
+  });
+
+  document.addEventListener('keydown', function(e){
+    var t = e.target;
+    // 링크나 아카이브 목록에 포커스가 있을 때는 브라우저 기본 동작을 막지 않는다.
+    if (t && typeof t.closest === 'function' && t.closest('a')) return;
+    if (e.key === 'ArrowRight'){ e.preventDefault(); nextCat(); }
+    else if (e.key === 'ArrowLeft'){ e.preventDefault(); prevCat(); }
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){ e.preventDefault(); toggleItem(); }
+  });
+
+  stage.addEventListener('pointerdown', function(e){
+    if (e.target.closest('a')) return;
+    sx = e.clientX; sy = e.clientY; tracking = true; swiped = false;
+  });
+
+  // pointerup은 window에서 받는다. stage 밖에서 손을 떼도 추적이 남지 않는다.
+  // (setPointerCapture는 click의 타깃까지 바꿔 카드 뒤집기를 깨뜨리므로 쓰지 않는다.)
+  window.addEventListener('pointerup', function(e){
+    if (!tracking) return;
+    tracking = false;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 40){
+      swiped = true;
+      dx < 0 ? nextCat() : prevCat();
+    } else if (Math.abs(dy) > 40){
+      swiped = true;
+      toggleItem();
+    }
+  });
+  window.addEventListener('pointercancel', function(){ tracking = false; });
+
+  show();
+})();
+</script>
 </body>
 </html>
