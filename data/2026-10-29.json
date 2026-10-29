@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-29",
+  "generatedAt": "2026-10-29T02:03:56.936Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 3분기 영업이익 107.4조원 사상 최대 실적 달성",
+          "whatHappened": "삼성전자가 3분기 영업이익 107조 4405억 원으로 사상 최대를 기록했다. DS부문이 매출 147조 1000억 원, 영업이익 106조 5000억 원을 거두며 실적을 견인했다.",
+          "whyMatters": "AI 메모리 수요 급증이 실적으로 증명되어 관련 사업부의 채용 수요 확대가 기대된다. 면접에서 반도체 초호황기 속 DS부문의 성과와 본인의 직무 기여 방안을 연결할 수 있다.",
+          "link": "https://www.inthenews.co.kr/news/article.html?no=93703",
+          "publishedAt": "2026-10-29T02:00:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 2나노 파운드리 수주 과제 전년 대비 2배 이상 확대",
+          "whatHappened": "삼성전자는 올해 2나노 파운드리 수주 과제 수가 전년 대비 2배 이상 늘어났다고 밝혔다. AI와 HPC 고객 확대로 내년 해당 매출 비중은 50% 이상으로 증가할 전망이다.",
+          "whyMatters": "선단 공정 주도권 확보가 파운드리 반등의 핵심임을 보여준다. 자기소개서 작성 시 2나노 이하 미세 공정 경쟁력과 AI 반도체 시장 대응 전략을 분석해 작성하기에 적합하다.",
+          "link": "https://biz.chosun.com/it-science/ict/2026/10/29/IL7APUUWNZBEDCVAZIZ6XPOXOQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "publishedAt": "2026-10-29T01:57:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, ESS 판매 호조로 3분기 영업이익 4078억 흑자 전환",
+          "whatHappened": "삼성SDI는 올해 3분기 매출 4조 6856억 원, 영업이익 4078억 원을 기록하며 흑자 전환했다. AI 데이터센터 및 미국 ESS용 배터리 수주 확대가 실적 개선을 이끌었다.",
+          "whyMatters": "전기차 캐즘 속 ESS 중심 포트폴리오 전환의 중요성을 보여준다. 면접 시 ESS 및 전고체 등 신시장 개척 전략에 대한 이해를 피력하기 적합하다.",
+          "link": "https://www.g-enews.com/view.php?ud=202610291033344459139bf6e4b2_1",
+          "publishedAt": "2026-10-29T02:00:00.000Z"
+        },
+        {
+          "headline": "SK온, 3분기 영업손실 805억원 기록…LFP·ESS로 반등 모색",
+          "whatHappened": "SK온은 3분기 매출 1조 5263억 원, 영업손실 805억 원을 기록해 적자를 이어갔다. 배터리 판매량 감소가 영향을 미쳤으나 북미 ESS 및 LFP 계약으로 개선을 추진한다.",
+          "whyMatters": "NCM 중심에서 LFP 및 ESS로 사업 체질을 개선하는 업계 흐름을 반영한다. 자소서 작성 시 배터리 수익성 다변화 전략에 대한 분석 자료로 활용할 수 있다.",
+          "link": "https://www.fnnews.com/news/202610291055199414",
+          "publishedAt": "2026-10-29T01:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDS, 3분기 매출 3조 7725억 기록하며 전년비 11.2% 증가",
+          "whatHappened": "삼성SDS가 3분기 매출 3조 7725억 원을 기록하며 전년 동기 대비 11.2% 증가했다.",
+          "whyMatters": "클라우드와 AI 솔루션 중심의 체질 개선이 실적으로 입증되었다. 삼성SDS IT서비스 직군 면접 시 AX 전환 사례와 AI 서비스 확장 전략을 분석해 활용할 수 있다.",
+          "link": "https://www.etoday.co.kr/news/view/2641632",
+          "publishedAt": "2026-10-29T01:56:00.000Z"
+        },
+        {
+          "headline": "한컴, AI 플랫폼 노마디안으로 미국 시장 공략 본격화",
+          "whatHappened": "한글과컴퓨터가 AI 워크포스 플랫폼 노마디안을 앞세워 글로벌 시장에 진출한다. 오는 12월 미국 현지 베타 서비스를 시작하고 내년 3월 글로벌 상용 버전을 출시할 계획이다.",
+          "whyMatters": "기존 오피스 소프트웨어를 넘어 글로벌 AI 플랫폼 기업으로 도약하려는 시도다. 한컴 등 IT기업 자소서 작성 시 글로벌 AI 에이전트 시장 진출 전략을 강조하기 유용하다.",
+          "link": "https://www.newspim.com/news/view/20261029000435",
+          "publishedAt": "2026-10-29T01:41:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 사상 최대 실적 달성 속 이재근 차기 회장 체제 전환",
+          "whatHappened": "KB금융이 사상 최대 실적과 주주환원 확대를 기록한 가운데 다음 달 이재근 차기 회장 체제로 전환한다.",
+          "whyMatters": "리더십 교체기 속 금융지주의 비은행 및 글로벌 확장 전략과 실적 성장의 연관성을 이해할 수 있다.",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=156628",
+          "publishedAt": "2026-10-29T01:56:00.000Z"
+        },
+        {
+          "headline": "금융당국의 20년 만의 규제 개편으로 캐피탈사 사업 재편 추진",
+          "whatHappened": "금융당국이 20년 가까이 유지된 규제를 개선하기로 하면서 캐피탈사의 렌터카 시장 진출과 사업 다각화 길이 열렸다.",
+          "whyMatters": "여신금융업계의 조달비용 부담 극복과 신사업 확장 흐름을 파악할 수 있다. 캐피탈 및 여신업계 지원 시 시장 변화에 따른 신규 수익원 발굴 및 규제 대응 전략 관련 역량을 강조하기…",
+          "link": "https://www.ekn.kr/web/view.php?key=20261029027222542",
+          "publishedAt": "2026-10-29T01:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "중소기업 3분기 화장품 수출 28.6% 증가하며 역대 최대 달성",
+          "whatHappened": "올해 3분기 중소기업 수출액이 334억 3천만 달러로 역대 최대를 기록했다. 조업일수 감소에도 K-뷰티 자체 브랜드 인기에 힘입어 화장품 수출이 28.6% 늘며 실적을 이끌었다.",
+          "whyMatters": "해외 시장 내 독립 뷰티 브랜드의 입지가 강화되고 있음을 보여준다. 지원자는 글로벌 직무 면접에서 K-뷰티의 유통 채널 다변화 및 현지화 마케팅 전략을 주요 논제로 활용할 수 있다…",
+          "link": "http://www.00news.co.kr/news/articleView.html?idxno=107564",
+          "publishedAt": "2026-10-29T01:44:00.000Z"
+        },
+        {
+          "headline": "CJ올리브영, 성수동에 185평 규모 웰니스 매장 올리브베러 오픈",
+          "whatHappened": "CJ올리브영이 성수동에 4개 층, 185평 규모의 웰니스 큐레이팅 매장 올리브베러 성수점을 연다. 젊은 소비자와 외국인을 겨냥해 체험형 콘텐츠를 대폭 강화한 전략이다.",
+          "whyMatters": "뷰티 유통이 단순 판매에서 웰니스 체험 플랫폼으로 확장됨을 보여준다. 면접 시 오프라인 점포의 고객 경험 차별화 전략 및 외국인 관광객 타깃 마케팅 방안으로 제시하기 좋다.",
+          "link": "https://www.donga.com/news/Economy/article/all/20261029/134930805/1",
+          "publishedAt": "2026-10-29T01:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 몽골 노브랜드 매출 100억 돌파하며 해외 확장",
+          "whatHappened": "이마트의 노브랜드 상품이 지난해 몽골에서 매출 100억 원을 돌파하며 성과를 냈다. 올해는 매출 120억 원 이상을 거둘 것으로 기대되며 전문점 확장에 박차를 가하고 있다.",
+          "whyMatters": "내수 시장 한계를 극복하기 위한 해외 진출 전략의 핵심 사례다. 면접 시 PB 브랜드의 해외 유통망 확장 및 글로벌 성장 동력 확보 전략을 설명하는 소재로 유용하다.",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=752876",
+          "publishedAt": "2026-10-29T00:18:00.000Z"
+        },
+        {
+          "headline": "중기부, 188개 수출전략품목에 유통 대기업 판로 지원",
+          "whatHappened": "중소벤처기업부가 983개 신청 기업 중 188개 K-수출전략품목을 선정했다. 올리브영, 신세계, 롯데 등 유통 대기업의 해외 판로와 팝업스토어를 활용해 수출을 지원한다.",
+          "whyMatters": "유통 대기업과 중소기업의 동반성장 및 K-소비재 해외 수출 생태계 조성을 보여준다. 자소서나 면접에서 대기업의 상생 협력 및 글로벌 유통망 활용 방안으로 제시하기 좋다.",
+          "link": "https://www.hellot.net/news/article.html?no=115868",
+          "publishedAt": "2026-10-29T00:24:00.000Z"
+        }
+      ]
+    }
+  ]
+}
