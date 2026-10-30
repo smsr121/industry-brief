@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-30",
+  "generatedAt": "2026-10-30T02:19:10.167Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, AI 반도체 주도권 확보 위해 84조 원 시설투자 단행",
+          "whatHappened": "삼성전자가 AI 반도체 시장 주도권을 확보하기 위해 올해 시설투자에 총 84조 원을 단행한다.",
+          "whyMatters": "대규모 CAPEX 집행은 차세대 메모리 주도권 다툼에서 기술 격차를 넓히려는 전략이다.",
+          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=621994",
+          "publishedAt": "2026-10-30T02:16:00.000Z"
+        },
+        {
+          "headline": "한미반도체, AI 장비 수요 폭증으로 3분기 영업이익률 50% 돌파",
+          "whatHappened": "한미반도체가 고대역폭메모리(HBM)용 TC 본더 공급 확대에 힘입어 올 3분기 매출 1810억 원, 영업이익 908억 원을 달성했다.",
+          "whyMatters": "AI 반도체 생태계에서 핵심 패키징 장비의 독점적 가치가 입증된 사례다. 자소서 작성 시 소부장 공급망의 중요성과 HBM 공정 내 핵심 장비의 역할에 대한 이해도를 어필하기에 유용…",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092173171",
+          "publishedAt": "2026-10-30T02:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 3분기 영업이익 4079억 달성하며 전력망 ESS 호조 증명",
+          "whatHappened": "삼성SDI가 3분기 전 분기 대비 2배 증가한 4079억 원의 영업이익을 올렸다. 전기차 캐즘 속에서 전력망 중심의 ESS 사업이 호조를 보이며 실적 반등을 이끌었다.",
+          "whyMatters": "캐즘 돌파구로서 ESS 사업의 중요성을 보여주는 사례다. 면접 시 배터리사의 포트폴리오 다변화 전략과 사업별 대응 방향을 설명하는 핵심 근거로 활용할 수 있다.",
+          "link": "https://www.impacton.net/news/articleView.html?idxno=30470",
+          "publishedAt": "2026-10-30T01:50:00.000Z"
+        },
+        {
+          "headline": "포스코퓨처엠, 삼성SDI와 6조 원 LFP 양극재 공급계약 체결",
+          "whatHappened": "포스코퓨처엠이 삼성SDI와 6조 원 규모의 LFP 양극재 장기 공급계약을 체결했다. 이에 맞춰 신규 공장 건립 대신 기존 설비를 LFP 생산라인으로 전환해 투자를 효율화한다.",
+          "whyMatters": "LFP 양극재 전환으로 원가 경쟁력을 확보하려는 업계 흐름을 반영한다. 자소서 작성 시 소재사의 원가 절감 전략과 라인 전환 효율성 이슈를 강조할 수 있다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=878082",
+          "publishedAt": "2026-10-30T01:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KT, 기업 AI 도입 문턱 낮춘 AX 플랫폼 '토큰팩토리' 정식 출시",
+          "whatHappened": "KT가 기업용 AX 플랫폼 토큰팩토리를 정식 출시했다. 기업이 AI 모델을 선택하고 비용을 관리할 수 있으며, 출시 기념으로 AI 모델 7종의 이용료를 30% 할인한다.",
+          "whyMatters": "기업의 B2B AI 솔루션 도입이 확대되는 추세를 보여준다. 통신·IT기업 지원 시 AI 인프라 플랫폼 사업 및 B2B 수익 모델 다각화 전략에 대한 이해를 어필할 수 있다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026103010394305232",
+          "publishedAt": "2026-10-30T02:01:00.000Z"
+        },
+        {
+          "headline": "한컴, AI 팀원 12명 탑재한 '노마디안'으로 미국 시장 진출",
+          "whatHappened": "한글과컴퓨터가 AI 직원 12명을 탑재한 노마디안을 공개하며 미국 시장 공략에 나섰다. 한컴은 오는 2027년 3월 글로벌 유료 서비스 출시를 목표로 개발을 추진한다.",
+          "whyMatters": "국내 IT 서비스 기업의 해외 진출과 SaaS 중심 체질 개선을 보여준다. 면접에서 소프트웨어 기업의 글로벌 AI 에이전트 시장 경쟁력 강화 방안으로 활용하기 적합하다.",
+          "link": "http://www.dailypop.kr/news/articleView.html?idxno=103919",
+          "publishedAt": "2026-10-30T02:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "5대 금융지주, 3분기 누적 순익 역대 최대 및 주주환원 확대",
+          "whatHappened": "5대 금융지주의 3분기 누적 이자이익이 40.5조 원을 기록하며 역대 최대 순이익을 달성했다.",
+          "whyMatters": "금융권의 안정적인 이익 창출력과 강화된 주주환원 정책을 보여주는 지표다. 면접 시 금융지주의 수익 구조 이해와 주주가치 제고 전략을 연계해 설명할 수 있다.",
+          "link": "http://www.seouleconews.com/news/articleView.html?idxno=94690",
+          "publishedAt": "2026-10-30T02:14:00.000Z"
+        },
+        {
+          "headline": "키움증권, 3분기 누적 순이익 1조 3965억 원으로 61% 증가",
+          "whatHappened": "키움증권의 3분기 누적 순이익이 전년 대비 61% 증가한 1조 3965억 원을 기록했다.",
+          "whyMatters": "리테일뿐만 아니라 IB 부문 체질 개선을 통한 수익 다변화 성과를 보여준다. 증권사 지원 시 브로커리지 의존도를 낮추고 종합금융사로 도약하는 사업 전략을 분석하기 좋다.",
+          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=100279",
+          "publishedAt": "2026-10-30T02:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
