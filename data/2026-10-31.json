@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-31",
+  "generatedAt": "2026-10-31T01:57:48.093Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 3분기 영업이익 7560억원 달성하며 성장세 유지",
+          "whatHappened": "LG에너지솔루션은 3분기 매출 9조6434억원, 영업이익 7560억원을 기록해 전년 대비 각각 59.0%, 25.7% 증가했다.",
+          "whyMatters": "전기차 시장 변동성 속에서 미국 정책 활용도가 실적을 좌우함을 보여준다. 취업 준비 시 북미 생산 거점 확대와 IRA 세액공제 대응 전략을 면접 답변 소재로 활용할 수 있다.",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=424699",
+          "publishedAt": "2026-10-31T01:36:00.000Z"
+        },
+        {
+          "headline": "배터리 3사 3분기 실적 엇갈림… ESS 사업 유무가 수익성 갈라",
+          "whatHappened": "3분기 LG에너지솔루션은 7560억원, 삼성SDI는 3619억원의 영업이익을 기록했으나 SK온은 홀로 적자를 냈다. ESS 사업을 통한 수익원 다변화 여부가 실적 희비를 갈랐다.",
+          "whyMatters": "전기차 캐즘 속에서 ESS 사업 다각화가 배터리 기업의 생존 및 수익성 확보의 핵심임을 시사한다. 자기소개서에서 사업 포트폴리오 다변화 역량과 시장 분석력을 강조할 수 있다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=2023092173237",
+          "publishedAt": "2026-10-30T21:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
