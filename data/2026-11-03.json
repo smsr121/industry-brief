@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-03",
+  "generatedAt": "2026-11-03T03:50:05.806Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성·SK하이닉스, AI 추론 특수로 SSD 수출 9개월 연속 세자릿수 증가",
+          "whatHappened": "AI 추론 과정의 데이터 증가로 SSD 수출이 9개월 연속 세자릿수 성장률을 기록했다. HBM과 D램에 이어 낸드플래시 기반 제품도 반도체 수출 성장을 주도하고 있다.",
+          "whyMatters": "AI 수혜가 D램에서 낸드로 확장되는 시장 흐름을 시사한다. 면접 시 삼성전자와 SK하이닉스의 낸드 및 SSD 사업 전략과 메모리 포트폴리오 다변화 대응책을 강조할 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10923812?ref=naver",
+          "publishedAt": "2026-11-03T03:01:00.000Z"
+        },
+        {
+          "headline": "삼성·SK하이닉스, 빅테크의 65조원 AI 투자 확대로 HBM 수혜 기대",
+          "whatHappened": "메타, 오라클 등이 AI 데이터센터 증설을 위해 65조원 규모의 자금 조달을 추진한다.",
+          "whyMatters": "시장 우려와 달리 빅테크의 AI 투자 확대가 계속됨을 보여준다. 취준생은 자소서나 면접에서 주요 고객사 대상 HBM 수주 경쟁력과 메모리 업계의 AI 생태계 영향력을 설명할 때 활…",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=560582",
+          "publishedAt": "2026-11-03T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 3분기 영업이익 7560억원으로 전년비 25.7% 증가",
+          "whatHappened": "LG에너지솔루션이 3분기 매출 9조 6434억 원, 영업이익 7560억 원을 기록해 전년 대비 25.7% 증가했다.",
+          "whyMatters": "캐즘 여파 속에서 ESS 사업 확대를 통한 포트폴리오 다변화의 중요성을 보여준다.",
+          "link": "http://www.newsdream.kr/news/articleView.html?idxno=121379",
+          "publishedAt": "2026-11-03T03:26:00.000Z"
+        },
+        {
+          "headline": "엘앤에프, LG엔솔과 1조 350억원 규모 LFP 양극재 공급계약 체결",
+          "whatHappened": "엘앤에프가 LG에너지솔루션과 약 1조 350억 원 규모의 LFP 양극재 공급계약을 체결했다.",
+          "whyMatters": "보급형 전기차 및 ESS 시장 확대로 LFP 양극재 국산화 및 수주 경쟁이 본격화됨을 의미한다.",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=755833",
+          "publishedAt": "2026-11-03T02:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "쿠팡, 분기 매출 98억 달러 예고하며 실적 반등 성공",
+          "whatHappened": "쿠팡이 일회성 악재를 극복하고 분기 매출 98억 달러를 예고하며 흑자 전환에 성공했다. 커머스 본업의 외형 성장이 지속되면서 가파른 성장세를 이어가는 모습이다.",
+          "whyMatters": "악재 극복 후 커머스 플랫폼의 본업 경쟁력을 입증한 사례다. 유통·플랫폼 분야 취준생은 실적 반등 요인과 성장 전략을 분석해 면접 답변에 활용할 수 있다.",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=284290",
+          "publishedAt": "2026-11-03T02:36:00.000Z"
+        },
+        {
+          "headline": "국내 AI 앱 경쟁 가열, 챗GPT 77만 명 증가·클로드 23% 급증",
+          "whatHappened": "국내 AI 앱 시장에서 챗GPT 사용자가 77만 명 증가하고 클로드 이용자가 23% 급증했다. 오픈AI와 앤트로픽 등 글로벌 기업의 기술 경쟁으로 시장이 급성장하고 있다.",
+          "whyMatters": "AI 플랫폼 서비스의 이용자 확보 경쟁이 가속화되고 있음을 보여준다. IT/플랫폼 지원자는 생성형 AI 도입과 서비스 차별화 전략을 면접에서 강조할 수 있다.",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16266895",
+          "publishedAt": "2026-11-03T02:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "하나금융, 3분기 수수료이익 2조1428억으로 29.8% 증가",
+          "whatHappened": "하나금융지주의 3분기 누적 수수료이익이 2조1428억 원으로 전년 동기 대비 29.8% 늘었다. 지주 성장률이 하나은행보다 2.6배 높게 나타나며 비은행 비중을 확대한 결과다.",
+          "whyMatters": "이자이익 의존도를 낮추는 수익 다변화 성공 사례다. 금융권 면접에서 비은행 포트폴리오 강화 및 수수료 기반 이익 구조 개선 전략을 설명할 때 유용하다.",
+          "link": "https://sateconomy.co.kr/news/view/1065580245209138",
+          "publishedAt": "2026-11-03T03:40:00.000Z"
+        },
+        {
+          "headline": "신한금융, 롯데손보 인수로 연 500억 손실 극복 추진",
+          "whatHappened": "신한금융이 신한EZ손보의 연간 400억~500억 원대 적자를 메우고자 롯데손해보험을 인수했다. 외부 조달 없는 인수로 재무 안정성과 비보험 경쟁력을 동시에 확보했다.",
+          "whyMatters": "손해보험 라인업을 강화해 그룹 비이자이익을 확대하는 전략적 M&A다. 금융지주 자소서나 면접에서 사업 다각화 및 자본 효율성 모범 사례로 활용하기 좋다.",
+          "link": "https://www.tleaves.co.kr/news/articleView.html?idxno=10090",
+          "publishedAt": "2026-11-03T02:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 역직구액 6,363억 원 기록하며 해외 수요 급증",
+          "whatHappened": "해외 역직구 시장에서 화장품 매출이 전년 대비 47.1% 늘어난 6,363억 원을 기록하며 성장을 견인했다.",
+          "whyMatters": "글로벌 소비자들의 K뷰티 온라인 직접 구매가 급증했음을 보여준다. 면접 시 글로벌 이커머스 채널 확장 전략이나 해외 역직구 마케팅 방안을 제안하는 핵심 근거로 활용할 수 있다.",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000079128",
+          "publishedAt": "2026-11-03T02:32:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽, 설화수 '세포 정체성' 안티에이징 연구 발표",
+          "whatHappened": "아모레퍼시픽이 제2회 설화수 롱제비티 심포지엄을 열고 피부 노화를 세포 기능 관점으로 재규정했다.",
+          "whyMatters": "단순 케어를 넘어 세포 안티에이징으로 연구 패러다임을 넓혀 프리미엄 경쟁력을 강화했다. 아모레퍼시픽 지원 시 차세대 뷰티 R&D와 브랜드 고도화 전략의 이해도를 어필할 수 있다.",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611030946391710331",
+          "publishedAt": "2026-11-03T02:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 저PBR 0.15배 속 본업 실적 개선 본격화",
+          "whatHappened": "이마트는 PBR이 0.15배로 자산 대비 주가가 낮으나, 최근 할인점과 트레이더스의 기존점 성장률이 상승하며 본업 실적이 개선되고 있다.",
+          "whyMatters": "내수 침체 속 본업 경쟁력 강화가 주가 반등의 키다. 면접 시 유통업계의 수익성 개선 전략과 오프라인 매장 효율화 방안에 대해 응답할 때 유용하다.",
+          "link": "https://www.newsis.com/view/NISX20261103_0003852339",
+          "publishedAt": "2026-11-03T01:34:00.000Z"
+        },
+        {
+          "headline": "신세계·현대百 유통가, 영업·마케팅 출신 CEO 비중 확대",
+          "whatHappened": "대내외 경영 불확실성이 이어지며 유통가 CEO 중 현대백화점그룹은 18명 중 7명, 신세계그룹은 12명 중 5명을 마케팅·영업 출신으로 채웠다.",
+          "whyMatters": "관리형보다 영업 및 현장 중심 전문가를 선호하는 유통업계 채용 기조를 보여준다. 자기소개서 작성 시 현장 감각과 마케팅 역량을 강조하는 것이 유리하다.",
+          "link": "https://www.munhwa.com/article/11628390?ref=naver",
+          "publishedAt": "2026-11-03T02:56:00.000Z"
+        }
+      ]
+    }
+  ]
+}
