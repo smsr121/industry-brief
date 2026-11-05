@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-05",
+  "generatedAt": "2026-11-05T03:00:56.701Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 기흥에 최대 30조원 투입해 첨단 파운드리 공장 추진",
+          "whatHappened": "삼성전자가 용인 기흥캠퍼스에 2나노 및 4나노급 첨단 파운드리 공장을 구축하는 '카이로스' 프로젝트를 추진한다.",
+          "whyMatters": "TSMC 추격과 HBM 수요 대응을 위한 핵심 전략으로 파운드리 사업 경쟁력 증대를 의미한다.",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=601806",
+          "publishedAt": "2026-11-05T02:38:00.000Z"
+        },
+        {
+          "headline": "美 규제 우려에 삼성전자·SK하이닉스 주가 급락",
+          "whatHappened": "미국 중간선거 결과로 AI 데이터센터 건설 규제 우려가 커지면서 반도체주가 약세를 보였다. SK하이닉스는 7.74% 하락했고 삼성전자는 5.96% 내리며 하락세를 주도했다.",
+          "whyMatters": "데이터센터 투자가 지연되면 HBM 및 서버용 메모리 수요 둔화로 이어질 수 있다. 취준생은 글로벌 정치 변수가 국내 반도체 기업에 미치는 영향을 파악해야 한다.",
+          "link": "https://theopiniontimes.news/%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ec%a7%80%ec%97%ad-%eb%b9%84%ec%9a%a9%ec%9d%b4-%ed%91%9c%ec%8b%ac-%ea%b0%88%eb%9e%90%eb%8b%a4%e7%be%8e-%ec%a4%91%ea%b0%84%ec%84%a0%ea%b1%b0/",
+          "publishedAt": "2026-11-05T02:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "에코프로비엠, LFP 5만톤 증설과 함께 3분기 영업익 120억원 기록",
+          "whatHappened": "에코프로비엠은 3분기 매출 5579억원, 영업이익 120억원을 기록했다. 전기차 수요 둔화로 영업이익은 감소했으나 ESS 양극재 매출 증가와 5만톤 규모의 LFP 라인 증설을 추진…",
+          "whyMatters": "하이니켈 중심에서 ESS 및 LFP 양극재로 포트폴리오를 다변화하는 흐름이다. 면접 시 전기차 침체기 극복을 위한 제품 다변화 전략과 연계해 대답하기에 적합한 사례다.",
+          "link": "https://biz.heraldcorp.com/article/10926933?ref=naver",
+          "publishedAt": "2026-11-05T02:28:00.000Z"
+        },
+        {
+          "headline": "포스코홀딩스 3분기 영업익 9450억, 포스코퓨처엠 양극재 호조",
+          "whatHappened": "포스코홀딩스의 3분기 영업이익이 9450억원을 기록한 가운데, 포스코퓨처엠은 양극재 판매 회복에 힘입어 전 분기 대비 약 3배인 820억원의 영업이익을 달성했다.",
+          "whyMatters": "소재 부문의 수익성 회복은 배터리 벨류체인 안정화 측면에서 중요하다. 지원자는 면접에서 원가 경쟁력과 전방 산업 회복에 따른 소재사의 대응 전략을 언급할 수 있다.",
+          "link": "https://www.socialvalue.kr/news/view/1065581112681017",
+          "publishedAt": "2026-11-05T02:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 3분기 영업익 2403억 역대 최대… AI 투자 강화",
+          "whatHappened": "카카오는 3분기 플랫폼 매출이 전년 대비 17% 성장한 1조 2350억 원을 기록하며 영업이익 2403억 원을 달성했다.",
+          "whyMatters": "기존 플랫폼 사업의 수익성을 발판 삼아 AI 신사업에 본격 투자하는 구조다. 면접 시 플랫폼 기업의 비용 효율화 전략 및 AI 대중화 사업 모델의 연계성을 강조하는 소재로 활용 가…",
+          "link": "https://www.munhwa.com/article/11629025?ref=naver",
+          "publishedAt": "2026-11-05T02:57:00.000Z"
+        },
+        {
+          "headline": "네이버페이, 만족도 1위 탈환… 토스·카카오뱅크 하락세",
+          "whatHappened": "네이버페이가 핀테크 만족도 조사에서 토스를 제치고 1위를 차지했다. 토스는 전년 대비 3.2점 하락한 69.9점을 기록하며 70점 밑으로 떨어졌고 카카오뱅크도 68.4점으로 동반…",
+          "whyMatters": "간편결제 및 핀테크 시장 내 플랫폼 락인 효과와 사용자 경험(UX) 경쟁이 점차 격화되고 있음을 뜻한다.",
+          "link": "https://www.betanews.net/article/view/beta202611050069",
+          "publishedAt": "2026-11-05T02:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오뱅크, 3분기 순이익 1417억 원 기록하며 호실적",
+          "whatHappened": "카카오뱅크 3분기 순이익이 전년 대비 27.2% 증가한 1417억 원을 기록했다.",
+          "whyMatters": "인터넷은행의 효율적인 자금 조달 구조와 성장세를 입증한 결과다. 은행권 취업 준비 시 시중은행과의 조달 비용 구조 차이 및 디지털 금융 마진 방어 전략을 비교·분석하는 데 유용하다…",
+          "link": "https://www.pointe.co.kr/news/articleView.html?idxno=87219",
+          "publishedAt": "2026-11-05T02:32:00.000Z"
+        },
+        {
+          "headline": "금융위, 망분리 규제 전면 해제 추진 및 보안 전수점검",
+          "whatHappened": "최근 37개사에서 개인정보 47만 건이 유출되자 금융당국이 580여 개 금융사를 전수점검한다.",
+          "whyMatters": "금융 보안 체계가 AI 및 Cloud 활용 중심으로 개편됨을 의미한다. 금융권 IT 및 디지털 직무 면접 시 망분리 완화에 따른 보안 대체통제 수단과 AI 도입 방안에 대한 이해도…",
+          "link": "https://www.mk.co.kr/article/12198214",
+          "publishedAt": "2026-11-05T02:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
