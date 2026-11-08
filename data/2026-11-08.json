@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-08",
+  "generatedAt": "2026-11-08T02:00:07.759Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 현금 215조원 확보로 최대 110조원 주주환원 및 미래투자 베팅",
+          "whatHappened": "삼성전자가 반도체 호황에 힘입어 현금 보유액 215조원을 돌파했다. 이를 바탕으로 최대 110조원 규모의 주주환원과 R&D 및 생산설비 투자를 추진한다.",
+          "whyMatters": "풍부한 자금력은 AI 반도체 주도권 확보를 위한 설비 투자 동력이 된다. 면접에서 기업의 재무 건전성과 반도체 초격차 투자 전략의 연관성을 강조할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=202611081054081994153ddfb15a_1",
+          "publishedAt": "2026-11-08T01:56:00.000Z"
+        },
+        {
+          "headline": "삼성전자·현대차, 첫 그룹 교류회 개최하며 차량용 반도체 협력 강화",
+          "whatHappened": "삼성전자와 현대차그룹 경영진 170여 명이 첫 교류회를 가졌다. 양사는 차량용 반도체 설계 및 위탁생산, 디스플레이, 배터리 등 전방위 협업을 강화한다.",
+          "whyMatters": "이종 산업 간 융합으로 전장 및 파운드리 신시장 선점 효과가 기대된다. 자기소개서 작성 시 미래 모빌리티와 반도체 시너지에 대한 인사이트로 활용하기 좋다.",
+          "link": "http://www.yonhapnewstv.co.kr/news/AKR20261108103916fH9",
+          "publishedAt": "2026-11-08T01:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG화학, LG엔솔 지분 활용해 2조 5천억 원 유동성 확보",
+          "whatHappened": "LG화학이 LG에너지솔루션 지분을 활용해 2조 5000억원 규모의 유동성을 마련했다.",
+          "whyMatters": "석유화학 비중을 줄이고 배터리 소재 등 고부가가치 사업으로 포트폴리오를 전환하는 전략이다. 면접에서 사업 구조 재편과 미래 투자 방향성을 설명할 구체적 사례로 활용 가능하다.",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=424859",
+          "publishedAt": "2026-11-08T00:30:00.000Z"
+        },
+        {
+          "headline": "LG엔솔, 수익성 고려해 국내 최대 ESS 입찰 불참 결정",
+          "whatHappened": "LG에너지솔루션이 역대 최대 규모의 국내 ESS 3차 입찰 수주전에서 빠졌다. 기출시된 입찰의 가격 경쟁 심화로 공급 물량을 확대하더라도 이익을 내기 어렵다고 판단한 까닭이다.",
+          "whyMatters": "무조건적인 양적 확장보다 내실과 수익성을 강조하는 배터리 업계의 수주 전략 변화를 나타낸다. 자소서나 면접 시 시장 상황에 따른 맞춤형 사업 전략 수립의 예시로 활용하기 좋다.",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=424860",
+          "publishedAt": "2026-11-08T01:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "쿠팡, 3분기 매출 11조 9540억 원 달성에도 6423억 원 영업손실 기록",
+          "whatHappened": "쿠팡Inc의 3분기 프로덕트 커머스 매출이 83억 7400만 달러로 8% 증가했다. 하지만 신사업 투자 등으로 6423억 원의 영업손실을 내며 실적이 악화했다.",
+          "whyMatters": "이커머스 시장 경쟁 심화 속 수익성 관리가 플랫폼 기업의 핵심 과제로 떠올랐다. 면접 시 외형 성장과 내실 경영 간의 균형 전략을 제시할 때 유용한 사례다.",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1191025",
+          "publishedAt": "2026-11-08T01:20:00.000Z"
+        },
+        {
+          "headline": "토스, AI 보안 행사 '가디언즈 26' 통해 핀테크 보안 체계 강화",
+          "whatHappened": "토스가 AI 활용 사이버 공격에 대응해 외부 AI 서비스 통제 체계를 구축하고 보안 인력을 늘린다. 이번 행사를 통해 고도화된 핀테크 보안 투자 해법을 모색했다.",
+          "whyMatters": "AI 도입 확대에 따른 금융권 보안 역량이 신규 경쟁력으로 부상하고 있다. 핀테크 지원 시 AI 기술 활용과 함께 리스크 관리 역량을 강조하는 자소서 작성에 유용하다.",
+          "link": "https://www.viva100.com/article/20261108500282",
+          "publishedAt": "2026-11-08T01:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "대형 증권사 3분기 실적 부진 우려에 한국금융지주 17.34% 급락",
+          "whatHappened": "한국금융지주 주가가 하루 만에 17.34% 급락하며 연저점을 기록했고 주요 증권주가 동반 하락했다.",
+          "whyMatters": "증권업 수익성이 증시 유동성에 민감하게 연동됨을 보여준다. 취준생은 증권사 지원 시 위탁매매 의존도를 낮추고 비이자 수익원을 확보하는 대안을 면접 질문 답변으로 준비해야 한다.",
+          "link": "https://www.g-enews.com/view.php?ud=202611081049154282153ddfb15a_1",
+          "publishedAt": "2026-11-08T01:54:00.000Z"
+        },
+        {
+          "headline": "금융당국, 거래소 대주주 지분 15~20% 제한 디지털자산법 추진",
+          "whatHappened": "금융위원회가 가상자산거래소 대주주 지분을 15~20%로 제한하는 디지털자산법 정부안을 이달 발의한다. 지배력 분산과 공공성 확보를 위해 신고제에서 인가제로 전환하는 규제다.",
+          "whyMatters": "가상자산업계의 지배구조 개편과 제도권 편입이 가속화된다. 취준생은 디지털자산 규제 정비가 전통 금융기관의 신사업 기회와 가상자산 시장 생태계에 미칠 영향을 분석해 둘 필요가 있다.",
+          "link": "https://www.etoday.co.kr/news/view/2645388",
+          "publishedAt": "2026-11-08T01:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국콜마, K뷰티 수출 호조에 분기 최대 매출 달성",
+          "whatHappened": "한국콜마가 고객사들의 해외 수출 및 취급 상품 확대로 국내 사업 분기 최대 매출을 기록했다. 글로벌 발주량이 급증함에 따라 생산 설비를 확대하며 K뷰티 성장에 대응하고 있다.",
+          "whyMatters": "화장품 ODM 업계의 생산 능력 확대와 글로벌 공급망 경쟁력을 보여주는 사례다. 면접 시 K뷰티 인디 브랜드 상생 구조와 글로벌 제조 인프라 전략 이해도를 어필할 수 있다.",
+          "link": "https://www.kukinews.com/article/view/kuk202611060164",
+          "publishedAt": "2026-11-07T21:02:00.000Z"
+        },
+        {
+          "headline": "동국제약 센텔리안24, 북미 이어 유럽 유통망 본격 확대",
+          "whatHappened": "동국제약 센텔리안24가 북미와 일본 시장 실적을 바탕으로 영국과 동유럽 진출을 확대한다. 온라인 판매 중심에서 벗어나 해외 현지 유통망을 확보해 브랜드 인지도를 높이고 있다.",
+          "whyMatters": "제약 기반 더마코스메틱 브랜드의 글로벌 유통 다변화 전략을 잘 보여준다. 면접에서 K뷰티의 현지 오프라인 진출 성과와 해외 시장 개척 전략 사례로 활용할 수 있다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=325481",
+          "publishedAt": "2026-11-08T01:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데쇼핑, 3분기 영업이익 1756억원 기록하며 전년비 34.5% 증가",
+          "whatHappened": "롯데쇼핑은 3분기 매출 3조 6532억원, 영업이익 1756억원을 기록했다. 전년 동기 대비 영업이익이 34.5% 증가하고 당기순이익 1424억원으로 흑자 전환하며 실적을 개선했다…",
+          "whyMatters": "오프라인 유통의 수익성 중심 체질 개선 성과를 보여준다. 취준생은 백화점·마트 등 사업부문별 실적 견인 요인을 분석해 유통업계 면접 답변으로 활용할 수 있다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=325532",
+          "publishedAt": "2026-11-08T01:40:00.000Z"
+        },
+        {
+          "headline": "현대·신세계백화점, 뷰티 사업을 자체 브랜드와 M&A로 강화",
+          "whatHappened": "신세계인터내셔날은 자체 브랜드 운영에 이어 2024년 색조 브랜드 어뮤즈를 인수했다. 백화점업계는 패션·명품에서 뷰티를 분리해 젊은 소비층을 공략하며 신성장 동력으로 키운다.",
+          "whyMatters": "유통 채널이 단순 입점 플랫폼을 넘어 브랜드 IP 확보로 외연을 넓히는 흐름이다. 취준생은 유통사의 사업 다각화 및 브랜드 포트폴리오 확장 전략을 자소서에 활용 가능하다.",
+          "link": "https://www.segye.com/newsView/20261108502611?OutUrl=naver",
+          "publishedAt": "2026-11-07T23:52:00.000Z"
+        }
+      ]
+    }
+  ]
+}
