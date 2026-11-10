@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-10",
+  "generatedAt": "2026-11-10T04:28:25.800Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "반도체 호황에 대기업 수출 급증…상위 10곳 비중 60% 돌파",
+          "whatHappened": "반도체 호조로 대기업 수출 증가율이 작년 4분기 10.4%에서 급증해 상위 10개사 비중이 60%를 돌파했다.",
+          "whyMatters": "반도체 산업의 수출 집중도와 국가 경제 영향력을 보여준다. 취준생은 메모리 업황 호황에 따른 주요 대기업의 실적 흐름과 채용 확대 가능성을 면접 답변 소재로 활용할 수 있다.",
+          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=100970",
+          "publishedAt": "2026-11-10T04:24:00.000Z"
+        },
+        {
+          "headline": "케이씨텍, SK하이닉스와 211억 원 규모 반도체 장비 계약",
+          "whatHappened": "케이씨텍이 SK하이닉스와 211억 원 규모의 반도체 제조 장비 공급 계약을 체결했다. 반도체 생산라인에 필수적인 장비 공급을 통해 대기업과 소부장 기업 간 협력을 이어간다.",
+          "whyMatters": "대형 반도체 제조사와 국내 소부장 기업 간의 견고한 협력 생태계를 보여준다. 취준생은 반도체 장비 국산화 흐름 및 공급망 상생 협력 사례로 면접에서 언급하기 적합하다.",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16272838",
+          "publishedAt": "2026-11-10T04:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
