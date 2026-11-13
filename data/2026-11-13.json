@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-13",
+  "generatedAt": "2026-11-13T03:08:03.957Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "젠슨 황 사임에 엔비디아 위기… 삼성전자 AI 공급망 수혜 기대",
+          "whatHappened": "젠슨 황 CEO의 갑작스러운 퇴진으로 엔비디아가 혼란에 빠지며 AI 반도체 시장이 재편 조짐을 보인다. 삼성전자는 엔비디아의 공급망 다변화 추진에 따른 수혜 기대감이 커지고 있다.",
+          "whyMatters": "AI 생태계 변화 속 국내 반도체 기업의 HBM 공급망 다변화 기회가 확대될 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10936221?ref=naver",
+          "publishedAt": "2026-11-13T02:42:00.000Z"
+        },
+        {
+          "headline": "반도체 수출대금 유입으로 9월 외화예수금 11조 1000억 증가",
+          "whatHappened": "반도체 수출대금 유입 영향으로 2년 미만 외화예수금 등 기타 통화성 상품이 11조 1000억원 늘었다.",
+          "whyMatters": "반도체 업황 회복과 수출 호조가 국내 실물 경제와 유동성에 미치는 파급력을 보여준다.",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=03391526645645392&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "publishedAt": "2026-11-13T03:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 천안 사업장에 9조원 투입해 배터리 마더팩토리 구축",
+          "whatHappened": "삼성SDI가 천안 사업장에 9조 원을 투자해 배터리 핵심 기술 개발을 위한 '마더팩토리'를 구축한다.",
+          "whyMatters": "배터리 핵심 기술의 국내 거점 강화로 R&D 및 제조 역량이 대폭 격상된다. 취준생은 삼성SDI의 기술 개발 방향성과 국내 인프라 고도화 전략을 자소서나 면접 소재로 활용할 수 있…",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3750998",
+          "publishedAt": "2026-11-13T02:16:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션 버테크, ESS 진단 소프트웨어 플랫폼 출시",
+          "whatHappened": "LG에너지솔루션의 북미 자회사 버테크가 ESS 데이터를 분석해 배터리 상태를 진단하는 플랫폼 '에어로스 인텔리전스'를 출시했다.",
+          "whyMatters": "단순 배터리 제조를 넘어 서비스형 배터리(BaaS) 소프트웨어로 사업을 확장하는 전환점이다.",
+          "link": "https://www.g-enews.com/view.php?ud=202611131105075263139bf6e4b2_1",
+          "publishedAt": "2026-11-13T02:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 수출 폭주 속 ODM 3사, 생산 효율성 확보 경쟁 치열",
+          "whatHappened": "올 1~9월 국내 화장품 수출액이 전년 동기 대비 31.1% 증가한 111억달러를 기록했다.",
+          "whyMatters": "단순 주문량 확대를 넘어 생산 효율성이 실적 격차를 가르는 핵심 요소가 됐다. 면접에서 K뷰티 글로벌 확장 시 ODM 기업의 공정 개선 및 원가 절감 전략을 강조할 수 있다.",
+          "link": "https://theviewers.co.kr/View.aspx?No=4310977",
+          "publishedAt": "2026-11-13T03:02:00.000Z"
+        },
+        {
+          "headline": "코스메카코리아, 미국 법인 부진에 3분기 수익성 후퇴",
+          "whatHappened": "코스메카코리아 3분기 국내 법인은 기초 화장품 주문 증가로 매출과 영업이익이 50% 이상 성장했다. 하지만 미국 법인의 수익성이 크게 악화되며 전체 실적 개선의 발목을 잡았다.",
+          "whyMatters": "해외 현지 법인의 실적 변동성이 글로벌 사업 성패에 직결됨을 보여준다. 자소서와 면접 시 K뷰티 기업의 글로벌 공급망 관리와 현지 법인 리스크 관리 중요성을 제시하기 좋다.",
+          "link": "https://www.munhwa.com/article/11631077?ref=naver",
+          "publishedAt": "2026-11-13T02:25:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "백화점 빅3 3분기 영업익 43.4% 증가, 롯데쇼핑 1위 탈환",
+          "whatHappened": "백화점 3사의 3분기 합산 영업이익이 전년 대비 43.4% 증가했다. 롯데쇼핑은 영업이익 1756억 원을 기록하며 1643억 원의 신세계를 제치고 분기 영업이익 순위 역전에 성공했…",
+          "whyMatters": "유통 대기업의 수익성 중심 체질 개선 성과를 보여준다. 면접에서 롯데쇼핑과 신세계의 실적 반등 요인 및 백화점 업계의 3분기 경쟁 구도 변화를 분석하는 핵심 자료로 활용 가능하다.",
+          "link": "https://www.seoultimes.news/news/article.html?no=2000102083",
+          "publishedAt": "2026-11-13T00:00:00.000Z"
+        },
+        {
+          "headline": "네이버, 물류 강화로 3분기 N배송 거래액 38% 증가",
+          "whatHappened": "네이버가 물류 인프라를 강화해 쿠팡과의 배송 경쟁에 나섰다. 올해 3분기 N배송 거래액은 전년 동기 대비 38% 증가했으며, 새벽배송 센터는 기존 3곳에서 9곳으로 대폭 늘어났다.",
+          "whyMatters": "이커머스 시장에서 물류 인프라와 배송 속도가 플랫폼 경쟁력의 핵심임을 입증한다. 면접 시 쿠팡과 네이버의 배송 생태계 구축 전략 차이를 비교·설명하는 데 유용하게 활용할 수 있다.",
+          "link": "https://zdnet.co.kr/view/?no=20261113084308",
+          "publishedAt": "2026-11-12T23:44:00.000Z"
+        }
+      ]
+    }
+  ]
+}
