@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-14",
+  "generatedAt": "2026-11-14T02:52:21.584Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 최대 10조 원 규모 美 냉각장비 업체 모딘 인수 추진",
+          "whatHappened": "삼성전자가 AI 데이터센터 냉각사업 확장을 위해 최대 10조 원 규모의 미국 모딘 인수 협상을 추진한다. 메모리 반도체 의존도를 낮추고 사업 다각화를 도모하는 맥락이다.",
+          "whyMatters": "데이터센터 열 관리 중요성이 커지는 가운데 신성장 동력을 확보하려는 삼성전자의 전략이다. 면접에서 메모리 치중 탈피 및 사업 포트폴리오 다각화 사례로 활용하기 좋다.",
+          "link": "https://www.sedaily.com/article/20114297?ref=naver",
+          "publishedAt": "2026-11-14T01:42:00.000Z"
+        },
+        {
+          "headline": "엔비디아 충격에 필라델피아 반도체지수 3.43% 급락",
+          "whatHappened": "엔비디아 하락과 AI 투자 부담으로 필라델피아 반도체지수가 3.43% 급락했다. SK하이닉스 ADR도 4.30%, 마이크론은 2.52% 내리며 AI 관련주가 동반 약세를 보였다.",
+          "whyMatters": "AI 설비투자 부담이 메모리 공급망 전체의 불확실성으로 이어지는 흐름을 보여준다. 면접 시 AI 업황 변동성에 따른 국내 메모리 기업의 대응책을 논할 때 활용 가능하다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=93555",
+          "publishedAt": "2026-11-14T02:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG화학, LG엔솔 지분 2.5조 원 처분하며 신성장 동력 투자 확보",
+          "whatHappened": "LG화학은 재무건전성 개선과 미래 성장 투자 재원 확보를 위해 LG에너지솔루션 주식 653만5939주를 약 2조5000억 원에 처분 결정했다.",
+          "whyMatters": "자회사 지분 매각을 통한 투자 재원 마련은 첨단 소재 포트폴리오 다각화의 신호탄이다.",
+          "link": "http://www.economytalk.kr/news/articleView.html?idxno=425292",
+          "publishedAt": "2026-11-13T22:30:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, ESS 소프트웨어 출시로 배터리 서비스 사업 확장",
+          "whatHappened": "LG에너지솔루션의 북미 자회사 버테크가 배터리 상태 분석 및 운영 효율성을 높이는 ESS 소프트웨어 플랫폼을 출시했다.",
+          "whyMatters": "하드웨어 제조를 넘어 서비스형 배터리(BaaS) 소프트웨어 역량을 키우는 업계 트렌드를 반영한다.",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=65433",
+          "publishedAt": "2026-11-13T13:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 배송 경쟁력 확보 위해 물류 사업에 1조 원 투자",
+          "whatHappened": "네이버는 배송 경쟁력 증대를 위해 물류전문 회사를 설립하고 1조 원을 투자한다. 3분기 실적 발표에서 최수연 대표는 물동량 증가가 효율을 높이는 선순환 구조를 구축하겠다고 밝혔다.",
+          "whyMatters": "쿠팡의 로켓배송에 대응해 이커머스 시장 주도권을 확보하려는 전략이다. 네이버 커머스 부문 지원 시 물류 생태계 확장과 수익성 개선 방안을 강조하는 면접 답변으로 활용할 수 있다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=326632",
+          "publishedAt": "2026-11-14T00:38:00.000Z"
+        },
+        {
+          "headline": "구글 정밀지도 허용에 네이버·카카오 내비 시장 경쟁 심화",
+          "whatHappened": "국토교통부가 구글 지도의 고정밀 지도 연동을 허용해 국내 내비 시장이 요동치고 있다.",
+          "whyMatters": "글로벌 빅테크의 국내 시장 침투에 대응해 플랫폼 서비스 차별화가 시급해졌다. IT/플랫폼 기업 면접 시 거대 플랫폼과의 공정경쟁 및 사용자 유치 방안을 논하는 모범 답변 자료가 된…",
+          "link": "https://www.newsis.com/view/NISX20261113_0003867234",
+          "publishedAt": "2026-11-14T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "대형 증권사, 증시 부진에 3분기 순이익 85% 급감",
+          "whatHappened": "증시 부진과 거래대금 감소로 대형 증권사들의 3분기 순이익이 85% 급감했다. 7월 코스피 급락 이후 조정 국면에 접어들면서 위탁매매 수수료 수익이 크게 줄어든 영향이다.",
+          "whyMatters": "리테일 중심 수익 구조의 한계가 나타나며 자산관리와 IB 부문 강화 필요성이 커졌다. 증권사 취업 준비 시 수익 다변화 전략과 사업별 대응 방안을 강조하는 자소서 작성에 유용하다.",
+          "link": "https://www.mediapen.com/news/view/1137368",
+          "publishedAt": "2026-11-14T00:38:00.000Z"
+        },
+        {
+          "headline": "SC제일은행, 비이자이익 호조로 3분기 누적 순익 67% 증가",
+          "whatHappened": "SC제일은행의 3분기 누적 당기순이익이 5062억원으로 전년 동기 대비 67% 증가했다. 자산관리·외환파생 부문 비이자이익 증가와 ELS 관련 충당금 환입이 실적 개선을 이끌었다.",
+          "whyMatters": "이자이익 의존도를 낮추고 비이자이익을 확대한 시중은행의 체질 개선 성과를 보여준다. 은행권 채용 면접에서 비이자이익 중심의 자산관리 영업 강화 전략을 논리적으로 피력할 수 있다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202611140010",
+          "publishedAt": "2026-11-14T00:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K-뷰티 전용 ETF, 미국 뉴욕증시 공식 상장",
+          "whatHappened": "아모레퍼시픽, 한국콜마, 에이피알 등 국내 뷰티·미용 기업으로 구성된 K-뷰티 전용 ETF가 미국 뉴욕증시에 상장했다. K-콘텐츠 인기와 수출 증가가 월가의 투자 테마로 연결됐다.",
+          "whyMatters": "글로벌 투자 시장에서 K-뷰티의 위상이 한층 높아졌음을 의미한다. 면접 시 글로벌 인지도 확대에 따른 해외 매출 비중 증가 및 글로벌 마케팅 전략을 논의할 때 활용하기 좋다.",
+          "link": "https://www.tfmedia.co.kr/news/article.html?no=208885",
+          "publishedAt": "2026-11-13T23:52:00.000Z"
+        },
+        {
+          "headline": "신세계인터내셔날, 올리브영 출신 허민호 대표 영입",
+          "whatHappened": "신세계인터내셔날이 화장품 사업을 강화하기 위해 올리브영을 10년 넘게 이끈 허민호 대표를 영입했다. 어뮤즈 인수에 이어 자체 뷰티 브랜드 육성을 본격화하겠다는 전략이다.",
+          "whyMatters": "뷰티 유통 전문가 영입을 통한 브랜드 포트폴리오 강화 행보다. 지원 기업의 뷰티 사업 경쟁력 확보 방안이나 자체 브랜드(PB) 성장 전략에 대한 자기소개서 작성 시 유용하다.",
+          "link": "https://economist.co.kr/article/view/ecn202611100074",
+          "publishedAt": "2026-11-14T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데쇼핑, 3분기 영업이익 1756억 원 기록하며 34.5% 증가",
+          "whatHappened": "롯데쇼핑의 3분기 매출은 3조 6532억 원으로 전년 대비 7.1% 증가했고 영업이익은 1756억 원으로 34.5% 늘었다. 이는 증권가 전망치를 10% 상회한 수치다.",
+          "whyMatters": "오프라인 채널 효율화와 수익성 개선 전략의 성과를 입증한 사례다. 유통업계 면접 시 단순 매출 확대보다 영업이익률 향상을 위한 체질 개선 및 비용 효율화 전략을 강조하는 데 유용하…",
+          "link": "https://www.bigtanews.co.kr/article/view/big202611140002",
+          "publishedAt": "2026-11-13T22:58:00.000Z"
+        },
+        {
+          "headline": "이마트, 분기 매출 5조 원 돌파했으나 자회사 부진으로 수익성 주춤",
+          "whatHappened": "이마트가 대형마트와 트레이더스 호조로 분기 매출 5조 원을 첫 돌파했다. 그러나 스타벅스, 신세계건설 등 자회사 실적 부진으로 연결 영업이익은 461억 원에 그쳐 시장 기대치를 밑…",
+          "whyMatters": "본업 경쟁력 회복에도 계열사 부진이 연결 실적에 미치는 영향을 보여준다. 지원자는 면접에서 사업 다각화에 따른 리스크 관리 및 자회사 정상화 방안을 논리적 근거로 제시할 수 있다.",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026111314275562345",
+          "publishedAt": "2026-11-13T22:24:00.000Z"
+        }
+      ]
+    }
+  ]
+}
