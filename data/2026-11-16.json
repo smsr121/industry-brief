@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-16",
+  "generatedAt": "2026-11-16T02:32:41.022Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "유니셈, 반도체 투자 확대에 3분기 영업익 632% 급증",
+          "whatHappened": "유니셈의 3분기 영업이익이 전년 동기 대비 632% 증가한 128억원을 기록했다. 삼성전자와 SK하이닉스 등 주요 고객사의 반도체 설비투자가 확대된 영향이다.",
+          "whyMatters": "주요 반도체 제조사의 설비투자가 장비·부품 협력사의 실적 개선으로 직결됨을 보여준다. 면접 시 반도체 투자가 전방 공급망에 미치는 영향을 설명할 때 유용하다.",
+          "link": "https://www.hankyung.com/article/2026111688886",
+          "publishedAt": "2026-11-16T02:29:00.000Z"
+        },
+        {
+          "headline": "삼양엔씨켐, 차세대 소재 개발 속에 3분기 영업익 29.7%↑",
+          "whatHappened": "삼양엔씨켐의 3분기 누적 영업이익이 전년 대비 29.7% 증가하며 최대 실적을 달성했다. 유리기판용 PR 및 HBM RDL 공정 소재 등 차세대 기술도 개발 중이다.",
+          "whyMatters": "차세대 반도체 패키징 시장 확대에 따른 공정 소재 기술 확보의 중요성을 보여준다. 자소서에서 HBM과 유리기판 등 첨단 기술 트렌드를 분석할 때 활용 가능하다.",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=266729",
+          "publishedAt": "2026-11-16T02:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 美 주피터파워에 16GWh 규모 LFP 배터리 수주",
+          "whatHappened": "삼성SDI 미주법인이 현지 ESS 업체 주피터파워와 수조 원 규모의 LFP 배터리 공급 계약을 체결했다. 2029년부터 3년간 총 16GWh를 공급해 북미 시장 공략을 가속화한다.",
+          "whyMatters": "전기차 수요 둔화 속 ESS 및 LFP 배터리 시장 공략을 본격화했다는 의미가 있다.",
+          "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2376450",
+          "publishedAt": "2026-11-16T02:24:00.000Z"
+        },
+        {
+          "headline": "英 팰리서, LG화학에 3천억원 자사주 소각 부족 및 주주환원 촉구",
+          "whatHappened": "영국 팰리서캐피탈이 LG화학의 3000억 원 규모 자사주 소각이 기업가치 저평가 해소에 부족하다고 지적했다.",
+          "whyMatters": "모자기업 중복 상장에 따른 자산가치 할인 해소 요구가 거세지고 있음을 나타낸다. LG화학 자소서나 면접 시 자회사 지분 가치 제고와 지배구조 밸류업 대응 전략을 논할 때 유용하다.",
+          "link": "https://www.widedaily.com/news/articleView.html?idxno=303799",
+          "publishedAt": "2026-11-16T02:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 1500억 자사주 매입 및 AI·톡 중심 사업 재편",
+          "whatHappened": "카카오가 주가 안정과 본업 집중을 위해 1500억 원 규모의 자사주 매입을 결정했다.",
+          "whyMatters": "비핵심 사업 정리를 통해 수익성을 제고하고 AI 에이전트 등 본업 경쟁력을 강화하려는 전략이다.",
+          "link": "https://www.tokenpost.kr/news/breaking/438819",
+          "publishedAt": "2026-11-16T02:26:00.000Z"
+        },
+        {
+          "headline": "LG유플러스, AI 정보 유출 방지 보안 플랫폼 'U+SASE' 출시",
+          "whatHappened": "LG유플러스가 생성형 AI 사용으로 인한 기업 정보 유출을 막는 클라우드 기반 보안 플랫폼 'U+SASE'를 정식 출시했다.",
+          "whyMatters": "AI 확산에 맞춰 급증하는 B2B 보안 수요를 선점하여 네트워크·클라우드 시장 내 입지를 넓히려는 목적이다.",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=266728",
+          "publishedAt": "2026-11-16T02:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성화재 등 손보 빅5, 3분기 투자 손익에 실적 엇갈려",
+          "whatHappened": "올 3분기 주요 손해보험사 실적은 보험영업 대신 투자 성적이 갈랐다. 삼성화재는 지분을 가진 영국 특수보험사 캐노피우스의 투자이익 증가에 힘입어 별도 순이익이 15.8% 늘었다.",
+          "whyMatters": "보험사의 수익 구조가 본업에서 투자 자산 운용 능력으로 다변화됨을 보여준다. 취준생은 면접에서 자산운용 및 해외 투자 포트폴리오 전략의 중요성을 강조하는 키워드로 활용할 수 있다.",
+          "link": "https://www.peoplewatch.co.kr/article/view/ppw202611160006",
+          "publishedAt": "2026-11-16T02:18:00.000Z"
+        },
+        {
+          "headline": "외국계 은행, 비이자이익 성장으로 3분기 순이익 28.9% 증가",
+          "whatHappened": "한국씨티은행 등 외국계 은행의 3분기 순이익 합계가 2073억원으로 전년 동기(1608억원) 대비 28.9% 증가했다.",
+          "whyMatters": "이자이익에 의존하던 은행권이 비이자 수익 다변화로 체질을 개선하고 있음을 입증한다. 은행권 취업을 준비할 때 비이자 이익 확대 방안과 리스크 관리 역량을 연결지어 제시하기 좋다.",
+          "link": "https://www.mediapen.com/news/view/1137665",
+          "publishedAt": "2026-11-16T02:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "지에프씨생명과학, 3분기 누적 영업이익 16.7억원 달성",
+          "whatHappened": "지에프씨생명과학의 3분기 누적 영업이익이 전년 동기 대비 444.8% 증가한 16.7억원을 기록했다.",
+          "whyMatters": "글로벌 뷰티 기업들의 바이오 소재 수요 확대 흐름을 보여준다. 취준생은 면접에서 화장품 산업의 원료 공급망 다변화 및 바이오 뷰티 소재의 기술 경쟁력 강화 트렌드와 연결할 수 있다…",
+          "link": "https://www.hankyung.com/article/202611168584O",
+          "publishedAt": "2026-11-16T02:06:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽 일리윤, 첫 고기능 페이셜 라인 신제품 출시",
+          "whatHappened": "아모레퍼시픽의 데일리 더마 브랜드 일리윤이 첫 고기능 페이셜 라인 '멀티베리어 페이셜'을 출시했다.",
+          "whyMatters": "고성장하는 더마 코스메틱 시장 내 카테고리 확장 전략을 보여준다. 자기소개서 작성 시 아모레퍼시픽의 브랜드 포트폴리오 다각화 및 더마 스킨케어 경쟁력 강화 사례로 활용 가능하다.",
+          "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=320549",
+          "publishedAt": "2026-11-16T02:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 3분기 영업이익 1100억원 기록하며 46% 급증",
+          "whatHappened": "이마트가 3분기 별도 기준 총매출 5조 1759억 원을 기록했으며 영업이익은 전년 동기 대비 46% 늘어난 1100억 원을 달성했다.",
+          "whyMatters": "오프라인 유통 채널의 체질 개선 전략이 수익성 반등으로 이어졌음을 보여준다. 면접 시 오프라인 점포 리뉴얼과 본업 경쟁력 강화가 대형마트 실적에 미치는 영향의 사례로 활용할 수 있…",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=157372",
+          "publishedAt": "2026-11-16T01:40:00.000Z"
+        },
+        {
+          "headline": "롯데홈쇼핑, 3분기 영업이익 131억원으로 27.6% 증가",
+          "whatHappened": "롯데홈쇼핑의 3분기 매출은 2268억 원으로 전년 동기 대비 7.3% 늘했고 영업이익은 131억 원으로 27.6% 증가했다.",
+          "whyMatters": "홈쇼핑 업황 침체 속에서도 수익성 중심 체질 개선이 실적 반등으로 이어짐을 보여준다.",
+          "link": "https://www.datasom.co.kr/news/articleView.html?idxno=210809",
+          "publishedAt": "2026-11-16T01:36:00.000Z"
+        }
+      ]
+    }
+  ]
+}
