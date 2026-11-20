@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-20",
+  "generatedAt": "2026-11-20T03:52:57.689Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 반도체 실적 견인 부사장 3명 사장 승진 인사 단행",
+          "whatHappened": "삼성전자는 3분기 반도체 실적과 개발 경쟁력을 이끈 황상준, 조상연 등 부사장 3명을 사장으로 승진시켰다. 메모리와 시스템LSI 사업부 수장을 교체해 기술 주도권 강화에 나선다.",
+          "whyMatters": "핵심 사업부 수장 교체로 기술 개발 중심의 조직 재편이 예상된다. 면접 시 삼성전자의 사업부별 경쟁력 강화 방안과 초격차 기술 확보 전략에 연결지어 답변하기에 적합하다.",
+          "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=211760",
+          "publishedAt": "2026-11-20T03:38:00.000Z"
+        },
+        {
+          "headline": "낸드플래시 가격 20% 하락 전망에 삼성·SK 고부가가치 SSD 집중",
+          "whatHappened": "낸드플래시 가격이 20% 하락하고 내년 1분기 계약가격도 하락할 전망이다. 이에 삼성전자와 SK하이닉스는 고부가가치 제품인 기업용 SSD 중심의 수익성 방어를 추진하고 있다.",
+          "whyMatters": "범용 D램·낸드의 변동성에 대비해 고성능 제품 포트폴리오의 중요성이 커졌음을 의미한다. 면접 시 업황 하방 압력 극복을 위한 고부가가치 솔루션 대응 전략으로 활용 가능하다.",
+          "link": "https://www.newspim.com/news/view/20261120000610",
+          "publishedAt": "2026-11-20T03:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK온, LFP 배터리로 제주 25년 장기 ESS 사업 도전",
+          "whatHappened": "SK온 컨소시엄이 제3차 제주 ESS 중앙계약시장의 25년 장기계약 입찰에 LFP 배터리로 참여했다. 이번 입찰로 LFP 경쟁력을 검증받을 전망이다.",
+          "whyMatters": "전기차 캐즘 여파를 ESS 시장 진출과 포트폴리오 다각화로 극복하려는 전략이다. 면접 시 신시장 개척 및 LFP 기술 적용 사례로 활용하기 좋다.",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=65705",
+          "publishedAt": "2026-11-20T02:40:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 최주선 사장 유임으로 전고체 배터리 양산 박차",
+          "whatHappened": "삼성SDI가 최주선 사장을 유임시키며 내년 전고체 배터리 양산과 차세대 투자를 본격 추진한다. 수익성 중심의 내실 경영 기조를 이어나갈 계획이다.",
+          "whyMatters": "리더십 연속성을 바탕으로 차세대 기술 선점 및 수익성 개선에 집중하는 모습이다. 자소서 작성 시 전고체 경쟁력 강화 전략의 예시로 활용 가능하다.",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2021328",
+          "publishedAt": "2026-11-20T02:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 김범수 무죄 판결 속 내년 2월 'AI 분할' 본격화",
+          "whatHappened": "김범수 창업자가 2심 무죄를 선고받으며 3년 만에 사법 리스크를 해소했다. 카카오는 내년 2월 카카오AI와 카카오X로의 인적분할을 추진하고 AI 기술 중심 사업 재편에 속도를 낸다…",
+          "whyMatters": "경영 불확실성 해소로 플랫폼과 금융·로보틱스 등 신사업 투자가 탄력을 받게 됐다.",
+          "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=326810",
+          "publishedAt": "2026-11-20T03:34:00.000Z"
+        },
+        {
+          "headline": "카카오뱅크 애플페이 도입, 현대카드 3년 8개월 독점 종식",
+          "whatHappened": "카카오뱅크가 애플페이 서비스를 개시하며 현대카드의 3년 8개월 독점 체제가 종료됐다.",
+          "whyMatters": "빅테크 및 핀테크 플랫폼의 간편결제 생태계 확장과 글로벌 사업자 의존도 이슈를 보여준다.",
+          "link": "http://www.press9.kr/news/articleView.html?idxno=86737",
+          "publishedAt": "2026-11-20T03:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 이재근 회장 선임과 함께 연 순이익 6조원 달성 눈앞",
+          "whatHappened": "KB금융이 주총에서 이재근 신임 회장을 선임했다. KB금융은 올해 3분기까지 5조 7,921억 원의 누적 순이익을 기록하며 연간 순이익 6조 원 달성을 앞두고 있다.",
+          "whyMatters": "금융지주 최초 6조 원대 실적 달성은 비은행 포트폴리오 다변화 덕분이다. 면접 시 리딩금융의 수익구조 다변화 및 글로벌·WM 사업 확장 전략을 연계해 대비해야 한다.",
+          "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=259388",
+          "publishedAt": "2026-11-20T03:42:00.000Z"
+        },
+        {
+          "headline": "애플페이 확산에 카드업계 수수료 부담 최대 1조1000억원 추산",
+          "whatHappened": "카카오뱅크 등의 애플페이 도입 추진으로 금융권 수수료 부담이 커지고 있다. 추산 비용은 최대 1조 1,000억 원으로 전업 카드사 전체 당기순이익의 절반 수준이다.",
+          "whyMatters": "빅테크 의존도 심화로 독자 결제망 확보가 중요해졌다. 카드·인터넷은행 지원 시 독자 플랫폼 경쟁력 강화 및 수익성 방어 방안을 자소서 소재로 활용하기 좋다.",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=89925",
+          "publishedAt": "2026-11-20T03:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
