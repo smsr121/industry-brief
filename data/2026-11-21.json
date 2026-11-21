@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-21",
+  "generatedAt": "2026-11-21T03:43:12.647Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "손정의 회장, SK하이닉스 1조 달러 인수 검토",
+          "whatHappened": "소프트뱅크 손정의 회장이 SK하이닉스를 약 1조 달러(약 1350조 원)에 인수하는 방안을 검토하며 월가에 자금 조달을 타진했다.",
+          "whyMatters": "SK하이닉스의 글로벌 AI 반도체 시장 내 독보적 위상을 증명한 사례다. 면접 시 글로벌 AI 인프라 투자 흐름과 메모리 반도체 경쟁력을 결합한 미래 사업 성장 전략을 피력하는 데…",
+          "link": "https://www.news1.kr/world/usa-canada/6361577",
+          "publishedAt": "2026-11-21T03:07:00.000Z"
+        },
+        {
+          "headline": "트럼프 대중 규제 강화에 삼성·SK 주가 급락",
+          "whatHappened": "미국이 중국에 구형 AI 칩만 판매 허용 및 HBM 수출 통제를 강화하면서 국내 반도체주 주가가 급락했다.",
+          "whyMatters": "지정학적 리스크가 반도체 기업 실적에 미치는 직격탄을 보여준다. 자소서 및 면접에서 미중 패권 경쟁 속 국내 기업의 공급망 다변화 및 차세대 첨단 공정 기술 초격차 확보 방안을 제…",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16282127",
+          "publishedAt": "2026-11-21T03:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI와 SK온, 2조원대 ESS 입찰서 맞대결",
+          "whatHappened": "삼성SDI와 SK온이 2조 원 규모의 에너지저장장치(ESS) 입찰에서 맞붙는다. 이번 입찰은 LG에너지솔루션이 불참하면서 두 기업의 양강 구도로 치러진다.",
+          "whyMatters": "전기차 수요 둔화 속에서 ESS가 배터리 업계의 신성장 동력으로 부상했음을 보여준다. 면접에서 사업 포트폴리오 다변화와 가격 경쟁력 확보 전략으로 활용하기 좋다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=327792",
+          "publishedAt": "2026-11-21T00:10:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, AI 데이터센터 맞춰 북미 ESS 공략",
+          "whatHappened": "LG에너지솔루션이 북미 ESS 시장과 유럽 중저가 배터리 공급을 늘려 실적 개선에 나선다. 빅테크의 AI 데이터센터 투자 확대에 발맞춘 전략적 대응이다.",
+          "whyMatters": "전기차를 넘어 AI 데이터센터라는 신규 전방 산업과의 시너지를 보여주는 사례다. 자소서 작성 시 시장 변화에 따른 사업 다각화 역량을 강조할 수 있다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506557",
+          "publishedAt": "2026-11-21T00:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버·카카오, 美서 키워드 커뮤니티 특허 침해 피소",
+          "whatHappened": "네이버와 카카오가 미국 텍사스 동부지법에 '키워드 기반 커뮤니티' 특허 침해 혐의로 피소됐다. 원고는 두 기업이 해당 지역에서 지속적인 사업 및 침해 행위를 했다고 주장했다.",
+          "whyMatters": "글로벌 사업 확장 과정에서 발생하는 지식재산권 리스크를 보여준다. 면접에서 빅테크 플랫폼의 해외 진출 전략 및 법적 리스크 대비책 논의 시 유용하게 활용할 수 있다.",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=731803",
+          "publishedAt": "2026-11-21T03:10:00.000Z"
+        },
+        {
+          "headline": "안랩, AI 기반 개방형 보안 운영 플랫폼 출시 예정",
+          "whatHappened": "안랩이 다음 달 개방형 보안 플랫폼 '안랩 AI 플러스 섹옵스'를 출시한다. 타사 솔루션과 연동되는 서비스형 모델을 통해 기업의 보안 구축 및 운영 비용 부담을 낮춘다.",
+          "whyMatters": "보안 시장의 진입장벽을 낮추고 플랫폼 생태계를 확장하려는 시도다. 보안·IT 취업 준비 시 SaaS 전환 및 오픈 플랫폼 전략의 수익화 방안에 대해 어필하기 좋다.",
+          "link": "https://www.etnews.com/20261113000213",
+          "publishedAt": "2026-11-21T03:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "대신증권, 자기자본 4조5천억 돌파하며 초대형 IB 도전",
+          "whatHappened": "대신증권이 상반기 실적 호조로 6월 말 자기자본 4조5940억 원을 달성했다.",
+          "whyMatters": "초대형 IB 지정 시 발행어음 사업 등 신규 수익원 확보로 경쟁력이 크게 강화된다.",
+          "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35463",
+          "publishedAt": "2026-11-21T03:24:00.000Z"
+        },
+        {
+          "headline": "주요 카드사 3분기 순이익 8.7% 감소하며 수익성 후퇴",
+          "whatHappened": "신한카드를 제외한 전업 카드사 7곳의 3분기 합산 순이익이 전년 대비 8.7% 감소했다.",
+          "whyMatters": "금리 환경 변화가 여신전문금융사 수익 구조에 미치는 파급력을 보여준다. 카드사 면접 시 조달비용 리스크 관리 방안과 데이터·플랫폼 기반 신사업을 통한 수익 다각화 전략을 제시할 때…",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=327778",
+          "publishedAt": "2026-11-21T00:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브영, 2027년까지 미국 오프라인 매장 7곳 확대",
+          "whatHappened": "CJ올리브영이 올해 5월 미국 첫 오프라인 매장을 낸 데 이어 2027년 상반기까지 현지 매장을 7곳으로 확대한다.",
+          "whyMatters": "북미 시장 직접 진출을 통한 글로벌 유통 경쟁력 강화 사례다. 면접에서 올리브영의 해외 사업 확장 전략과 글로벌 물류·MD 직무의 역할을 설명할 때 유용하다.",
+          "link": "https://www.etoday.co.kr/news/view/2651062",
+          "publishedAt": "2026-11-21T03:00:00.000Z"
+        },
+        {
+          "headline": "CJ올리브영, 홍대에 색조 특화 매장 열고 조색 서비스 도입",
+          "whatHappened": "CJ올리브영이 아모레퍼시픽 헤라와 협업해 홍대 매장에서 맞춤형 파운데이션 현장 제작 서비스를 선보였다. 외국인 매출 비중이 84%에 달하는 홍대 거점을 K색조 전진기지로 활용한다.",
+          "whyMatters": "단순 판매를 넘어 맞춤형 체험 서비스로 오프라인 매장의 경쟁력을 극대화한 사례다. 면접 시 타깃별 뷰티 MD 전략 및 체험형 마케팅의 대표 예시로 활용할 수 있다.",
+          "link": "http://www.inews24.com/view/2028821",
+          "publishedAt": "2026-11-21T01:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데쇼핑, 3분기 백화점 매출 8,081억원으로 역대 최대 달성",
+          "whatHappened": "롯데쇼핑 3분기 백화점 매출이 8,081억 원으로 역대 최대를 기록하고 영업이익은 35.7% 늘어난 1,129억 원을 달성했다. 외국인 매출이 95% 늘며 실적 개선을 이끌었다.",
+          "whyMatters": "인바운드 관광객 회복이 유통업계 실적 반등의 핵심 변수로 작동함을 보여준다. 백화점 업계 지원 시 외국인 마케팅 및 글로벌 MD 강화 전략을 자기소개서 소재로 활용할 수 있다.",
+          "link": "https://www.newspim.com/news/view/20261121000016",
+          "publishedAt": "2026-11-20T20:23:00.000Z"
+        },
+        {
+          "headline": "중국 관광객 증가 기대감에 신세계·현대백화점 주가 15%대 급등",
+          "whatHappened": "중국 관광객 증가에 따른 소비 확대 기대감으로 신세계 주가가 15.86%, 현대백화점이 15.51% 상승했다.",
+          "whyMatters": "방한 외국인 관광객의 소비 성향 변화가 백화점 주요 매출 동인으로 부상했음을 입증한다. 유통 대기업 면접 시 인바운드 고객 유치 및 집객 전략 방안을 제시하는 데 활용 가능하다.",
+          "link": "http://www.kjdaily.com/article.php?aid=1795231404693022276",
+          "publishedAt": "2026-11-21T03:26:00.000Z"
+        }
+      ]
+    }
+  ]
+}
