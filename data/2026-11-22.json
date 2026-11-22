@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-22",
+  "generatedAt": "2026-11-22T02:47:29.116Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 미국 HBM 패키징 공장 법적 리스크 해소",
+          "whatHappened": "SK하이닉스가 미국 인디애나주에 추진 중인 HBM 첨단 패키징 공장의 법적 리스크가 해소되었다.",
+          "whyMatters": "HBM 적기 양산을 통해 글로벌 AI 반도체 시장 주도권을 공고히 하는 계기다. 면접에서 SK하이닉스의 해외 생산 거점 다변화 및 패키징 경쟁력 강화 전략으로 활용하기 좋다.",
+          "link": "https://thetracker.co.kr/View.aspx?No=4323631",
+          "publishedAt": "2026-11-22T02:26:00.000Z"
+        },
+        {
+          "headline": "삼성전자·SK하이닉스, 11월 반도체 수출 331% 급증 견인",
+          "whatHappened": "반도체는 HBM4 판매 확대 및 가격 상승에 힘입어 11월 1~10일 수출이 전년 동기 대비 331% 급증했다.",
+          "whyMatters": "HBM 중심의 고부가가치 제품이 수출 실적을 강력히 견인하고 있음을 보여준다. 면접에서 차세대 HBM4 기술 경쟁력과 메모리 반도체 사이클 분석을 제시할 때 활용할 수 있다.",
+          "link": "https://www.etnews.com/20261122000060",
+          "publishedAt": "2026-11-22T02:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "헝가리 괴드시, 삼성SDI 공장 지방사업세율 2%로 인상 의결",
+          "whatHappened": "삼성SDI 배터리 공장이 있는 헝가리 괴드시가 지방사업세율을 기존 1%에서 2%로 인상하는 개정안을 의결했다.",
+          "whyMatters": "유럽 내 생산 거점의 세제 변화는 원가 경쟁력과 수익성에 직접적인 영향을 미친다. 면접 시 해외 생산 기지의 정책 리스크 관리와 원가 절감 전략을 설명하는 소재로 활용 가능하다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=93925",
+          "publishedAt": "2026-11-21T21:02:00.000Z"
+        },
+        {
+          "headline": "K-배터리 3사, EU 배터리 여권 대비 탄소 이력 플랫폼 구축",
+          "whatHappened": "LG에너지솔루션·삼성SDI·SK온이 내년 2월 시행되는 EU의 디지털 배터리 여권 의무화에 맞춰 탄소 이력 연동 플랫폼을 구축한다.",
+          "whyMatters": "글로벌 환경 규제가 비관세 장벽으로 작용하면서 ESG 및 공급망 관리 역량이 핵심 경쟁력으로 떠올랐다.",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=720648",
+          "publishedAt": "2026-11-21T23:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 엔비디아로부터 10억달러 지분투자 유치 완료",
+          "whatHappened": "네이버는 엔비디아로부터 10억달러 규모의 지분투자를 유치하며 11월 6일 납입을 완료했다. 엔비디아는 이로써 네이버 지분 4.9%를 확보하며 AI 순환금융 파트너십을 강화했다.",
+          "whyMatters": "글로벌 빅테크와의 대규모 결합으로 AI 플랫폼 주도권 싸움에서 유리한 고지를 점했다.",
+          "link": "https://www.mt.co.kr/world/2026/11/22/2026111910091626923",
+          "publishedAt": "2026-11-22T00:33:00.000Z"
+        },
+        {
+          "headline": "카카오뱅크, 애플페이 도입하며 핀테크 결제 시장 경쟁 본격화",
+          "whatHappened": "카카오뱅크가 애플페이 서비스를 개시하며 현대카드의 3년 8개월 독점 체제가 깨졌다. 기존 금융 및 플랫폼 사용자 기반을 바탕으로 간편결제 시장 확대를 노리고 있다.",
+          "whyMatters": "인터넷전문은행의 플랫폼 영향력 확대와 간편결제 생태계 내 주도권 변화를 시사한다. 자소서 작성 시 플랫폼 금융의 확장성과 비용 대비 수익성 분석 역량을 어필하기 적합하다.",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=643514",
+          "publishedAt": "2026-11-22T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "토스뱅크, 3분기 누적 순이익 991억 원으로 역대 최대 실적 경신",
+          "whatHappened": "토스뱅크의 3분기 누적 순이익이 991억 9300만 원으로 집계되어 지난해 연간 실적(814억 원)을 뛰어넘었다.",
+          "whyMatters": "주담대 중심의 가계대출 성장 한계를 극복한 사례로, 인터넷전문은행의 수익 포트폴리오 다각화 성과를 보여준다.",
+          "link": "https://www.ekn.kr/web/view.php?key=20261122021022970",
+          "publishedAt": "2026-11-22T02:36:00.000Z"
+        },
+        {
+          "headline": "NH투자증권, 증시 침체 속 3년 만에 분기 순이익 1위 달성",
+          "whatHappened": "NH투자증권이 증시 거래대금 감소와 금리 상승 악재 속에서도 올해 3분기 증권업계 순이익 1위를 기록했다.",
+          "whyMatters": "변동성 큰 증시 환경 속 수익 구조 다변화 및 리스크 관리 능력이 증권사 실적을 갈랐음을 시사한다.",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01338246645648344&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "publishedAt": "2026-11-22T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "아모레와 LG생건, 중국 사업 재편 방식에 실적 희비 갈려",
+          "whatHappened": "아모레퍼시픽과 LG생활건강이 3분기 중국 사업 재편을 진행했으나 실적 감소폭에서 차이를 보였다. 아모레는 브랜드 개편, LG생건은 채널 효율화에 집중하며 재정비를 이어가고 있다.",
+          "whyMatters": "중국 시장 효율화가 뷰티 대기업의 핵심 과제임을 보여준다. 면접 시 두 공룡 기업의 중국 구조조정 전략 차이와 사업 체질 개선 방향을 비교 분석하는 소재로 활용하기 좋다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=679323",
+          "publishedAt": "2026-11-22T02:30:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽, 북미 블랙프라이데이 겨냥해 디지털 마케팅 강화",
+          "whatHappened": "아모레퍼시픽이 미국 최대 쇼핑 시즌인 블랙프라이데이를 앞두고 SNS 및 아마존 광고 등 디지털 채널을 강화한다. 인플루언서 협업을 통해 현지 신규 고객 확보에 총력을 기울인다.",
+          "whyMatters": "K뷰티의 주요 거점이 중국에서 북미 등 서구권 디지털 시장으로 이동하고 있음을 보여준다. 해외영업 및 마케팅 직무 지원 시 글로벌 판로 다변화 전략의 대표 사례로 제시할 수 있다.",
+          "link": "https://www.thebk.co.kr/news/articleView.html?idxno=312829",
+          "publishedAt": "2026-11-22T01:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계인터내셔날, 해외 사업 호조에 3분기 매출 16.6% 증가",
+          "whatHappened": "신세계인터내셔날의 3분기 매출이 전년 대비 16.6% 증가한 2995억원, 영업이익은 51억원을 기록했다. 해외 수입 브랜드 신상품 판매와 독점 유통 확대가 실적 반등을 견인했다.",
+          "whyMatters": "글로벌 브랜드 발굴 능력이 패션 유통업계의 핵심 경쟁력으로 부상했음을 보여준다. 면접 시 해외 브랜드 라이선스 도입 전략과 포트폴리오 다변화 방안을 연계해 답변할 수 있다.",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=643522",
+          "publishedAt": "2026-11-22T01:00:00.000Z"
+        },
+        {
+          "headline": "GS리테일, 베트남 GS25 점포 445개 돌파하며 시장 1위 바짝 추격",
+          "whatHappened": "GS리테일은 올해 8월 기준 베트남 GS25 점포를 445개까지 확대했다. 현지 1위 체인 서클K와의 격차를 59개로 줄였으며, 매년 최대 150개 매장을 늘려 시장 1위를 노린다…",
+          "whyMatters": "국내 유통 시장 포화를 극복하기 위한 동남아 영토 확장의 대표 성공 사례다. 면접 시 K-편의점 해외 진출 및 중소 협력사 동반 수출 지원 전략과 연계해 활용할 수 있다.",
+          "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250029.html",
+          "publishedAt": "2026-11-22T00:50:00.000Z"
+        }
+      ]
+    }
+  ]
+}
