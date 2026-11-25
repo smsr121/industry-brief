@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-25",
+  "generatedAt": "2026-11-25T05:12:08.829Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 내년 CXL 3.2 메모리 샘플 공급 및 하반기 양산",
+          "whatHappened": "삼성전자가 내년 초 CXL 3.2 메모리 샘플을 납품하고 하반기 양산에 들어간다. 고객사 검증을 거쳐 차세대 AI 반도체 시장 선점을 위한 메모리 솔루션 상용화를 추진한다.",
+          "whyMatters": "CXL은 D램 용량을 확장하는 핵심 규격으로 차세대 AI 서버의 필수 기술이다. 면접에서 HBM 이후를 대비한 신기술 경쟁력 및 메모리 사업 다변화 전략을 설명할 소재다.",
+          "link": "https://www.thelec.kr/news/articleView.html?idxno=65894",
+          "publishedAt": "2026-11-25T05:04:00.000Z"
+        },
+        {
+          "headline": "삼성전자·SK하이닉스, HBM4E 및 500단 낸드 기술 공개",
+          "whatHappened": "한국 반도체 기업들이 ISSCC에서 논문 12편을 발표하며 기술을 주도한다. 삼성전자는 48GB HBM4E와 500단 이상 3D 낸드 등 초격차 연구 성과를 선보인다.",
+          "whyMatters": "초고집적·고성능 메모리 기술력을 증명하여 글로벌 기술 격차를 확대하는 계기다. 자소서나 면접에서 차세대 메모리 초격차 기술과 지속적인 R&D 경쟁력을 강조할 소재다.",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410290",
+          "publishedAt": "2026-11-25T05:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, AI 데이터센터 ESS 호조로 상반기 매출 4.6배 성장",
+          "whatHappened": "LG에너지솔루션의 상반기 ESS 매출이 전년 동기 대비 4.6배 증가했다. AI 데이터센터 전력 수요 급증에 맞춰 미국에서 6GWh 규모 배터리를 수주하며 시장 공략을 강화한 결과…",
+          "whyMatters": "전기차 캐즘 여파를 ESS 신사업으로 극복하는 전환점이다. 면접 시 전기차 외 신규 전력 시장 대응 전략과 사업 포트폴리오 다변화의 중요성을 강조하는 소재로 활용할 수 있다.",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602410",
+          "publishedAt": "2026-11-25T05:00:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 3분기 결손금 4.3조 원 기록하며 재무 부담 가중",
+          "whatHappened": "LG에너지솔루션의 3분기 말 결손금이 4조 3,138억 원을 기록했다. 순손실 누적으로 인해 불과 3개월 만에 결손금이 1조 2,476억 원 증가하는 등 재무적 부담이 확대됐다.",
+          "whyMatters": "배터리 업황 둔화에 따른 수익성 악화가 재무 지표로 드러난 사례다. 면접에서 기업의 원가 절감 방안과 고부가가치 제품 중심의 재무 개선 전략에 대해 답변할 때 인용하기 좋다.",
+          "link": "https://www.wikitree.co.kr/articles/1177627",
+          "publishedAt": "2026-11-25T04:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오인베스트, 두나무 지분 6.55% 약 1조 원에 하나은행 매각",
+          "whatHappened": "하나은행은 카카오인베스트먼트가 보유한 두나무 지분 6.55%를 약 1조 원에 인수한다.",
+          "whyMatters": "플랫폼 계열사의 대규모 지분 매각을 통한 자금 확보 흐름을 보여준다. 면접에서 전통 금융과 플랫폼 기업 간의 지분 투자 및 디지털 자산 생태계 주도권 재편 전략을 논하는 소재로 활…",
+          "link": "https://www.hani.co.kr/arti/economy/it/1289017.html",
+          "publishedAt": "2026-11-25T05:02:00.000Z"
+        },
+        {
+          "headline": "카카오뱅크, 주주가치 제고 위해 66억 원 규모 자사주 소각",
+          "whatHappened": "카카오뱅크가 주주환원을 위해 66억 원 규모의 자사주 소각을 결정했다. 이와 함께 애플페이 도입 등 사업 성장 모멘텀을 동시에 확보하여 재무 건전성과 서비스 경쟁력을 강화하는 맥락…",
+          "whyMatters": "플랫폼 기반 금융 기업이 주주환원과 신규 서비스 확대를 동시에 달성하는 전략을 시사한다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=887100",
+          "publishedAt": "2026-11-25T04:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "우리은행, 3분기 순익 1조 276억원으로 역대 최대 실적 달성",
+          "whatHappened": "우리은행은 올해 3분기 단독 순이익 1조 276억원을 기록해 역대 최대 실적을 달성했다.",
+          "whyMatters": "기업금융과 외환·무역금융을 강화해 안정적 수익 구조를 구축한 전략적 결과다. 취업준비생은 면접 시 우리은행의 기업금융 확대 및 공급망 금융 지원 사례로 적극 활용할 수 있다.",
+          "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101358",
+          "publishedAt": "2026-11-25T04:39:00.000Z"
+        },
+        {
+          "headline": "보험사 3분기 누적 순이익 10조 4087억원…전년比 7.8% 감소",
+          "whatHappened": "금융감독원에 따르면 올해 3분기까지 국내 보험사의 당기순이익은 10조 4087억원으로 전년 동기 대비 8823억원(7.8%) 감소했다.",
+          "whyMatters": "금리 변동성이 보험사의 운용자산 수익성에 직접적인 영향을 미쳤음을 보여준다. 금융권 면접에서 금리 환경 변화에 따른 보험사의 리스크 관리 및 자산운용 전략을 논할 때 유용하다.",
+          "link": "https://www.mediapen.com/news/view/1139934",
+          "publishedAt": "2026-11-25T04:38:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브영, 3분기 누적 배당금 661억원 기록",
+          "whatHappened": "CJ올리브영이 올해 3분기까지 CJ 지주사에 지급한 배당금이 661억원으로 전년 동기 대비 195억원 증가했다. 이는 CJ 전체 자회사 배당 수입의 3분의 2에 달하는 규모다.",
+          "whyMatters": "올리브영의 압도적인 수익 창출력과 그룹 내 핵심 계열사로서의 입지를 증명한다. 유통·뷰티 기업 면접에서 올리브영의 실적 성장세와 기업 가치 상승을 강조하는 자소서 소재로 유용하다.",
+          "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611231301446640109464",
+          "publishedAt": "2026-11-25T04:48:00.000Z"
+        },
+        {
+          "headline": "현대홈쇼핑, 몽골 K뷰티 상담회서 1354만달러 성과",
+          "whatHappened": "현대홈쇼핑이 몽골 울란바타르에서 오프라인 뷰티 편집숍 '코아시스' 입점 브랜드와 현지 바이어 간 수출상담회를 개최해 1,354만달러(약 182억원)의 상담 실적을 거두었다.",
+          "whyMatters": "홈쇼핑사가 중소 K뷰티 브랜드의 해외 판로 개척을 직접 지원하며 신성장 동력을 확보하는 전략이다.",
+          "link": "https://biz.heraldcorp.com/article/10948979?ref=naver",
+          "publishedAt": "2026-11-25T04:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "GS리테일, 허서홍 대표 사장 승진하며 본업 내실 경영 강화",
+          "whatHappened": "GS리테일은 편의점 부실 점포를 정리하고 우량 입지로 이전하는 '스크랩앤빌드' 전략을 추진했다. 슈퍼의 신선식품 역량을 접목한 신선강화형 편의점도 1,000곳까지 확대했다.",
+          "whyMatters": "양적 출점 경쟁에서 벗어나 점포 당 수익성을 끌어올리는 내실 성장 전략을 보여준다. 면접 시 유통 채널 간 시너지와 효율 중심의 사업 재편 사례로 활용하기 좋다.",
+          "link": "https://www.dailian.co.kr/news/view/1719539/?sc=Naver",
+          "publishedAt": "2026-11-25T04:54:00.000Z"
+        },
+        {
+          "headline": "10월 유통 매출 온라인 10.9% 증가·오프라인 1.4% 하락",
+          "whatHappened": "10월 유통 매출은 온라인이 10.9% 증가했으나 오프라인은 1.4% 감소했다. 오프라인 중 대형마트 매출이 14.1% 급감했고 백화점은 1.0% 증가에 그쳤다.",
+          "whyMatters": "온·오프라인 채널 간 성패 격차가 심화되는 유통 시장 구조 개편을 보여준다. 자소서 작성 시 오프라인 매장의 체질 개선 및 옴니채널 전략 제시의 근거로 유용하다.",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611251343006150588",
+          "publishedAt": "2026-11-25T05:02:00.000Z"
+        }
+      ]
+    }
+  ]
+}
