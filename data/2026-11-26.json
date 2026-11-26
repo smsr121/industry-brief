@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-26",
+  "generatedAt": "2026-11-26T04:42:30.505Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 1.4조 원 규모 자사주 전량 소각 결정",
+          "whatHappened": "삼성SDI가 주주가치 제고를 위해 자사주 보통주 333만 1,391주와 우선주 17만 8,400주 등 총 350만 9,791주를 전량 소각한다.",
+          "whyMatters": "10년 만의 자사주 소각으로 주당 가치를 극대화하고 강력한 주주환원 의지를 보여준다. 면접에서 기업의 재무 안정성과 주주가치 제고 전략을 분석할 때 유용한 정보다.",
+          "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1733098",
+          "publishedAt": "2026-11-26T04:36:00.000Z"
+        },
+        {
+          "headline": "포스코퓨처엠, 삼성SDI 공급 물량 일부 LFP 양극재 대체",
+          "whatHappened": "포스코퓨처엠이 2023년 삼성SDI와 맺은 NCA 양극재 장기 공급 계약 물량 일부를 LFP 양극재로 대체한다.",
+          "whyMatters": "프리미엄 제품 중심에서 가성비 높은 LFP 소재로 양극재 시장 트렌드가 이동함을 시사한다. 자기소개서에서 소재 다변화와 차세대 제품 대응 역량을 강조하기 적합하다.",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602464",
+          "publishedAt": "2026-11-26T03:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "공정위, AI 기능 과장 광고 혐의 애플에 최대 500억대 과징금 검토",
+          "whatHappened": "공정위가 아이폰16 출시 당시 미완성 AI 기능을 과장 광고한 애플에 최대 500억원대 과징금을 검토 중이다.",
+          "whyMatters": "빅테크 AI 마케팅에 대한 정부 규제 강화 사례다. IT·플랫폼 지원 시 AI 신기술 마케팅 리스크 관리 및 소비자 신뢰 확보 방안을 면접 답변으로 활용하기 적합하다.",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3763961",
+          "publishedAt": "2026-11-26T04:22:00.000Z"
+        },
+        {
+          "headline": "카카오그룹, 올해 3분기 누적 상생 지원액 3777억원 집행",
+          "whatHappened": "카카오 주요 계열사들이 소상공인과 지역 파트너 등을 대상으로 상생 프로그램을 추진해 3분기 누적 3777억원을 지원했다. 2022년 발표한 상생안을 지속적으로 이행한 결과다.",
+          "whyMatters": "플랫폼 기업의 ESG 및 상생 생태계 구축 노력을 보여준다. 카카오 계열사 면접 시 빅테크 사회적 책임과 독점 이슈 극복 방안에 대해 논리적으로 답변할 때 활용할 수 있다.",
+          "link": "https://zdnet.co.kr/view/?no=20261126105945",
+          "publishedAt": "2026-11-26T04:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신한금융, 자사주 소각 효과로 EPS 17.5% 성장",
+          "whatHappened": "신한금융그룹이 역대 최대 실적을 달성한 가운데 자사주 매입·소각을 추진했다. 그 결과 주당순이익(EPS)이 17.5% 증가하며 순이익 성장률을 크게 상회했다.",
+          "whyMatters": "금융권의 주주환원 확대 및 밸류업 정책 효과를 보여주는 대표적 사례다. 면접에서 금융지주의 자본 효율성과 주주가치 제고 전략을 논할 때 유용한 핵심 근거가 된다.",
+          "link": "http://www.press9.kr/news/articleView.html?idxno=87069",
+          "publishedAt": "2026-11-26T04:14:00.000Z"
+        },
+        {
+          "headline": "미래에셋생명, 3분기 누적 투자손실 92억에 건전성 악화",
+          "whatHappened": "미래에셋생명이 3분기 누적 투자 손실 92억 원을 내며 적자로 전환했다. 투자 수익 부진 영향으로 지급여력비율(K-ICS) 역시 기준선인 150%를 밑돌았다.",
+          "whyMatters": "보험사의 자산운용 역량과 새 건전성 제도(K-ICS) 대응력의 중요성을 입증한다. 금융·보험권 면접에서 자본 건전성 관리 및 리스크 대응 전략으로 제시하기 좋다.",
+          "link": "https://news.tf.co.kr/read/economy/2393645.htm",
+          "publishedAt": "2026-11-26T04:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "동국제약, 화장품 사업 성장에 3분기 누적 454억원 기록하며 1조 눈앞",
+          "whatHappened": "동국제약 화장품 ODM 계열사 리봄화장품의 3분기 누적 매출이 454억원으로 전년 동기 대비 63.2% 증가했습니다. 이는 작년 연간 매출인 390억원을 이미 뛰어넘은 성과입니다.",
+          "whyMatters": "제약사의 뷰티 사업 확장이 실적 성장의 주요 동력으로 작용함을 증명합니다. 제약·바이오 기술을 결합한 더마코스메틱 시장의 성장성을 자소서와 면접에서 강조하기 좋습니다.",
+          "link": "https://www.dailypharm.com/user/news/345030?REFERER=NP",
+          "publishedAt": "2026-11-26T03:02:00.000Z"
+        },
+        {
+          "headline": "G마켓, 내년 1분기 '뷰티 홈' 신설하며 K뷰티 버티컬 전략 강화",
+          "whatHappened": "G마켓이 내년 1분기 뷰티 전용관을 신설하고 LG생활건강 등 뷰티 기업 관계자 200여명을 초청했습니다. 동남아 라자다와 협력해 국내 브랜드의 해외 판로 개척도 지원합니다.",
+          "whyMatters": "플랫폼 기업들의 뷰티 전문관 강화와 K뷰티 글로벌 수출 다변화 노력을 보여줍니다. 유통 채널 다변화 및 해외 플랫폼 제휴 전략을 뷰티업계 지원 전략으로 제시할 수 있습니다.",
+          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7195879",
+          "publishedAt": "2026-11-26T04:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데쇼핑, 백화점 3분기 영업이익 35.7% 증가하며 분기 최대 총매출 달성",
+          "whatHappened": "롯데쇼핑 백화점 사업의 3분기 총매출은 2조 397억 원으로 분기 최대를 경신했다.",
+          "whyMatters": "소비 침체 속에서도 백화점 부문 실적 개선을 이끌어낸 체질 개선 성과를 보여준다. 면접 시 백화점 본업 경쟁력 강화 및 해외 사업 성장 전략을 분석하는 핵심 근거로 활용 가능하다.",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=904515",
+          "publishedAt": "2026-11-26T02:46:00.000Z"
+        },
+        {
+          "headline": "신세계아이앤씨, 0.4초 AI 유통 솔루션으로 과기정통부 장관상 수상",
+          "whatHappened": "신세계아이앤씨가 개발한 AI 비전 기반 유통 솔루션이 IT서비스 혁신대상 장관상을 받았다.",
+          "whyMatters": "오프라인 유통의 테크 전환이 본격화되고 있음을 보여준다. 지원자는 IT 기술을 결합한 스마트 리테일 매장 혁신 및 유통 DX 프로젝트 관련 자소서 작성에 유용하게 인용할 수 있다.",
+          "link": "https://www.mk.co.kr/article/12219244",
+          "publishedAt": "2026-11-26T04:20:00.000Z"
+        }
+      ]
+    }
+  ]
+}
