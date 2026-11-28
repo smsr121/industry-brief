@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T04:29:57.075Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 주가 방어 위해 하루 자사주 매입 2배 확대",
+          "whatHappened": "SK하이닉스는 최근 주가 하락에 대응하기 위해 하루 자기주식 매수 주문 수량을 기존 약 35만 주에서 70만 주로 2배 확대한다고 공시했다.",
+          "whyMatters": "주주가치 제고와 재무 안정성을 도모하는 적극적인 주가 방어 전략이다. 면접 시 반도체 다운사이클 및 업황 변동성에 대한 기업의 주주환원 대응 사례로 제시하기 적합하다.",
+          "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96135",
+          "publishedAt": "2026-11-28T04:00:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 성능 45% 향상된 차세대 LPDDR6 메모리 공개",
+          "whatHappened": "삼성전자가 공개한 LPDDR6는 전작 대비 대역폭이 최대 45% 향상된 125GB/s를 지원하고 전력 효율은 21% 개선됐다.",
+          "whyMatters": "온디바이스 AI 시대에 필수적인 초고속·저전력 모바일 메모리 기술력을 입증했다. 삼성전자의 기술 초격차 전략과 온디바이스 AI 메모리 시장 선점 방안을 면접에서 강조할 수 있다.",
+          "link": "https://www.betanews.net/article/view/beta202611270135",
+          "publishedAt": "2026-11-28T03:38:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI·SK온, 1,194MW 규모 정부 ESS 입찰 수주 독식",
+          "whatHappened": "제3차 ESS 중앙계약시장 입찰 물량 1,194㎿ 중 삼성SDI가 751㎿(62.9%), SK온이 37.1%를 수주했다.",
+          "whyMatters": "전기차 수요 둔화(캐즘) 속에서 ESS가 배터리사들의 핵심 수익원으로 떠올랐음을 보여준다. 면접에서 비전기차 사업 다각화 성과와 시장 선점 논리로 활용하기 좋은 사례다.",
+          "link": "https://magazine.hankyung.com/business/article/202611285728b",
+          "publishedAt": "2026-11-27T20:47:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 미량 수소 기반 배터리 손상 진단 기술 개발",
+          "whatHappened": "LG에너지솔루션과 연세대 연구진이 배터리 내부의 미량 수소를 분석해 외장 균열과 손상을 판별하는 진단 기술을 제시했다.",
+          "whyMatters": "배터리 안전성과 품질 신뢰성을 극대화해 초격차 기술 경쟁력을 확보할 핵심 기술이다. 자소서나 면접에서 LG엔솔의 차별화된 수율·안전 관리 기술 역량을 보여줄 소재다.",
+          "link": "https://www.lecturernews.com/news/articleView.html?idxno=214591",
+          "publishedAt": "2026-11-27T21:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오, 무죄 확정으로 사법 리스크 해소 및 AI 중심 인적분할 추진",
+          "whatHappened": "김범수 창업자의 무죄가 확정되며 사법 리스크를 털어낸 카카오가 조직 개편에 나선다.",
+          "whyMatters": "리스크 해소 후 AI 집중 투자를 통해 그룹 차원의 본업 경쟁력 강화를 도모할 전망이다.",
+          "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=370778",
+          "publishedAt": "2026-11-28T00:58:00.000Z"
+        },
+        {
+          "headline": "스캐터랩, AI 캐릭터 챗 성장에 힘입어 매출 267억 원 달성",
+          "whatHappened": "AI 캐릭터 챗 시장 성장으로 스캐터랩의 매출이 2023년 11억 원에서 서비스 '제타' 출시 후 2024년 51억 원, 지난해 267억 원으로 급증했다.",
+          "whyMatters": "생성형 AI 서비스가 엔터테인먼트 영역에서 명확한 수익화 모델을 구축했음을 증명한다. IT·플랫폼 자소서 작성 시 AI 기반 콘텐츠의 확장성과 BM 혁신 사례로 활용하기 적합하다.",
+          "link": "https://news.bizwatch.co.kr/article/mobile/2026/11/26/0029",
+          "publishedAt": "2026-11-28T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "국내은행 3분기 누적 당기순이익 21조 5천억원 달성",
+          "whatHappened": "금감원에 따르면 국내은행의 올해 1~3분기 당기순이익은 21.5조원으로 전년 동기 대비 2.1% 증가했다. 동기간 이자이익이 48.4조원에 달하며 전체 실적 성장을 견인했다.",
+          "whyMatters": "은행권의 높은 이자이익 의존도와 이에 따른 사회적 환원 압박을 보여준다. 금융권 면접에서 비이자이익 다변화 전략과 포트폴리오 강화 방안을 제시할 수 있는 핵심 소재다.",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026112713360447988",
+          "publishedAt": "2026-11-28T04:14:00.000Z"
+        },
+        {
+          "headline": "금융당국 증시 하락 막을 40조원 증안펀드 가동 논의",
+          "whatHappened": "금융위원회는 5대 금융지주 및 산업은행과 모여 40조원 규모의 증시안정펀드 가동을 논의한다. 코스피 급락세에 대응해 금융권 출자를 통한 단기 수급 개선을 노리는 취지다.",
+          "whyMatters": "금융지주의 리스크 분담과 증시 안정화 정책의 한계를 동시에 파악해야 한다. 면접에서 자본시장 변동성 확대에 따른 금융사의 리스크 관리 및 대응 전략 질문에 활용할 수 있다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509115",
+          "publishedAt": "2026-11-28T01:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "에이피알, 브랜드501 인수하며 글로벌 뷰티 사업 확장",
+          "whatHappened": "에이피알이 3분기 누적 매출 4772억원, 영업이익 418억원의 브랜드501을 인수했다. 글로벌 시장을 겨냥한 브랜드 확보 경쟁에 대응해 포트폴리오를 대폭 확대하는 차원이다.",
+          "whyMatters": "단일 브랜드 의존도를 낮추고 브랜드 라인업을 다변화해 글로벌 시장 내 실적 안정성을 높였다. 면접 시 인수합병을 통한 K-뷰티 기업의 외형 성장 전략 사례로 활용하기 좋다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509112",
+          "publishedAt": "2026-11-28T01:20:00.000Z"
+        },
+        {
+          "headline": "K-뷰티 수출액 136억 달러 돌파하며 역대 최대 실적 달성",
+          "whatHappened": "K-뷰티 수출액이 136억 5000만달러를 기록해 전년 대비 34.6% 증가했다.",
+          "whyMatters": "중국 중심에서 미국 등 글로벌 전역으로 수출 지형이 전환되며 업계 체질 개선이 가속화됐다. 자기소개서 작성 시 K-뷰티의 해외 시장 다변화 전략 분석 근거로 활용할 수 있다.",
+          "link": "https://magazine.hankyung.com/business/article/202611274837b",
+          "publishedAt": "2026-11-28T00:56:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데쇼핑 베트남 시네마 사업, 누적 매출 490억 원으로 흑자 전환",
+          "whatHappened": "롯데쇼핑 3분기 보고서에 따르면 롯데시네마 베트남의 1~9월 누적 매출이 9060억 동(약 490억 원)을 기록하며 순이익 흑자 전환을 달성했다.",
+          "whyMatters": "유통 대기업의 해외 법인 실적 개선이 전체 재무 구조 안정에 기여하고 있다. 커머스 및 유통 지원자는 해외 시장 진출 및 동남아 사업 성장 전략 관련 면접 질문에 활용할 수 있다.",
+          "link": "https://www.g-enews.com/view.php?ud=2026112722500229238c1ed9d56c_1",
+          "publishedAt": "2026-11-27T23:40:00.000Z"
+        },
+        {
+          "headline": "K-뷰티 수출 62% 급증에 롯데홈쇼핑·G마켓 해외 판로 확장",
+          "whatHappened": "K-뷰티 수출이 62% 급증함에 따라 롯데홈쇼핑과 G마켓이 국내 뷰티 브랜드의 해외 유통망 확대를 추진 중이다. 에이피알도 해외 시장 확대를 위해 관련 사업체를 인수했다.",
+          "whyMatters": "플랫폼의 글로벌 크로스보더 커머스 확장이 유통업계의 주요 신성장 동력으로 부상했다. 취준생은 해외 판로 개척 및 K-뷰티 역직구 마케팅 전략 관련 자소서 소재로 활용 가능하다.",
+          "link": "http://www.joseilbo.com/news/news_read.php?uid=580643&class=17&grp=",
+          "publishedAt": "2026-11-27T23:01:00.000Z"
+        }
+      ]
+    }
+  ]
+}
