@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#eeeeef">
+<meta name="description" content="취업 준비를 위한 산업별 핵심 변화 — 2026-11-29">
+<title>오늘의 산업 브리핑 · 2026-11-29</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+:root{
+  /* 카드 치수는 한 곳에서 관리한다. peek 위치가 여기서 파생된다. */
+  --cw:300px;
+  --ch:440px;
+  --sliver:40px; /* scale(.92) 보정 전 값. 실제 노출은 약 28px */
+}
+body{
+  font-family:'Noto Sans KR',system-ui,-apple-system,'Segoe UI',sans-serif;
+  /* 다크모드는 검토 후 배제(아침 사용 + 텍스트 위주 콘텐츠는 라이트가 가독성 우위 — PRD 참고).
+     애플(#f5f5f7)·스트라이프(#f6f9fc) 계열의 절제된 웜그레이로, 사진 카드가 도드라지게 한다. */
+  background:oklch(0.965 0.002 95);
+  color:oklch(0.18 0.01 264);
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+.stagebg{display:flex;justify-content:center;min-height:100dvh;background:oklch(0.965 0.002 95)}
+.frame{
+  position:relative;display:flex;flex-direction:column;
+  width:100%;max-width:480px;min-height:100dvh;
+  background:oklch(1 0 0);
+  box-shadow:0 1px 2px oklch(0.2 0.02 264 / .04), 0 12px 32px oklch(0.2 0.02 264 / .07);
+  /* viewport-fit=cover 사용 시 노치·홈 인디케이터를 피한다. */
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.frame-scroll{overflow:auto}
+
+.head{flex:0 0 auto;padding:22px 20px 4px}
+.head-date{margin:0 0 4px;font-size:12px;font-weight:500;color:oklch(0.55 0.01 264)}
+.head-title{margin:0;font-size:19px;font-weight:500;color:oklch(0.18 0.01 264);text-wrap:pretty}
+
+.stage{position:relative;flex:1 1 auto;overflow:hidden;touch-action:none;min-height:calc(var(--ch) + 80px)}
+.stage-empty{display:flex;align-items:center;justify-content:center}
+.empty{font-size:15px;color:oklch(0.5 0.01 264)}
+
+/* 좌우 peek은 프레임 가장자리 기준으로 붙여 폭이 달라져도 노출량이 같도록 한다. */
+.peek{
+  position:absolute;top:50%;width:var(--cw);height:var(--ch);border-radius:24px;
+  opacity:.5;pointer-events:none;
+  transform:translateY(-50%) scale(.92);
+  background:linear-gradient(160deg,oklch(0.7 0.11 var(--hue,250)),oklch(0.4 0.14 var(--hue,250)));
+  transition:background .4s ease;
+}
+.peek-prev{right:calc(100% - var(--sliver))}
+.peek-next{left:calc(100% - var(--sliver))}
+
+.nav{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:4;
+  display:grid;place-items:center;width:44px;height:44px;padding:0;
+  border:0;border-radius:999px;cursor:pointer;
+  background:oklch(1 0 0 / .82);color:oklch(0.3 0.01 264);
+  box-shadow:0 1px 6px oklch(0 0 0 / .1);
+  transition:background .2s ease,transform .2s ease;
+}
+.nav:hover{background:oklch(1 0 0 / .96)}
+.nav:active{transform:translateY(-50%) scale(.94)}
+.nav:focus-visible{outline:2px solid oklch(0.45 0.13 264);outline-offset:2px}
+.nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.nav-prev{left:10px}
+.nav-next{right:10px}
+
+.deck{
+  position:absolute;top:50%;left:50%;z-index:2;
+  width:var(--cw);height:var(--ch);
+  transform:translate(-50%,-50%);
+}
+
+.card{position:absolute;inset:0;-webkit-perspective:1200px;perspective:1200px}
+.card[hidden]{display:none}
+.card-inner{
+  position:relative;width:100%;height:100%;
+  -webkit-transform-style:preserve-3d;transform-style:preserve-3d;
+  transition:-webkit-transform .55s cubic-bezier(.4,.1,.2,1),transform .55s cubic-bezier(.4,.1,.2,1);
+}
+.card.is-flipped .card-inner{-webkit-transform:rotateY(180deg);transform:rotateY(180deg)}
+
+/* backface-visibility:hidden은 "보이지만" 않을 뿐 클릭은 여전히 받을 수 있어서,
+   뒤로 돌아간 면은 명시적으로 클릭을 막아야 한다 — 안 그러면 뒤집힌 뒤에도
+   앞면 요소(날짜 등)가 "원문 보기" 링크의 클릭을 가로채 버린다. */
+.front{pointer-events:auto}
+.back{pointer-events:none}
+.card.is-flipped .front{pointer-events:none}
+.card.is-flipped .back{pointer-events:auto}
+
+.face{
+  position:absolute;inset:0;border-radius:20px;overflow:hidden;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  /* iOS 사파리는 backface-visibility만으로는 뒷면 숨김을 못 믿을 때가 있어서,
+     회전이 끝난 뒤에는 visibility로 한 번 더 확실히 숨긴다(지연시간 = 회전 시간).
+     보여야 할 면은 지연 없이 즉시 나타나야 하므로 기본값은 visible로 둔다. */
+  visibility:visible;transition:visibility 0s linear 0s;
+}
+.card:not(.is-flipped) .back,
+.card.is-flipped .front{
+  visibility:hidden;transition-delay:.55s;
+}
+.front{
+  display:flex;flex-direction:column;justify-content:space-between;
+  background-image:var(--img);background-size:cover;background-position:center;background-color:oklch(0.4 0.14 var(--hue));
+}
+/* 사진 위에서 배지·헤드라인이 항상 읽히도록 위·아래를 함께 어둡게 깐다. */
+.front::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,oklch(0.1 0.02 264 / .18) 0%,oklch(0.1 0.02 264 / .02) 35%,oklch(0.05 0.02 264 / .82) 100%);
+}
+.badge{
+  position:relative;z-index:1;
+  align-self:flex-start;margin:14px 0 0 14px;
+  background:oklch(1 0 0 / .88);color:oklch(0.32 0.02 264);
+  font-size:13px;font-weight:500;letter-spacing:.02em;
+  padding:5px 12px;border-radius:999px;
+}
+.front-foot{
+  position:relative;z-index:1;
+  padding:16px 14px 18px;
+}
+.headline{
+  margin:0 0 8px;font-size:19px;font-weight:500;line-height:1.4;color:oklch(0.99 0 0);
+  text-shadow:0 1px 4px oklch(0 0 0 / .35);
+  text-wrap:pretty;overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.card-date{margin:0;font-size:13px;color:oklch(0.92 0.01 264 / .85)}
+
+.back{
+  -webkit-transform:rotateY(180deg);transform:rotateY(180deg);
+  background:oklch(0.99 0.002 264);
+  border:1px solid oklch(0.9 0.005 264);
+}
+.back-body{
+  position:relative;z-index:1;pointer-events:none;
+  display:flex;flex-direction:column;gap:10px;
+  height:100%;padding:16px 14px;overflow-y:auto;overscroll-behavior:contain;
+}
+.badge-sm{
+  margin:0;background:oklch(0.95 0.01 264);color:oklch(0.4 0.02 264);
+  font-size:10px;padding:3px 9px;
+}
+.block{flex:0 0 auto}
+.lbl{margin:0 0 5px;font-size:13px;font-weight:500;color:oklch(0.55 0.01 264)}
+/* 본문이 아무리 길어도(모델이 글자수 지시를 어겨도) 카드 밖으로 넘치지 않도록 물리적으로 자른다. */
+.txt{
+  margin:0;font-size:15px;line-height:1.6;color:oklch(0.25 0.01 264);
+  display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;
+  overflow-wrap:anywhere;
+}
+.src{
+  margin-top:auto;align-self:flex-start;pointer-events:auto;
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:14px;font-weight:500;text-decoration:none;
+  color:oklch(0.45 0.13 var(--hue));
+}
+.src:hover{text-decoration:underline}
+.src:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.src svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.flip{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.flip:focus-visible{outline:3px solid oklch(0.45 0.13 264);outline-offset:3px;border-radius:20px}
+
+.vpeek{
+  position:absolute;left:50%;top:calc(50% + var(--ch) / 2 - 8px);transform:translateX(-50%);z-index:1;
+  display:flex;align-items:flex-start;justify-content:center;
+  width:240px;height:26px;padding-top:3px;
+  border:0;border-radius:14px 14px 0 0;cursor:pointer;opacity:.45;
+  background:linear-gradient(160deg,oklch(0.7 0.11 var(--hue,250)),oklch(0.4 0.14 var(--hue,250)));
+  transition:opacity .2s ease,background .4s ease;
+}
+.vpeek:hover{opacity:.6}
+.vpeek:focus-visible{outline:2px solid oklch(0.45 0.13 264);outline-offset:2px}
+/* 보이는 띠는 26px이지만 터치 영역은 44px까지 넓힌다. */
+.vpeek::after{content:'';position:absolute;left:0;right:0;top:0;height:44px}
+.vpeek.is-up::after{top:auto;bottom:0}
+.vpeek[hidden]{display:none}
+.vpeek.is-up{top:calc(50% - var(--ch) / 2 - 18px);align-items:flex-end;padding:0 0 3px;border-radius:0 0 14px 14px}
+.vpeek svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+.catlabel{flex:0 0 auto;margin:0;padding:6px 0 2px;text-align:center;font-size:13px;font-weight:500;color:oklch(0.3 0.01 264)}
+.dots{flex:0 0 auto;display:flex;justify-content:center;gap:6px;padding:8px 0}
+.dots-sm{gap:5px;padding:0 0 18px}
+.dot{width:6px;height:6px;border-radius:3px;background:oklch(0.8 0.005 264);transition:width .3s ease,background .3s ease}
+.dot.is-on{width:16px;background:oklch(0.5 0.13 264)}
+
+.foot{flex:0 0 auto;padding:0 0 22px;text-align:center}
+.foot-link{font-size:13px;color:oklch(0.45 0.02 264);text-decoration:none;border-bottom:1px solid oklch(0.85 0.005 264);padding-bottom:2px}
+.foot-link:hover{color:oklch(0.3 0.01 264)}
+.foot-link:focus-visible{outline:2px solid oklch(0.45 0.13 264);outline-offset:3px;border-radius:2px}
+
+/* 세로가 짧은 기기에서는 카드를 줄여 프레임 안에 그대로 담는다. */
+@media (max-height:740px){
+  :root{--cw:268px;--ch:392px}
+  .headline{font-size:18px}
+  .txt{-webkit-line-clamp:5}
+}
+@media (max-height:640px){
+  :root{--cw:240px;--ch:348px}
+  .headline{font-size:17px;-webkit-line-clamp:2}
+  .txt{font-size:14px;-webkit-line-clamp:4}
+}
+@media (max-width:360px){
+  :root{--sliver:28px}
+  .nav-prev{left:4px}
+  .nav-next{right:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+<div class="stagebg">
+<div class="frame">
+
+  <header class="head">
+    <p class="head-date">2026-11-29</p>
+    <h1 class="head-title">오늘의 산업 브리핑</h1>
+  </header>
+
+  
+  <main class="stage" id="stage">
+    <div class="peek peek-prev" id="peekPrev" aria-hidden="true"></div>
+    <div class="peek peek-next" id="peekNext" aria-hidden="true"></div>
+
+    <button class="nav nav-prev" id="navPrev" type="button" aria-label="이전 카테고리">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="nav nav-next" id="navNext" type="button" aria-label="다음 카테고리">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+
+    <div class="deck" id="deck">
+      <article class="card is-active" style="--hue:250;--img:url('https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="0" data-item="0">
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">반도체/전자</span>
+            <div class="front-foot">
+              <h2 class="headline">반도체 호황에 576조원 추가 소득…삼성·SK 설비투자 확대</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 반도체 호황에 576조원 추가 소득…삼성·SK 설비투자 확대"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">반도체/전자</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">반도체 초호황으로 576조원의 초과 부가가치가 발생했다. 삼성전자와 SK하이닉스 설비투자는 올해 124조원에서 내년 162조원, 2028년 196조원으로 늘어날 전망이다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">대규모 설비투자는 반도체 시설 확충과 신규 인력 채용 증가로 이어진다. 면접 시 반도체 투자가 기업 실적과 생산능력 확장에 미치는 영향을 설명하는 전략으로 활용 가능하다.</p>
+              </div>
+              <a class="src" href="https://www.seoul.co.kr/news/economy/2026/11/29/20261129500040?wlog_tag3=naver" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:250;--img:url('https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="0" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">반도체/전자</span>
+            <div class="front-foot">
+              <h2 class="headline">SK그룹, K-AI 얼라이언스 확장하며 100조원 생태계 구축</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: SK그룹, K-AI 얼라이언스 확장하며 100조원 생태계 구축"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">반도체/전자</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">SK는 K-AI 얼라이언스를 100개 회원사, 100조원 규모 생태계로 확장한다고 밝혔다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">단품 칩 공급을 넘어 얼라이언스 기반 AI 생태계 주도권을 확보하려는 전략이다. SK하이닉스 지원 시 AI 데이터센터와 반도체 시너지 창출 방안을 제시하는 데 유용하다.</p>
+              </div>
+              <a class="src" href="https://www.etnews.com/20261129000065" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:150;--img:url('https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="1" data-item="0" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">2차전지/에너지</span>
+            <div class="front-foot">
+              <h2 class="headline">삼성SDI·SK온, 3차 ESS 입찰서 물량 양분하며 수주 확대</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 삼성SDI·SK온, 3차 ESS 입찰서 물량 양분하며 수주 확대"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">2차전지/에너지</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">총 1194MW 규모의 3차 ESS 입찰에서 삼성SDI가 약 60%, SK온이 31%를 점유하며 물량을 양분했다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">ESS 시장 성장 속에서 기술 안전성을 바탕으로 수주 경쟁력을 입증한 사례다. 면접 시 전기차 수요 둔화를 극복할 사업 포트폴리오 다각화 전략으로 활용할 수 있다.</p>
+              </div>
+              <a class="src" href="https://www.ddaily.co.kr/page/view/2026112901580022012" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:150;--img:url('https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="1" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">2차전지/에너지</span>
+            <div class="front-foot">
+              <h2 class="headline">LG에너지솔루션, 원가 절감한 소듐이온 배터리 상용화 추진</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: LG에너지솔루션, 원가 절감한 소듐이온 배터리 상용화 추진"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">2차전지/에너지</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">LG에너지솔루션이 리튬을 나트륨으로 대체해 원재료 조달 부담과 제조원가를 낮춘 소듐이온 배터리 상용화에 속도를 낸다. 북미 고객사를 대상으로 기술 검증을 추진할 계획이다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">리튬 변동성에 대응하고 차세대 저가형 배터리 주도권을 확보하기 위한 기술 포트폴리오 다변화다. 면접에서 기술 혁신 및 원가 경쟁력 확보 방안으로 언급하기에 적합하다.</p>
+              </div>
+              <a class="src" href="https://www.newsway.co.kr/news/view?ud=2026112714403532530" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:290;--img:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="2" data-item="0" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">IT/플랫폼</span>
+            <div class="front-foot">
+              <h2 class="headline">LG CNS, AI 적용 확대로 IT 서비스 개발 방식 혁신</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: LG CNS, AI 적용 확대로 IT 서비스 개발 방식 혁신"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">IT/플랫폼</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">국내 IT 서비스 기업들이 시스템 구축 전 과정에 AI 투입을 늘리고 있다. LG CNS는 6월 출시한 '데브온 에이전틱 AIND'를 활용해 요구사항 분석부터 테스트까지 절차를 자…</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">개발 환경의 AI 전환은 IT 서비스 업계의 핵심 경쟁력이다. 면접 시 AI 개발 도구를 이해하고 이를 활용한 업무 효율화 능력을 어필하는 데 중요한 시사점을 준다.</p>
+              </div>
+              <a class="src" href="https://www.newsway.co.kr/news/view?ud=2026112715093909943" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:290;--img:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="2" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">IT/플랫폼</span>
+            <div class="front-foot">
+              <h2 class="headline">국민성장펀드 4.3조 원 승인…현대차 GPU·게임 플랫폼 지원</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 국민성장펀드 4.3조 원 승인…현대차 GPU·게임 플랫폼 지원"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">IT/플랫폼</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">정부가 현대차 GPU 2만 장 확보 및 엔엑스쓰리게임즈 등 게임·플랫폼 기업 지원을 위해 4.3조 원의 국민성장펀드를 승인했다. 첨단 기술 확보와 신작 출시가 본격화된다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">국가 차원의 대규모 인프라 및 신사업 투자가 본격화되는 계기다. IT·게임 대기업 준비생은 펀드 수혜를 통한 AI 인프라 확충 및 신규 플랫폼 출시 전략에 대비해야 한다.</p>
+              </div>
+              <a class="src" href="http://www.joseilbo.com/news/news_read.php?uid=580666&amp;class=18&amp;grp=" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:200;--img:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="3" data-item="0" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">금융</span>
+            <div class="front-foot">
+              <h2 class="headline">저축은행 3분기 누적 순익 8856억…전년비 110% 증가</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 저축은행 3분기 누적 순익 8856억…전년비 110% 증가"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">금융</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">국내 79개 저축은행의 올해 3분기 누적 당기순이익이 전년 동기 대비 109.8% 증가한 8,856억 원을 기록했다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">대손충당금 관리와 자산건전성 개선이 실적을 견인했음을 보여준다. 금융권 취준생은 건전성 관리 중심의 포트폴리오 전략과 금리 변동 시기의 수익성 방어 방안을 면접 주제로 준비할 필요…</p>
+              </div>
+              <a class="src" href="https://biz.heraldcorp.com/article/10952667?ref=naver" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:200;--img:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="3" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">금융</span>
+            <div class="front-foot">
+              <h2 class="headline">금융당국, 10년 고정금리 주담대 확대 및 총량규제 예외 검토</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 금융당국, 10년 고정금리 주담대 확대 및 총량규제 예외 검토"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">금융</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">금융당국이 가계 이자 부담을 줄이기 위해 은행권의 10년 장기 고정금리 주담대 공급을 늘린다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">은행권 대출 포트폴리오와 자금조달 구조 변화를 유발하는 주요 정책 개편이다. 은행 지원자는 금리 변동성 리스크 관리와 장기 자금조달 지원책에 대한 견해를 자소서 및 면접에서 제시할…</p>
+              </div>
+              <a class="src" href="https://view.asiae.co.kr/article/2026112912103032626" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:350;--img:url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="4" data-item="0" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">뷰티</span>
+            <div class="front-foot">
+              <h2 class="headline">아모레퍼시픽, 3분기 영업이익 1152억원 기록하며 실적 개선</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 아모레퍼시픽, 3분기 영업이익 1152억원 기록하며 실적 개선"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">뷰티</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">아모레퍼시픽의 3분기 매출과 영업이익이 1조1,295억원, 1,152억원으로 전년 동기 대비 각각 11.1%, 25.4% 증가했다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">마케팅 투자를 늘리면서도 이익률을 방어한 구체적 사례다. 면접 및 자소서 작성 시 글로벌 마케팅 효율성 강화 및 수익성 중심의 성장 전략을 설명하는 근거로 활용하기 좋다.</p>
+              </div>
+              <a class="src" href="https://www.m-i.kr/news/articleView.html?idxno=2024515" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:350;--img:url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="4" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">뷰티</span>
+            <div class="front-foot">
+              <h2 class="headline">한국무역협회, K뷰티 세계 수출 점유율 6.8% 기록하며 3위 도약</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 한국무역협회, K뷰티 세계 수출 점유율 6.8% 기록하며 3위 도약"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">뷰티</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">한국무역협회에 따르면 한국의 세계 화장품 수출 점유율이 2015년 3.4%에서 2024년 6.8%로 확대되어 세계 3위를 기록했다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">중국 시장 의존도를 낮추고 미국·일본 등 수출국 다변화에 성공했음을 나타낸다. 해외 영업 및 글로벌 마케팅 직무 지원 시 시장 다변화 대응 역량을 강조하는 핵심 데이터로 쓰인다.</p>
+              </div>
+              <a class="src" href="https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566899569706" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:60;--img:url('https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="5" data-item="0" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">유통/커머스</span>
+            <div class="front-foot">
+              <h2 class="headline">이마트, 이커머스 신선식품 공세에 점포 기반 '2시간 배송'으로 맞대응</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 이마트, 이커머스 신선식품 공세에 점포 기반 '2시간 배송'으로 맞대응"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">유통/커머스</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">쿠팡의 3분기 로켓프레시 물량 증가로 신선식품 시장 주도권 경쟁이 심화하고 있다. 이에 이마트는 SSG닷컴과 연계해 오프라인 점포 인프라를 활용한 2시간 배송을 확대하고 있다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">오프라인 매장의 물류 거점 전환을 통한 O4O 경쟁력 확보가 유통업계의 핵심 과제다. 면접 시 이커머스 대비 대형마트가 가진 공간 및 물류 인프라 강점 활용안을 제시할 수 있다.</p>
+              </div>
+              <a class="src" href="https://www.dt.co.kr/article/12097756?ref=naver" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" style="--hue:60;--img:url('https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&amp;q=85&amp;auto=format&amp;fit=crop')" data-cat="5" data-item="1" hidden>
+        <div class="card-inner">
+          <div class="face front">
+            <span class="badge">유통/커머스</span>
+            <div class="front-foot">
+              <h2 class="headline">3분기 온라인쇼핑 74조 원 돌파…유통·물류업계 IT 자동화 투자 가속</h2>
+              <p class="card-date">2026.11.29</p>
+            </div>
+            <button class="flip flip-front" type="button" aria-expanded="false" aria-label="자세히 보기: 3분기 온라인쇼핑 74조 원 돌파…유통·물류업계 IT 자동화 투자 가속"></button>
+          </div>
+          <div class="face back">
+            <button class="flip flip-back" type="button" aria-label="카드 닫기" tabindex="-1"></button>
+            <div class="back-body">
+              <span class="badge badge-sm">유통/커머스</span>
+              <div class="block">
+                <p class="lbl">무슨 일</p>
+                <p class="txt">올해 3분기 온라인쇼핑 거래액이 74조 4,319억 원으로 전년 대비 6.4% 증가했다.</p>
+              </div>
+              <div class="block">
+                <p class="lbl">왜 중요한가</p>
+                <p class="txt">이커머스 시장 성장에 따라 물류센터의 운영 효율성이 기업 수익성을 좌우한다. 유통 물류 직무 지원자는 자동화 기술을 통한 배송 시간 단축 및 원가 절감 방안에 집중해야 한다.</p>
+              </div>
+              <a class="src" href="https://zdnet.co.kr/view/?no=20261128134500" target="_blank" rel="noopener noreferrer" tabindex="-1">원문 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <button class="vpeek" id="vpeek" type="button" aria-label="같은 카테고리의 다음 소식">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+  </main>
+
+  <p class="catlabel" id="catLabel" aria-live="polite">반도체/전자</p>
+
+  <div class="dots" id="catDots" aria-hidden="true"><span class="dot is-on" data-catdot="0"></span><span class="dot" data-catdot="1"></span><span class="dot" data-catdot="2"></span><span class="dot" data-catdot="3"></span><span class="dot" data-catdot="4"></span><span class="dot" data-catdot="5"></span></div>
+  <div class="dots dots-sm" id="cardDots" aria-hidden="true"></div>
+
+  <script id="briefData" type="application/json">[{"label":"반도체/전자","hue":250,"count":2},{"label":"2차전지/에너지","hue":150,"count":2},{"label":"IT/플랫폼","hue":290,"count":2},{"label":"금융","hue":200,"count":2},{"label":"뷰티","hue":350,"count":2},{"label":"유통/커머스","hue":60,"count":2}]</script>
+
+  <footer class="foot">
+    <a class="foot-link" href="./archive.html">지난 브리핑 보기</a>
+  </footer>
+
+</div>
+</div>
+<script>
+(function(){
+  var data = JSON.parse(document.getElementById('briefData').textContent);
+  var deck = document.getElementById('deck');
+  var stage = document.getElementById('stage');
+  var peekPrev = document.getElementById('peekPrev');
+  var peekNext = document.getElementById('peekNext');
+  var vpeek = document.getElementById('vpeek');
+  var catLabel = document.getElementById('catLabel');
+  var catDots = document.getElementById('catDots');
+  var cardDots = document.getElementById('cardDots');
+  var cards = Array.prototype.slice.call(deck.querySelectorAll('.card'));
+
+  var cat = 0, item = 0, locked = false, unlockTimer = 0;
+  var sx = 0, sy = 0, tracking = false, swiped = false;
+  var SETTLE = 'transform .55s cubic-bezier(.22,1,.36,1), opacity .5s ease';
+
+  function show(){
+    cards.forEach(function(el){
+      var on = +el.dataset.cat === cat && +el.dataset.item === item;
+      el.hidden = !on;
+      el.classList.toggle('is-active', on);
+      el.classList.remove('is-flipped');
+      var back = el.querySelector('.flip-back');
+      var src = el.querySelector('.src');
+      if (back) back.tabIndex = -1;
+      if (src) src.tabIndex = -1;
+      var front = el.querySelector('.flip-front');
+      if (front){
+        front.tabIndex = on ? 0 : -1;
+        front.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    var n = data.length;
+    peekPrev.style.setProperty('--hue', data[(cat - 1 + n) % n].hue);
+    peekNext.style.setProperty('--hue', data[(cat + 1) % n].hue);
+    vpeek.style.setProperty('--hue', data[cat].hue);
+    catLabel.textContent = data[cat].label;
+
+    Array.prototype.forEach.call(catDots.children, function(d, i){
+      d.classList.toggle('is-on', i === cat);
+    });
+
+    var count = data[cat].count;
+    cardDots.innerHTML = '';
+    for (var i = 0; i < count; i++){
+      var d = document.createElement('span');
+      d.className = 'dot' + (i === item ? ' is-on' : '');
+      cardDots.appendChild(d);
+    }
+
+    vpeek.hidden = count < 2;
+    vpeek.classList.toggle('is-up', item > 0);
+    vpeek.setAttribute('aria-label', item > 0 ? '이전 소식으로' : '같은 카테고리의 다음 소식');
+  }
+
+  // 백그라운드 탭에서는 requestAnimationFrame이 멈춘다.
+  // rAF로 되돌리면 카드가 opacity:0 상태로 갇히므로, 강제 리플로우로 동기 처리한다.
+  function slide(dx, dy){
+    if (locked) return false;
+    locked = true;
+
+    deck.style.transition = 'none';
+    deck.style.transform = 'translate(calc(-50% + ' + dx + 'px), calc(-50% + ' + dy + 'px)) scale(.92)';
+    deck.style.opacity = '0';
+    show();
+
+    void deck.offsetWidth; // 위 상태를 확정시킨다
+
+    deck.style.transition = SETTLE;
+    deck.style.transform = 'translate(-50%,-50%) scale(1)';
+    deck.style.opacity = '1';
+
+    clearTimeout(unlockTimer);
+    unlockTimer = setTimeout(unlock, 600);
+    return true;
+  }
+
+  // 타이머가 지연돼도 전환이 끝나면 즉시 잠금을 푼다.
+  function unlock(){
+    clearTimeout(unlockTimer);
+    locked = false;
+    deck.style.opacity = '1';
+    deck.style.transform = 'translate(-50%,-50%) scale(1)';
+  }
+  deck.addEventListener('transitionend', function(e){
+    if (e.target === deck && e.propertyName === 'transform') unlock();
+  });
+
+  // 탭에 다시 돌아왔을 때 전환이 중간에 멈춰 있었다면 복구한다.
+  document.addEventListener('visibilitychange', function(){
+    if (!document.hidden) unlock();
+  });
+
+  function nextCat(){ if(locked) return; var n=data.length; cat=(cat+1)%n; item=0; slide(90,0); }
+  function prevCat(){ if(locked) return; var n=data.length; cat=(cat-1+n)%n; item=0; slide(-90,0); }
+  function toggleItem(){
+    if (locked) return;
+    var count = data[cat].count;
+    if (count < 2) return;
+    var down = item === 0;
+    item = down ? 1 : 0;
+    slide(0, down ? 90 : -90);
+  }
+
+  document.getElementById('navNext').addEventListener('click', nextCat);
+  document.getElementById('navPrev').addEventListener('click', prevCat);
+  vpeek.addEventListener('click', toggleItem);
+
+  deck.addEventListener('click', function(e){
+    // 스와이프 직후에도 click이 뒤따라 발생해 카드가 의도치 않게 뒤집히는 것을 막는다.
+    if (swiped){ swiped = false; return; }
+    var btn = e.target.closest('.flip');
+    if (!btn) return;
+    var card = btn.closest('.card');
+    var flipped = card.classList.toggle('is-flipped');
+    var front = card.querySelector('.flip-front');
+    var back = card.querySelector('.flip-back');
+    var src = card.querySelector('.src');
+    front.setAttribute('aria-expanded', String(flipped));
+    front.tabIndex = flipped ? -1 : 0;
+    back.tabIndex = flipped ? 0 : -1;
+    if (src) src.tabIndex = flipped ? 0 : -1;
+    (flipped ? back : front).focus();
+  });
+
+  document.addEventListener('keydown', function(e){
+    var t = e.target;
+    // 링크나 아카이브 목록에 포커스가 있을 때는 브라우저 기본 동작을 막지 않는다.
+    if (t && typeof t.closest === 'function' && t.closest('a')) return;
+    if (e.key === 'ArrowRight'){ e.preventDefault(); nextCat(); }
+    else if (e.key === 'ArrowLeft'){ e.preventDefault(); prevCat(); }
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){ e.preventDefault(); toggleItem(); }
+  });
+
+  stage.addEventListener('pointerdown', function(e){
+    if (e.target.closest('a')) return;
+    sx = e.clientX; sy = e.clientY; tracking = true; swiped = false;
+  });
+
+  // pointerup은 window에서 받는다. stage 밖에서 손을 떼도 추적이 남지 않는다.
+  // (setPointerCapture는 click의 타깃까지 바꿔 카드 뒤집기를 깨뜨리므로 쓰지 않는다.)
+  window.addEventListener('pointerup', function(e){
+    if (!tracking) return;
+    tracking = false;
+    var dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 40){
+      swiped = true;
+      dx < 0 ? nextCat() : prevCat();
+    } else if (Math.abs(dy) > 40){
+      swiped = true;
+      toggleItem();
+    }
+  });
+  window.addEventListener('pointercancel', function(){ tracking = false; });
+
+  show();
+})();
+</script>
+</body>
+</html>

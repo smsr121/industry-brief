@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:26:45.756Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "반도체 호황에 576조원 추가 소득…삼성·SK 설비투자 확대",
+          "whatHappened": "반도체 초호황으로 576조원의 초과 부가가치가 발생했다. 삼성전자와 SK하이닉스 설비투자는 올해 124조원에서 내년 162조원, 2028년 196조원으로 늘어날 전망이다.",
+          "whyMatters": "대규모 설비투자는 반도체 시설 확충과 신규 인력 채용 증가로 이어진다. 면접 시 반도체 투자가 기업 실적과 생산능력 확장에 미치는 영향을 설명하는 전략으로 활용 가능하다.",
+          "link": "https://www.seoul.co.kr/news/economy/2026/11/29/20261129500040?wlog_tag3=naver",
+          "publishedAt": "2026-11-29T03:08:00.000Z"
+        },
+        {
+          "headline": "SK그룹, K-AI 얼라이언스 확장하며 100조원 생태계 구축",
+          "whatHappened": "SK는 K-AI 얼라이언스를 100개 회원사, 100조원 규모 생태계로 확장한다고 밝혔다.",
+          "whyMatters": "단품 칩 공급을 넘어 얼라이언스 기반 AI 생태계 주도권을 확보하려는 전략이다. SK하이닉스 지원 시 AI 데이터센터와 반도체 시너지 창출 방안을 제시하는 데 유용하다.",
+          "link": "https://www.etnews.com/20261129000065",
+          "publishedAt": "2026-11-29T03:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI·SK온, 3차 ESS 입찰서 물량 양분하며 수주 확대",
+          "whatHappened": "총 1194MW 규모의 3차 ESS 입찰에서 삼성SDI가 약 60%, SK온이 31%를 점유하며 물량을 양분했다.",
+          "whyMatters": "ESS 시장 성장 속에서 기술 안전성을 바탕으로 수주 경쟁력을 입증한 사례다. 면접 시 전기차 수요 둔화를 극복할 사업 포트폴리오 다각화 전략으로 활용할 수 있다.",
+          "link": "https://www.ddaily.co.kr/page/view/2026112901580022012",
+          "publishedAt": "2026-11-29T01:22:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 원가 절감한 소듐이온 배터리 상용화 추진",
+          "whatHappened": "LG에너지솔루션이 리튬을 나트륨으로 대체해 원재료 조달 부담과 제조원가를 낮춘 소듐이온 배터리 상용화에 속도를 낸다. 북미 고객사를 대상으로 기술 검증을 추진할 계획이다.",
+          "whyMatters": "리튬 변동성에 대응하고 차세대 저가형 배터리 주도권을 확보하기 위한 기술 포트폴리오 다변화다. 면접에서 기술 혁신 및 원가 경쟁력 확보 방안으로 언급하기에 적합하다.",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026112714403532530",
+          "publishedAt": "2026-11-28T23:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG CNS, AI 적용 확대로 IT 서비스 개발 방식 혁신",
+          "whatHappened": "국내 IT 서비스 기업들이 시스템 구축 전 과정에 AI 투입을 늘리고 있다. LG CNS는 6월 출시한 '데브온 에이전틱 AIND'를 활용해 요구사항 분석부터 테스트까지 절차를 자…",
+          "whyMatters": "개발 환경의 AI 전환은 IT 서비스 업계의 핵심 경쟁력이다. 면접 시 AI 개발 도구를 이해하고 이를 활용한 업무 효율화 능력을 어필하는 데 중요한 시사점을 준다.",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026112715093909943",
+          "publishedAt": "2026-11-29T02:38:00.000Z"
+        },
+        {
+          "headline": "국민성장펀드 4.3조 원 승인…현대차 GPU·게임 플랫폼 지원",
+          "whatHappened": "정부가 현대차 GPU 2만 장 확보 및 엔엑스쓰리게임즈 등 게임·플랫폼 기업 지원을 위해 4.3조 원의 국민성장펀드를 승인했다. 첨단 기술 확보와 신작 출시가 본격화된다.",
+          "whyMatters": "국가 차원의 대규모 인프라 및 신사업 투자가 본격화되는 계기다. IT·게임 대기업 준비생은 펀드 수혜를 통한 AI 인프라 확충 및 신규 플랫폼 출시 전략에 대비해야 한다.",
+          "link": "http://www.joseilbo.com/news/news_read.php?uid=580666&class=18&grp=",
+          "publishedAt": "2026-11-29T03:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "저축은행 3분기 누적 순익 8856억…전년비 110% 증가",
+          "whatHappened": "국내 79개 저축은행의 올해 3분기 누적 당기순이익이 전년 동기 대비 109.8% 증가한 8,856억 원을 기록했다.",
+          "whyMatters": "대손충당금 관리와 자산건전성 개선이 실적을 견인했음을 보여준다. 금융권 취준생은 건전성 관리 중심의 포트폴리오 전략과 금리 변동 시기의 수익성 방어 방안을 면접 주제로 준비할 필요…",
+          "link": "https://biz.heraldcorp.com/article/10952667?ref=naver",
+          "publishedAt": "2026-11-29T03:01:00.000Z"
+        },
+        {
+          "headline": "금융당국, 10년 고정금리 주담대 확대 및 총량규제 예외 검토",
+          "whatHappened": "금융당국이 가계 이자 부담을 줄이기 위해 은행권의 10년 장기 고정금리 주담대 공급을 늘린다.",
+          "whyMatters": "은행권 대출 포트폴리오와 자금조달 구조 변화를 유발하는 주요 정책 개편이다. 은행 지원자는 금리 변동성 리스크 관리와 장기 자금조달 지원책에 대한 견해를 자소서 및 면접에서 제시할…",
+          "link": "https://view.asiae.co.kr/article/2026112912103032626",
+          "publishedAt": "2026-11-29T03:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "아모레퍼시픽, 3분기 영업이익 1152억원 기록하며 실적 개선",
+          "whatHappened": "아모레퍼시픽의 3분기 매출과 영업이익이 1조1,295억원, 1,152억원으로 전년 동기 대비 각각 11.1%, 25.4% 증가했다.",
+          "whyMatters": "마케팅 투자를 늘리면서도 이익률을 방어한 구체적 사례다. 면접 및 자소서 작성 시 글로벌 마케팅 효율성 강화 및 수익성 중심의 성장 전략을 설명하는 근거로 활용하기 좋다.",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2024515",
+          "publishedAt": "2026-11-29T03:00:00.000Z"
+        },
+        {
+          "headline": "한국무역협회, K뷰티 세계 수출 점유율 6.8% 기록하며 3위 도약",
+          "whatHappened": "한국무역협회에 따르면 한국의 세계 화장품 수출 점유율이 2015년 3.4%에서 2024년 6.8%로 확대되어 세계 3위를 기록했다.",
+          "whyMatters": "중국 시장 의존도를 낮추고 미국·일본 등 수출국 다변화에 성공했음을 나타낸다. 해외 영업 및 글로벌 마케팅 직무 지원 시 시장 다변화 대응 역량을 강조하는 핵심 데이터로 쓰인다.",
+          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566899569706",
+          "publishedAt": "2026-11-29T02:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 이커머스 신선식품 공세에 점포 기반 '2시간 배송'으로 맞대응",
+          "whatHappened": "쿠팡의 3분기 로켓프레시 물량 증가로 신선식품 시장 주도권 경쟁이 심화하고 있다. 이에 이마트는 SSG닷컴과 연계해 오프라인 점포 인프라를 활용한 2시간 배송을 확대하고 있다.",
+          "whyMatters": "오프라인 매장의 물류 거점 전환을 통한 O4O 경쟁력 확보가 유통업계의 핵심 과제다. 면접 시 이커머스 대비 대형마트가 가진 공간 및 물류 인프라 강점 활용안을 제시할 수 있다.",
+          "link": "https://www.dt.co.kr/article/12097756?ref=naver",
+          "publishedAt": "2026-11-29T00:53:00.000Z"
+        },
+        {
+          "headline": "3분기 온라인쇼핑 74조 원 돌파…유통·물류업계 IT 자동화 투자 가속",
+          "whatHappened": "올해 3분기 온라인쇼핑 거래액이 74조 4,319억 원으로 전년 대비 6.4% 증가했다.",
+          "whyMatters": "이커머스 시장 성장에 따라 물류센터의 운영 효율성이 기업 수익성을 좌우한다. 유통 물류 직무 지원자는 자동화 기술을 통한 배송 시간 단축 및 원가 절감 방안에 집중해야 한다.",
+          "link": "https://zdnet.co.kr/view/?no=20261128134500",
+          "publishedAt": "2026-11-29T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
