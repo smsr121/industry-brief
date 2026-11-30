@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:54:15.142Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 커스텀 HBM 시장 선점 위해 3나노 설계 인력 확충",
+          "whatHappened": "SK하이닉스가 맞춤형 HBM 시장 선점을 위해 3나노 공정 설계 경험자를 채용한다.",
+          "whyMatters": "메모리와 파운드리 간 경계가 흐려지는 커스텀 HBM 시장의 주도권 확보 전략을 보여준다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=94290",
+          "publishedAt": "2026-11-30T03:12:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 2030년까지 반도체 공장에 휴머노이드 로봇 1만 대 투입",
+          "whatHappened": "삼성전자가 2030년까지 국내외 생산 라인을 AI 자율 공장으로 전환하며 휴머노이드 로봇 1만 대 이상을 투입한다.",
+          "whyMatters": "반도체 제조 현장의 스마트팩토리 도입 및 공정 자동화 전환이 가속화되고 있음을 보여준다.",
+          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366771",
+          "publishedAt": "2026-11-30T03:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG화학, LG엔솔 지분 2.5조 원 처분해 주주환원·미래투자 추진",
+          "whatHappened": "LG화학은 LG에너지솔루션 지분 약 2조 5000억 원어치를 처분하기로 결정했다.",
+          "whyMatters": "자산 효율화와 주주가치 제고를 동시에 달성하려는 재계의 흐름을 보여준다. 자소서와 면접에서 대규모 자금 조달을 통한 배터리 소재 등 미래 성장 동력 확보 전략을 분석할 때 활용 가…",
+          "link": "http://www.press9.kr/news/articleView.html?idxno=87238",
+          "publishedAt": "2026-11-30T03:00:00.000Z"
+        },
+        {
+          "headline": "EU의 PHEV 규제 유예로 국내 배터리 3사 유럽 전략 비상",
+          "whatHappened": "EU가 플러그인 하이브리드 배출가스 규제를 유예했다. 이에 따라 순수 전기차 수요 증가세가 둔화하면서 LG엔솔·삼성SDI·SK온 등 국내 배터리 3사의 유럽 사업 전략에 변수가 생…",
+          "whyMatters": "유럽 시장 배터리 공급 전략 수정이 불가피해졌다. 면접 시 완성차 업체의 PHEV 비중 확대와 순수 전기차용 배터리 수요 변화에 대응하는 국내 기업들의 전략적 방향성을 제시할 수…",
+          "link": "https://www.etoday.co.kr/news/view/2654650",
+          "publishedAt": "2026-11-30T02:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "토스뱅크, 3분기 누적 순이익 992억 원으로 흑자 전환 성공",
+          "whatHappened": "토스뱅크가 올해 3분기 누적 순이익 992억 원을 기록하며 흑자 전환에 성공했다. 출범 초기 2,644억 원 적자에서 벗어났으며, 내년에는 기업금융으로 사업을 확장할 계획이다.",
+          "whyMatters": "인터넷전문은행의 수익성이 검증되며 핀테크 업계 구도가 재편되고 있음을 보여준다. 금융 IT 및 신사업 직무 면접에서 플랫폼의 수익화 및 사업 확장 사례로 활용하기 좋다.",
+          "link": "https://www.ppss.kr/news/articleView.html?idxno=323783",
+          "publishedAt": "2026-11-30T03:06:00.000Z"
+        },
+        {
+          "headline": "네이버, 검색과 커머스 연결하는 개인형 AI 에이전트 전략 발표",
+          "whatHappened": "네이버 최수연 대표가 정보 검색부터 예약·구매까지 수행하는 개인형 AI 에이전트 도입을 밝혔다. 사용자 편의성을 높여 플랫폼 내 체류 시간을 늘리기 위한 전략이다.",
+          "whyMatters": "기존 키워드 검색 시장이 AI 기반 에이전트 중심으로 재편됨을 뜻한다. IT 서비스 기획 및 마케팅 직무 면접에서 기술 상용화와 락인 전략의 예시로 활용하기 좋다.",
+          "link": "https://economist.co.kr/article/view/ecn202611240168",
+          "publishedAt": "2026-11-30T03:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "금융위와 5대 금융지주, 증안펀드 10.7조원 납입 및 규제 완화 추진",
+          "whatHappened": "금융당국과 5대 금융지주는 증시 변동성에 대응해 10조 7600억원 규모의 증안펀드 납입을 시작했다.",
+          "whyMatters": "펀드 출자로 위험가중자산(RWA)이 증가하므로 금융사의 건전성 지표 관리가 중요해진다. 면접에서 증시 안정을 위한 정책 지원과 은행 건전성 규제 간의 연계성을 분석할 때 유용하다.",
+          "link": "https://sateconomy.co.kr/news/view/1065574095160686",
+          "publishedAt": "2026-11-30T03:36:00.000Z"
+        },
+        {
+          "headline": "토스뱅크, 3분기 누적 순익 992억원 달성하며 비이자 흑자 전환",
+          "whatHappened": "토스뱅크가 올해 3분기 누적 당기순이익 992억원을 기록하며 전년 대비 두 자릿수 성장을 이뤘다.",
+          "whyMatters": "이자이익 의존도를 낮추고 수익 다변화에 성공해 인터넷전문은행의 자산 건전성 및 이익 체력을 입증했다.",
+          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430341",
+          "publishedAt": "2026-11-30T03:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 대형사 쏠림 완화, 2025년 1000억 이상 브랜드 34곳 확대",
+          "whatHappened": "과거 아모레퍼시픽과 LG생활건강의 합산 매출 비중이 79%였으나 2025년에는 48%로 감소했다.",
+          "whyMatters": "대형사 중심에서 중소·신생 브랜드로 시장이 재편되는 산업 지형 변화를 보여준다.",
+          "link": "http://www.kdfnews.com/news/articleView.html?idxno=191597",
+          "publishedAt": "2026-11-30T03:22:00.000Z"
+        },
+        {
+          "headline": "미국 최초 한국 미용 기업 ETF 상장, K-뷰티 위상 격상",
+          "whatHappened": "미국 시장에 APR, 아모레퍼시픽 등 25개 한국 미용 기업을 추종하는 K-뷰티 ETF(KBTY)가 상장했다.",
+          "whyMatters": "K-뷰티의 글로벌 위상 격상과 북미 금융시장 내 투자 가치 확대를 입증한다. 해외 영업 및 마케팅 직무 자소서 작성 시 글로벌 유통망 확장 및 현지화 마케팅 방안의 중요성을 강조하…",
+          "link": "https://www.fnnews.com/news/202611300951008179",
+          "publishedAt": "2026-11-30T03:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계몰, 쓱닷컴에서 7년 만에 독립 법인 공식 출범",
+          "whatHappened": "신세계몰이 독립 법인으로 출범한다. 이마트가 65.1%, 신세계가 34.9% 보유했던 쓱닷컴의 지분을 정리하며 백화점과 마트의 온라인 사업을 분리해 계열분리에 속도를 낸다.",
+          "whyMatters": "온라인 사업의 전문성 강화와 명품·뷰티 집중 전략을 보여준다. 면접 시 신세계그룹의 계열분리 배경과 이커머스 사업 재편 방향성을 이해하고 있음을 어필할 수 있다.",
+          "link": "https://www.chosun.com/economy/2026/11/30/FOKIEDPT7BAJHIOQZFC3UWGPKA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-11-30T01:59:00.000Z"
+        },
+        {
+          "headline": "대형마트 규제 속 온라인 신선식품 거래액 1조 6738억 달성",
+          "whatHappened": "대형마트 새벽배송 규제 법안이 계류된 가운데, 9월 농축수산물 온라인 거래액은 1조 6738억원으로 전년 대비 9.7% 증가하며 이커머스 중심의 신선식품 시장 재편이 지속됐다.",
+          "whyMatters": "유통 규제 속 오프라인 대형마트와 이커머스 간 신선식품 주도권 다툼을 보여준다. 취준생은 배송 물류 효율화 및 퀵커머스 대응 전략에 대해 자기소개서에서 논리적으로 활용 가능하다.",
+          "link": "https://news.tf.co.kr/read/economy/2394767.htm",
+          "publishedAt": "2026-11-30T02:21:00.000Z"
+        }
+      ]
+    }
+  ]
+}
