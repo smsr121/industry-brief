@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T04:01:12.769Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 59조 원 규모 美 뉴욕 낸드 공장 건설 전격 철회",
+          "whatHappened": "SK하이닉스 자회사 솔리다임이 450억 달러(약 59조 원) 규모의 미국 뉴욕 낸드 공장 건설을 철회했다.",
+          "whyMatters": "미국의 대중 반도체 규제가 한국 기업의 글로벌 투자에 미치는 영향을 보여준다.",
+          "link": "https://zdnet.co.kr/view/?no=20261205120307",
+          "publishedAt": "2026-12-05T03:48:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 150억 달러 규모 美 AI 데이터센터 냉각업체 인수 추진",
+          "whatHappened": "삼성전자가 AI 데이터센터 냉각 강화를 위해 미 모덱서스를 150억 달러(약 20조 원)에 인수 협상 중이다.",
+          "whyMatters": "AI 반도체를 넘어 데이터센터 인프라 분야까지 신성장 동력을 확보하려는 행보다.",
+          "link": "https://www.youthdaily.co.kr/news/article.html?no=230832",
+          "publishedAt": "2026-12-05T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "토스뱅크, 2600억 적자 딛고 순익 1000억 돌파 눈앞",
+          "whatHappened": "토스뱅크가 출범 첫해 2600억 원 적자를 딛고 연간 순이익 1000억 원 돌파를 앞두고 있다.",
+          "whyMatters": "플랫폼의 지속 가능한 수익 모델을 입증하며 핀테크 생태계 내 입지를 강화했다. 면접 시 금융 플랫폼의 AI 에이전트 활용 및 수익화 전략 사례로 제시하기 적합하다.",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=644866",
+          "publishedAt": "2026-12-05T00:30:00.000Z"
+        },
+        {
+          "headline": "오픈AI 매출 부진에 글로벌 AI주 및 반도체 급락",
+          "whatHappened": "오픈AI 매출 부진으로 AI 관련 주가가 급락하며 삼성전자와 SK하이닉스 주가도 각각 6.07%, 6.28% 하락했다. 막대한 인프라 투자 대비 수익성 회의론이 확산된 까닭이다.",
+          "whyMatters": "AI 투자 지속성 의구심이 커지며 플랫폼 기업의 수익화 능력이 평가 기준이 됐다. 면접에서 기술 도입을 넘어 실질적 매출을 창출하는 AI 서비스 사업 기획 방안을 강조할 수 있다.",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218130",
+          "publishedAt": "2026-12-05T00:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
