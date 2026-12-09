@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:25:48.298Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "토스, 340억원 규모 일본 치어증권 인수 추진하며 글로벌 확장",
+          "whatHappened": "토스글로벌이 약 40억엔(약 340억원)에 일본 치어증권 인수를 추진한다. 2025년 5월 싱가포르에 설립된 토스글로벌을 거점으로 해외 핀테크 사업 확대를 가속화하는 맥락이다.",
+          "whyMatters": "국내 핀테크 플랫폼의 글로벌 영토 확장과 금융 사업 다각화를 뜻한다. 면접 준비 시 핀테크 기업의 해외 진출 모델과 수익구조 개선 전략을 제시하는 데 유용하다.",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091526224070664",
+          "publishedAt": "2026-12-09T07:02:00.000Z"
+        },
+        {
+          "headline": "네이버파이낸셜, 2027년 오프라인 통합 단말기 1위 목표 설정",
+          "whatHappened": "네이버파이낸셜이 2027년 상반기까지 오프라인 통합 단말기 시장 국내 1위 도약 목표를 제시했다. 카카오페이 등과 경쟁하며 오프라인 결제 접점을 넓히기 위한 포석이다.",
+          "whyMatters": "빅테크 간 간편결제 오프라인 주도권 싸움이 심화됨을 보여준다. 면접 시 빅테크의 온라인-오프라인 연계(O2O) 결제 생태계 확장 전략을 분석할 때 활용할 수 있다.",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723667",
+          "publishedAt": "2026-12-09T06:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국투자저축은행, 3분기 누적 순이익 1573억원 기록",
+          "whatHappened": "한국투자저축은행의 3분기 누적 순이익이 약 1573억 원을 기록해 지난해 동기 약 264억 원 대비 6배가량 증가했다.",
+          "whyMatters": "수익 구조 다변화와 자산 운용 능력의 중요성을 보여주는 사례다. 저축은행업권 지원 시 건전성 관리 및 유가증권 투자 수익성 분석 역량을 강조할 필요가 있다.",
+          "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526222",
+          "publishedAt": "2026-12-09T07:22:00.000Z"
+        },
+        {
+          "headline": "4대 금융지주, 내년 주주환원율 50~60% 상향 추진",
+          "whatHappened": "4대 금융지주가 올해 명목 총주주환원율 40%대 중반을 거쳐 내년에는 50~60%까지 확대하는 방안을 추진 중이다.",
+          "whyMatters": "밸류업 프로그램과 맞물려 금융지주의 주가 재평가 및 자본 효율성이 핵심 화두로 부상했다. 면접 시 금융사의 주주환원 정책과 재무 건전성 간 균형을 논리적으로 설명하는 데 유용하다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512183",
+          "publishedAt": "2026-12-09T07:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "무신사·올리브영 정면충돌로 K뷰티 유통 주도권 경쟁 격화",
+          "whatHappened": "무신사가 CJ올리브영의 뷰티 브랜드 입점 방해 의혹을 공식 제기하며 내용증명을 발송했다. 오프라인 진출을 노리는 무신사와 유통 1위 올리브영의 갈등이 2년 만에 재현됐다.",
+          "whyMatters": "H&B 및 패션 뷰티 플랫폼 간 시장 점유율 확보 경쟁이 치열해짐을 보여준다. 면접 시 유통 채널 다변화와 브랜드 유치 전략, 공정경쟁 이슈에 관한 견해를 정리해야 한다.",
+          "link": "https://www.meconomynews.com/news/articleView.html?idxno=204698",
+          "publishedAt": "2026-12-09T07:08:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽·에이피알, 美 블프서 매출 6배 및 최대 실적 달성",
+          "whatHappened": "미국 블랙프라이데이 행사에서 아모레퍼시픽 미쟝센 매출이 6배 증가했다. 에이피알과 아모레는 아마존과 틱톡샵 등 신규 채널에서 헤어·뷰티 디바이스로 역대 최대 실적을 냈다.",
+          "whyMatters": "K뷰티의 해외 진출 영역이 스킨케어에서 헤어 및 디바이스로 확장되고 있음을 나타낸다. 자소서 작성 시 글로벌 커머스 플랫폼 다변화와 북미 시장 공략 전략을 강조할 수 있다.",
+          "link": "https://www.etoday.co.kr/news/view/2658917",
+          "publishedAt": "2026-12-09T07:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트 트레이더스 의정부점 개점하며 연매출 4조원 도약",
+          "whatHappened": "이마트가 트레이더스 25호점 의정부점을 열었다. 올해 1~3분기 트레이더스 총매출은 3조 2,196억 원으로 전년 대비 12.3% 증가하며 이마트의 실적 성장을 이끌고 있다.",
+          "whyMatters": "고물가 속 창고형 할인점의 호조와 오프라인 체질 개선 성과를 입증한다. 면접 시 이마트의 사업 구조 개편과 창고형 유통업의 성장 전략을 설명하는 핵심 사례로 활용 가능하다.",
+          "link": "https://www.cnbizm.com/news/articleView.html?idxno=324305",
+          "publishedAt": "2026-12-09T06:54:00.000Z"
+        },
+        {
+          "headline": "올리브영·무신사 오프라인 뷰티 주도권 둘러싼 갈등 심화",
+          "whatHappened": "무신사가 뷰티 브랜드 입점 방해 의혹으로 올리브영에 내용증명을 보냈다. 올리브영은 점포 1,367개, 매출 5조 원대를 기록하며 오프라인 뷰티 시장을 독점하는 구조다.",
+          "whyMatters": "온·오프라인 커머스 간 경계 파괴와 플랫폼 독점 이슈의 단면을 보여준다. 면접 및 자소서 작성 시 뷰티 카테고리 확장 전략과 플랫폼 상생 방안을 검토하는 자료로 유용하다.",
+          "link": "https://www.sisajournal.com/news/articleView.html?idxno=396914",
+          "publishedAt": "2026-12-09T06:35:00.000Z"
+        }
+      ]
+    }
+  ]
+}
