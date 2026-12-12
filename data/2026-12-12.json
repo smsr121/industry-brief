@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T12:07:02.507Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 2028년 생산량 절반 장기계약…빅테크 투자 34% 증가",
+          "whatHappened": "SK하이닉스는 2027~2028년 생산능력의 절반 이상에 해당하는 장기공급계약을 확보했다. 아울러 주요 빅테크 5곳의 내년 설비투자 전망치도 지난 6월 대비 34% 늘었다.",
+          "whyMatters": "AI 메모리의 장기 수요 안정성을 입증해 실적 변동성을 줄인다. 면접에서 HBM 수주 경쟁력과 빅테크 CAPEX 확대를 연계한 시장 분석 능력으로 활용 가능하다.",
+          "link": "https://view.asiae.co.kr/article/2026121015141052634",
+          "publishedAt": "2026-12-12T07:34:00.000Z"
+        },
+        {
+          "headline": "AI 투자 불확실성에 삼성전자 5.89%·SK하이닉스 8.12% 급락",
+          "whatHappened": "글로벌 AI 투자 불안으로 삼성전자는 5.89% 내린 17만 5,900원, SK하이닉스는 8.12% 하락한 116만 5,000원에 장을 마치며 국내 반도체 대장주가 폭락했다.",
+          "whyMatters": "미 증시 연동성과 시장 변동성이 국내 반도체 기업에 미치는 영향을 보여준다. 지원자는 AI 반도체 시장의 변동성에 대처하는 기업 전략을 분석할 때 활용할 수 있다.",
+          "link": "https://www.kyeonggi.com/article/20261212580099",
+          "publishedAt": "2026-12-12T06:52:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, 사이버 공격에 세계 15개 공장 87시간 셧다운",
+          "whatHappened": "LG에너지솔루션이 외부 사이버 공격으로 전 세계 6개국 15개 생산시설 가동을 선제 차단했다. 사태 발생 87시간 만인 9일 밤 모든 생산 공장이 정상 재가동되었다.",
+          "whyMatters": "대규모 셧다운은 배터리 공급망 신뢰도와 보안 체계 전반에 큰 충격을 줬다. 면접 시 배터리 공정 자동화와 사이버 보안, OT 환경 리스크 관리의 중요성을 강조하기 좋다.",
+          "link": "https://www.seoul.co.kr/news/international/2026/12/12/20261212500020?wlog_tag3=naver",
+          "publishedAt": "2026-12-12T07:24:00.000Z"
+        },
+        {
+          "headline": "유럽의회 배터리 부품 역내산 규제 추진, 국내 배터리사 영향",
+          "whatHappened": "유럽의회가 배터리 부품을 역내 생산품만 인정하는 법안을 추진한다. 삼성SDI와 SK온이 헝가리에 보유한 87.5GWh 생산능력 등 국내 배터리 공급망 재편이 요구된다.",
+          "whyMatters": "유럽 규제 강화로 국내 양극재·음극재 기업의 현지화 대응이 주요 과제로 떠올랐다. 면접에서 글로벌 통상 규제 대응 능력과 유럽 생산 거점 구축 전략을 제시할 수 있다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=94966",
+          "publishedAt": "2026-12-11T19:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오·SKT·KT, 대국민 '모두의 AI' 서비스 15일 동시 출시",
+          "whatHappened": "과학기술정보통신부는 지난 8월 SKT·카카오·KT 3개 컨소시엄을 선정했으며 15일 대국민 AI 서비스를 출시한다. 단순 질의응답을 넘어 예약과 결제 등 실질적 업무를 대행한다.",
+          "whyMatters": "민관 협업형 에이전트 서비스로 플랫폼 기업의 인공지능 생태계 주도권 경쟁이 본격화됐다. 면접 시 각사의 에이전틱 AI 전략과 공공 서비스 연계 방안을 비교 분석할 수 있다.",
+          "link": "https://www.mt.co.kr/politics/2026/12/12/2026121220121256844",
+          "publishedAt": "2026-12-12T11:39:00.000Z"
+        },
+        {
+          "headline": "네이버, 거래까지 완결하는 AI 에이전트 '버드' 연내 출시",
+          "whatHappened": "네이버가 단순 답변을 넘어 실제 거래까지 완결하는 AI 에이전트 '버드'를 연내 출시한다. 3분기 실적발표에서 빠르고 안전한 거래 완결을 핵심 경쟁력으로 강조했다.",
+          "whyMatters": "커머스와 연계된 생성형 AI 기술력을 바탕으로 플랫폼 서비스의 수익성과 편의성을 모두 끌어올린다. 자소서 작성 시 AI 기반 플랫폼 상거래 혁신 사례로 활용하기 좋다.",
+          "link": "https://www.gokorea.kr/news/articleView.html?idxno=889051",
+          "publishedAt": "2026-12-12T06:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국투자금융지주, 카디프생명 품고 보험업 첫 진출",
+          "whatHappened": "한국투자금융지주는 당국 승인을 거쳐 내년 상반기 내 카디프생명 인수를 마칠 예정이다. 카디프생명은 자본 규모는 작으나 지급여력비율이 기준을 크게 상회하는 알짜 자회사다.",
+          "whyMatters": "증권 중심 구조에서 보험업으로 포트폴리오를 다각화하는 핵심 M&A 사례다. 금융지주의 비은행 사업 확대 전략과 포트폴리오 다변화를 분석하는 자기소개서 작성에 유용하다.",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306513",
+          "publishedAt": "2026-12-12T11:32:00.000Z"
+        },
+        {
+          "headline": "롯데손보, 1122억 투자손실에 조직 25% 축소 단행",
+          "whatHappened": "롯데손해보험이 올해 1~9월 735억 원의 보험영업 이익에도 투자 부문 1122억 원 손실을 입자, 신한금융 편입을 앞두고 조직 25% 축소와 희망퇴직을 추진한다.",
+          "whyMatters": "M&A를 앞두고 경영 정상화와 재무건전성 개선을 위해 인력 구조개편을 추진하는 사례다. 보험사의 손실 구조와 인수합병 전 기업가치 재평가를 이해하는 면접 소재다.",
+          "link": "http://sateconomy.co.kr/news/view/1065613435552487",
+          "publishedAt": "2026-12-12T11:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG생활건강, 비건 브랜드 퓨리토 서울 인수 검토",
+          "whatHappened": "LG생활건강이 뷰티 사업 경쟁력 강화를 위해 비건 화장품 브랜드 퓨리토 서울 지분 인수를 검토 중이라고 공시했다. 세부 사항은 내년 1월 8일 재공시할 예정이다.",
+          "whyMatters": "비건 뷰티 포트폴리오를 확장해 신성장 동력을 확보하려는 전략이다. 면접 시 LG생활건강의 브랜드 재편 및 글로벌 비건 시장 공략 방안과 연계해 답변할 수 있다.",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=420856",
+          "publishedAt": "2026-12-12T07:56:00.000Z"
+        },
+        {
+          "headline": "무신사 뷰티, CJ올리브영 견제에 환승 마케팅으로 맞대응",
+          "whatHappened": "무신사가 CJ올리브영의 브랜드 입점 방해 의혹을 제기한 뒤 5만1000원 쿠폰팩 등 고가 혜택을 내걸었다. H&B 1위 올리브영과의 공세적 고객 확보전에 나선 것이다.",
+          "whyMatters": "독점적 뷰티 유통 구도가 패션 플랫폼의 영역 확장에 흔들리고 있다. 유통·뷰티 지원자는 플랫폼 간 고객 타깃 및 차별화된 입점 전략을 자소서에 활용할 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10967329?ref=naver",
+          "publishedAt": "2026-12-12T02:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데온·풀무원 등 유통업계 연쇄 개인정보 유출 비상",
+          "whatHappened": "롯데온에서 714만 명, 풀무원 57만 명의 고객 개인정보가 유출됐다. 배송지 주소와 공동현관 비밀번호, 연계정보(CI) 등 민감한 정보가 외부 불법 로그인으로 뚫렸다.",
+          "whyMatters": "플랫폼 신뢰도와 직결되어 고객 이탈 및 브랜드 이미지 타격이 우려된다. 면접 시 이커머스 보안 체계 강화 및 고객 데이터 보호 전략에 대한 이해를 피력할 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10967502?ref=naver",
+          "publishedAt": "2026-12-12T05:59:00.000Z"
+        },
+        {
+          "headline": "내수 침체에 롯데온·이마트24 등 유통가 희망퇴직 확산",
+          "whatHappened": "내수 경기 침체와 실적 부진으로 유통업계에 구조조정이 이어지고 있다. 롯데온, 이마트24, 롯데하이마트 등 주요 유통기업들이 희망퇴직을 실시하며 인력 감축에 나섰다.",
+          "whyMatters": "비용 절감과 조직 효율화가 유통가의 핵심 과제로 떠올랐음을 보여준다. 지원 기업의 고정비 감소 노력과 본업 경쟁력 강화 전략을 면접 답변에 활용하기 적합하다.",
+          "link": "https://www.newsis.com/view/NISX20261211_0003905943",
+          "publishedAt": "2026-12-12T03:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
