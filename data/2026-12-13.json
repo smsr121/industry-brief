@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:54:27.927Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 엔비디아와 10조 원 규모 AI 데이터센터 파이낸싱 추진",
+          "whatHappened": "네이버가 엔비디아와 최대 90억 달러(약 10조 원) 규모의 AI 데이터센터 자금 조달에 나섰다.",
+          "whyMatters": "글로벌 AI 주도권 확보를 위한 대규모 자본 유치 능력이 네이버의 핵심 경쟁력으로 부상했다. 면접 시 플랫폼 기업의 AI 인프라 투자 전략과 글로벌 협력 사례로 활용하기 적합하다.",
+          "link": "https://www.sedaily.com/article/20126120?ref=naver",
+          "publishedAt": "2026-12-13T08:58:00.000Z"
+        },
+        {
+          "headline": "현대차·카카오T, 서울서 무인 로보택시 호출 서비스 시범 운영",
+          "whatHappened": "현대차·기아가 서울시 운송플랫폼 사업자로 선정되어 무인 로보택시를 운행한다. 내년 1월부터 카카오T와 티머니GO에서 차량 호출이 가능하며 2028년까지 서비스 구역을 확대한다.",
+          "whyMatters": "제조사와 빅테크 플랫폼 간 모빌리티 결합이 가속화되며 서비스 생태계 주도권 경쟁이 치열해졌다.",
+          "link": "https://www.seoul.co.kr/news/economy/car/2026/12/13/20261213500099?wlog_tag3=naver",
+          "publishedAt": "2026-12-13T09:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "수출 호조에 4대 은행 외환손익 1조 원 돌파",
+          "whatHappened": "수출 호조로 4대 은행 외환순익이 1조 원을 넘어섰다. 신한은행이 6028억 원으로 전년 동기(2971억 원) 대비 2배 이상 뛰었고, 하나은행은 3524억 원의 누적 순이익을 올…",
+          "whyMatters": "환율 변동성 속에서 비이자이익 창출 역량이 은행 실적을 결정짓는 핵심요소로 부상했다. 은행권 지원 시 외환 리스크 관리 및 수익 구조 다각화에 대한 역량을 피력하기에 좋은 주제다.",
+          "link": "https://www.dt.co.kr/article/12100392?ref=naver",
+          "publishedAt": "2026-12-13T09:17:00.000Z"
+        },
+        {
+          "headline": "한국투자금융, 카디프생명 인수하며 비은행 강화",
+          "whatHappened": "한국투자금융지주가 카디프생명을 인수했다. 금융당국의 부동산 PF 규제로 한국투자증권의 양적 성장이 한계에 다다르자, 보험사를 끌어들여 자산관리와 시너지를 모색하기 위함이다.",
+          "whyMatters": "PF 규제에 대응해 증권과 보험의 협업으로 수익원 다변화를 꾀하는 금융지주 전략을 보여준다.",
+          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131111588580044",
+          "publishedAt": "2026-12-13T07:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
