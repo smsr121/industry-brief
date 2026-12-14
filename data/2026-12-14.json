@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:25:59.699Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "수출입은행, AI 반도체 기업 딥엑스에 200억 원 투자",
+          "whatHappened": "수출입은행이 AI 칩 기업 딥엑스에 200억 원을 투자했다. 딥엑스는 1세대 제품을 삼성전자 5나노 공정으로 양산 중이며 해외 수주 비중이 59%에 달한다.",
+          "whyMatters": "국내 AI 팹리스와 삼성전자 파운드리의 협력 생태계를 보여주는 사례다. 자소서나 면접에서 파운드리 공정 경쟁력과 고객사 확보 방안 작성 시 유용하다.",
+          "link": "https://www.fnnews.com/news/202612141819486206",
+          "publishedAt": "2026-12-14T09:20:00.000Z"
+        },
+        {
+          "headline": "AI 반도체 주가 변동성 심화… 한미반도체 공매도 518% 급증",
+          "whatHappened": "엔비디아 여파로 AI 반도체주 공매도가 급증했다. HBM 제조 장비업체 한미반도체 공매도 거래대금은 172억 원에서 1064억 원으로 518.6% 증가했다.",
+          "whyMatters": "AI 반도체 과열 우려에 따른 소부장 기업의 실적 변동성을 보여준다. 면접에서 HBM 수주 전망과 함께 반도체 밸류체인 리스크 관리 시각을 제시할 수 있다.",
+          "link": "https://www.ajunews.com/view/20261214140104913",
+          "publishedAt": "2026-12-14T09:14:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "EU 공급망 재편으로 LG엔솔·삼성SDI 수혜 기대",
+          "whatHappened": "EU가 중국 의존도를 낮추기 위해 공급망 재편을 본격화했다. 이에 유럽 현지 생산시설을 보유한 LG에너지솔루션, 삼성SDI, SK온 밸류체인이 수혜를 입을 전망이다.",
+          "whyMatters": "탈중국 공급망 구축 속에서 현지화 역량이 핵심 경쟁력으로 떠올랐다. 면접 시 글로벌 공급망 규제 변화에 따른 배터리 기업의 현지화 전략을 제시하기에 적합하다.",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514035",
+          "publishedAt": "2026-12-14T09:46:00.000Z"
+        },
+        {
+          "headline": "LG엔솔, 사이버 공격 후 87시간 만에 공장 재가동",
+          "whatHappened": "LG에너지솔루션이 외부 사이버 공격으로 가동이 중단됐던 국내외 15개 생산시설을 87시간 만에 재가동했다. 회사는 고객사 납기를 맞추기 위해 공급 계획 조율에 나섰다.",
+          "whyMatters": "생산 차질 리스크 관리와 글로벌 공급망 신뢰 회복 역량이 중요해졌다. 직무 면접에서 스마트팩토리 보안 및 공정 정상화 대응 방안을 논의할 때 활용할 수 있다.",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=269884",
+          "publishedAt": "2026-12-14T08:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "과기정통부·플랫폼 3사, 2500억 예산 '모두의 AI' 출시",
+          "whatHappened": "정부가 2,500억 원의 예산을 투입하고 SKT·KT·카카오가 참여하는 대국민 무료 서비스 '모두의 AI'를 출시했다.",
+          "whyMatters": "빅테크 간 AI 주도권 경쟁 속에 플랫폼 생태계를 넓히는 계기가 된다. 면접 준비 시 플랫폼 기업의 AI 대중화 전략과 공공 서비스 연계 과제를 분석하는 데 활용할 수 있다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681352",
+          "publishedAt": "2026-12-14T09:57:00.000Z"
+        },
+        {
+          "headline": "카카오, 해외 사업 확대 속 AI 매출 4.5배 증가 성과",
+          "whatHappened": "카카오가 국내 플랫폼 기술의 해외 적용과 IP 수익원 다변화를 추진한다. 올해 도입한 AI 애니메이션 서비스의 지난 9월 유료 매출은 출시 첫 달보다 4.5배 증가하며 성장을 이끌…",
+          "whyMatters": "해외 시장 진출과 AI 기반 콘텐츠 수익화가 핵심 성장 동력임을 보여준다. 자기소개서 작성 시 글로벌 IP 확장 및 AI 신규 수익 모델 기획 역량을 강조하는 데 유용하다.",
+          "link": "https://www.segye.com/newsView/20261214517207?OutUrl=naver",
+          "publishedAt": "2026-12-14T09:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국금융지주, 카디프생명 인수해 WM 시너지 강화",
+          "whatHappened": "한국금융지주가 카디프생명 지분 100%를 인수하기로 결정했다. 당장의 실적 기여도는 적지만 중장기적으로 자산관리(WM) 사업 부문의 경쟁력을 높이는 시너지가 기대된다.",
+          "whyMatters": "증권 중심 수익 구조에서 비은행·보험 라인업을 강화해 자산관리 시너지를 노리는 전략이다. 면접 시 금융지주의 비이자이익 확대 및 사업 다각화 방안으로 활용할 수 있다.",
+          "link": "https://www.consumuch.com/news/articleView.html?idxno=79821",
+          "publishedAt": "2026-12-14T09:58:00.000Z"
+        },
+        {
+          "headline": "은행권 해킹 과징금 매출 3% 상향에 억대 과징금 우려",
+          "whatHappened": "금융당국의 해킹 과징금 한도 상향 추진으로 4대 금융지주가 최고 1조~2조 원대 과징금 사정권에 들었다. 이에 은행권은 영업과 자금중개 위축 우려를 제기하고 있다.",
+          "whyMatters": "금융사의 보안 리스크가 경영 실적과 직접 연결되는 규제 환경 변화를 보여준다. 면접에서 금융권의 IT·보안 투자 확대 및 리스크 관리 중요성 강조에 유용하다.",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005501",
+          "publishedAt": "2026-12-14T09:06:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "달바글로벌, 주가 한 달 새 20% 상승하며 실적 회복 기대",
+          "whatHappened": "달바글로벌 주가가 최근 한 달간 약 20% 상승했다. 주력 제품의 공급 차질이 해소되고 해외 판매가 증가하면서 4분기 영업이익 전망도 긍정적으로 평가받고 있다.",
+          "whyMatters": "해외 매출 비중 확대와 공급망 안정화가 실적 반등을 이끌었다. 취준생은 인디 브랜드의 해외 확장 전략과 글로벌 공급망 관리의 중요성을 면접 소재로 활용할 수 있다.",
+          "link": "https://www.hankyung.com/article/2026121492471",
+          "publishedAt": "2026-12-14T09:24:00.000Z"
+        },
+        {
+          "headline": "무신사, 올리브영과 입점 공방 이어 고객 쟁탈전 격화",
+          "whatHappened": "무신사가 올리브영 고객을 겨냥한 프로모션을 열며 고객 쟁탈전에 나섰다. 입점 방해 의혹 제기에 이어 뷰티 유통 시장 주도권을 둘러싼 양사의 갈등이 격화되고 있다.",
+          "whyMatters": "독보적인 올리브영에 맞서 패션 플랫폼이 뷰티 영토를 확장하는 구도다. 취준생은 뷰티 유통 채널 다변화와 오프라인 마케팅 전략을 면접 질문 대비에 활용할 수 있다.",
+          "link": "https://www.fnnews.com/news/202612141729586836",
+          "publishedAt": "2026-12-14T08:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "GS25, 슈퍼 합작 신선강화 매장 연매출 1조 원 돌파",
+          "whatHappened": "GS25가 기업형슈퍼마켓 GS더프레시와의 시너지를 바탕으로 신선강화형 매장 연매출 1조 원을 돌파했다.",
+          "whyMatters": "편의점 업계가 장보기 수요를 흡수하며 오프라인 유통 구도를 재편하고 있음을 보여준다.",
+          "link": "https://www.sedaily.com/article/20126551?ref=naver",
+          "publishedAt": "2026-12-14T08:52:00.000Z"
+        },
+        {
+          "headline": "퀸잇, 홈쇼핑 거래액 1000억 돌파 및 SK스토아 인수 추진",
+          "whatHappened": "패션 플랫폼 퀸잇이 홈쇼핑 7개사 입점을 통해 누적 거래액 1000억 원을 넘기고 SK스토아 인수를 추진한다.",
+          "whyMatters": "전통 TV 홈쇼핑과 모바일 버티컬 플랫폼 간의 융합 및 M&A 트렌드를 보여준다. 이커머스 지원자는 타깃 고객층 확장과 옴니채널 유통 시너지 관점에서 사업 전략을 분석할 수 있다.",
+          "link": "https://www.hankyung.com/article/2026121492771",
+          "publishedAt": "2026-12-14T09:17:00.000Z"
+        }
+      ]
+    }
+  ]
+}
