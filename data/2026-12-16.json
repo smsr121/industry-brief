@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:42:13.230Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 일본 미야기현에 반도체 후공정 공장 건설 추진",
+          "whatHappened": "SK하이닉스가 일본 미야기현에 반도체 조립·검사 후공정 공장 건설을 추진한다.",
+          "whyMatters": "글로벌 소부장 기업과 협력해 첨단 패키징 기술 주도권을 강화한다는 점에서 의미가 크다.",
+          "link": "https://www.donga.com/news/Economy/article/all/20261215/135206542/2",
+          "publishedAt": "2026-12-15T15:31:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스, 미국 ADR로 265억 달러 조달하며 외국기업 역대 최대 기록",
+          "whatHappened": "올해 미국 IPO 조달액이 2,580억 달러를 기록한 가운데 SK하이닉스가 ADR로 265억 달러를 조달했다.",
+          "whyMatters": "AI 메모리 투자 여력을 확보하고 글로벌 시장에서의 기업 가치를 인정받았다는 데 의의가 있다.",
+          "link": "http://www.kjdaily.com/article.php?aid=1797348507695460276",
+          "publishedAt": "2026-12-15T15:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG에너지솔루션, GM과 2028년까지 LMR 각형 배터리 생산체계 구축",
+          "whatHappened": "LG에너지솔루션은 GM과의 합작법인 얼티엄셀즈를 통해 미국 테네시주 공장에 2028년까지 리튬망간리치(LMR) 각형 배터리 생산체계를 구축할 계획이다.",
+          "whyMatters": "기존 파우치형 중심에서 LMR 및 각형으로 폼팩터와 케미스트리를 다변화하는 전략이다. 면접 시 북미 합작법인의 제품 포트폴리오 다각화 사례로 활용하기 좋다.",
+          "link": "https://www.huffingtonpost.kr/article/262949",
+          "publishedAt": "2026-12-15T13:56:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 차세대 전지 전해액 분야 글로벌 특허출원 1위 기록",
+          "whatHappened": "차세대 전지 핵심 기술인 전해액 분야에서 한국이 국가별 2위 특허출원국에 오른 가운데, 삼성SDI가 전 세계 기업 중 특허출원 건수 1위를 차지했다.",
+          "whyMatters": "차세대 배터리의 성능과 안정성을 좌우하는 소재 기술 주도권을 확보했음을 보여준다. 자소서 및 면접에서 삼성SDI의 R&D 기술 경쟁력 강조에 효과적이다.",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199759",
+          "publishedAt": "2026-12-15T10:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SKT·KT·카카오, 대국민 '모두의 AI' 서비스 정식 출시",
+          "whatHappened": "SK텔레콤, KT, 카카오가 내년 예산 2,500억 원이 투입되는 국산 인공지능 '모두의 AI'를 출시했다.",
+          "whyMatters": "빅테크의 독주 속에서 국산 AI 생태계 구축과 기술 주권 확보 여부를 가늠할 분수령이다.",
+          "link": "https://www.ytn.co.kr/_ln/0102_202612152311042549",
+          "publishedAt": "2026-12-15T14:11:00.000Z"
+        },
+        {
+          "headline": "구글 '제미나이 에이전트' 한국 상륙, AI 비서 경쟁 과열",
+          "whatHappened": "구글이 업무 대행 기능을 갖춘 '제미나이 에이전트'를 한국 등 4개국에 무료 출시했다. 국산 서비스인 SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사와 시장 주도권을 다툰다.",
+          "whyMatters": "빅테크의 무료 정책에 맞서 국내 플랫폼사의 차별화된 AI 에이전트 서비스 역량이 판가름 날 시점이다.",
+          "link": "https://platum.kr/archives/301210",
+          "publishedAt": "2026-12-15T14:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "퇴직연금 적립금 500조 원 돌파…증권사 성장세 뚜렷",
+          "whatHappened": "퇴직연금 적립금이 사상 첫 500조 원을 돌파한 가운데 증권사 적립금 증가율이 26.6%로 은행(15.4%)을 앞질렀다.",
+          "whyMatters": "금융권 내 자산관리(WM) 주도권이 은행에서 증권사로 이동하는 흐름을 보여준다. 금융권 취준생은 자산관리 서비스 차별화 전략을 자소서와 면접 주제로 활용할 수 있다.",
+          "link": "https://www.khan.co.kr/article/202612152109015",
+          "publishedAt": "2026-12-15T12:09:00.000Z"
+        },
+        {
+          "headline": "산업은행, KDB생명에 1조 원 자본 확충 추진",
+          "whatHappened": "산업은행이 KDB생명의 매각 여건 조성과 건전성 강화를 위해 1조 원 규모의 유상증자를 추진한다. KDB생명의 K-ICS 비율은 78.7%로 당국 권고치인 130%에 못 미쳤다.",
+          "whyMatters": "K-ICS 규제 강화가 보험사 건전성과 M&A에 미치는 영향을 단적으로 보여준다. 보험사 및 금융 공기업 면접에서 리스크 관리 및 자본 건전성 대응책 논거로 활용하기 좋다.",
+          "link": "https://www.fnnews.com/news/202612151959577374",
+          "publishedAt": "2026-12-15T11:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 해외 광고비 4년 새 23배 급증, 아모레퍼시픽 투자 선두",
+          "whatHappened": "2022년부터 누적 해외 광고비가 4년 새 23배 늘었으며 아모레퍼시픽이 1위를 차지했다.",
+          "whyMatters": "글로벌 마케팅 격전지인 미국 내 디지털 미디어 활용 역량이 주요 경쟁력으로 부상했다. 자소서 작성 시 글로벌 판로 개척 및 플랫폼별 차별화된 마케팅 전략을 제시하는 데 유용하다.",
+          "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93217",
+          "publishedAt": "2026-12-15T16:18:00.000Z"
+        },
+        {
+          "headline": "CJ올리브영 글로벌몰 MAU 900만 돌파, 주문액 54% 증가",
+          "whatHappened": "CJ올리브영 글로벌몰의 11월 월간 활성 이용자 수가 900만 명, 회원 수가 600만 명을 넘어섰다.",
+          "whyMatters": "플랫폼 기반의 K뷰티 역직구 생태계가 공고해지며 유통·뷰티 업계 해외 매출의 핵심 축이 됐다.",
+          "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56001",
+          "publishedAt": "2026-12-15T14:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트·롯데마트, 설 선물 사전예약 비중 60% 돌파",
+          "whatHappened": "고물가 속 가성비 선호로 대형마트의 설 선물 사전예약 매출 비중이 급증했다. 이마트는 66.2%, 롯데마트는 67%까지 상승하며 얼리버드 수요가 크게 늘었다.",
+          "whyMatters": "사전 수요 예측을 통한 물류 및 재고 관리 효율화의 중요성이 증대되었다. 면접 시 소비 트렌드 변화에 맞춘 차별화된 사전예약 마케팅 전략을 제시할 수 있다.",
+          "link": "https://www.ekn.kr/web/view.php?key=20261215027363462",
+          "publishedAt": "2026-12-15T09:50:00.000Z"
+        },
+        {
+          "headline": "롯데·신라 등 4대 면세점, 9월 누적 영업이익 600억 원에 그쳐",
+          "whatHappened": "외국인 쇼핑이 일반 매장으로 분산되고 내국인 소비가 해외로 빠지며 4대 면세점의 9월 누적 영업이익이 600억 원에 그쳤다. 송객 수수료 등 비용 부담도 작용했다.",
+          "whyMatters": "관광객 소비 패턴 변화에 따라 면세업계의 구조적 체질 개선이 시급해졌다. 면세/유통 채용 면접에서 신규 집객 전략 및 채널 다변화 방안을 논의할 때 유용하다.",
+          "link": "https://www.chosun.com/economy/market_trend/2026/12/16/EAF374FUVNCRTLMDJZOKAKF3JA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-12-15T15:34:00.000Z"
+        }
+      ]
+    }
+  ]
+}
