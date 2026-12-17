@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T03:01:35.077Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 美 텍사스에 180조 원 대규모 투자 확대",
+          "whatHappened": "삼성전자가 미국 텍사스주 반도체 투자를 180조 원으로 대폭 확대하며 공장 3곳을 추가 건설한다.",
+          "whyMatters": "파운드리 초미세 공정 주도권을 확보하고 미국 빅테크 고객을 사로잡기 위한 전략적 포석이다.",
+          "link": "https://biz.sbs.co.kr/article_hub/20000353403?division=NAVER",
+          "publishedAt": "2026-12-17T02:39:00.000Z"
+        },
+        {
+          "headline": "마이크론·애플, 11.5조 원 규모 반도체 동맹 체결",
+          "whatHappened": "애플이 마이크론과 11조 5,000억 원 규모의 미국산 반도체 공급 협력을 맺었다.",
+          "whyMatters": "D램 시장을 주도해온 삼성전자와 SK하이닉스의 애플 점유율 및 가격 협상력에 압박 요인이다.",
+          "link": "https://biz.heraldcorp.com/article/10972586?ref=naver",
+          "publishedAt": "2026-12-17T02:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "배터리 3사, 점유율 하락에 ESS·투자 효율화로 사업 재편",
+          "whatHappened": "글로벌 비중국 시장 배터리 3사 점유율이 37.3%에서 25.5%로 11.8%p 하락했다. 기업들은 전기차 증설을 줄이고 ESS 및 투자 효율화로 사업 구도를 전환하고 있다.",
+          "whyMatters": "중국계 점유율이 57.1%까지 급증한 데 대응하기 위함이다. 면접에서 전기차 둔화에 맞춘 ESS 포트폴리오 다변화 및 투자 효율화 전략을 제시하는 데 유용하다.",
+          "link": "http://www.seouleconews.com/news/articleView.html?idxno=95724",
+          "publishedAt": "2026-12-17T02:34:00.000Z"
+        },
+        {
+          "headline": "LG에너지솔루션, 글로벌 화학업계 특허자산 1위 등극",
+          "whatHappened": "LG에너지솔루션이 일본 후지필름을 제치고 특허자산 순위 1위를 차지했다. 특허 종합점수가 전년 대비 51.8% 증가하며 배터리 안전성과 제조 공정 기술력을 입증했다.",
+          "whyMatters": "기술 격차를 통한 배터리 시장 경쟁력 확보를 보여준다. 지원자는 자소서나 면접에서 LG에너지솔루션의 독보적인 R&D 특허 경쟁력을 강조하는 핵심 근거로 활용할 수 있다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=111160",
+          "publishedAt": "2026-12-17T02:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 올해 순이익 6조 7080억 전망하며 주주환원율 60% 달성 기대",
+          "whatHappened": "KB금융의 올해 지배주주 순이익이 전년 대비 14.8% 늘어난 6조 7080억원으로 추정된다.",
+          "whyMatters": "은행권 최초로 주주환원율 60% 달성이 가시화되면서 밸류업 정책을 주도하는 금융지주의 위상이 강화됐다.",
+          "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46469",
+          "publishedAt": "2026-12-17T02:52:00.000Z"
+        },
+        {
+          "headline": "금융당국, 보험사 해약환급금준비금 완화 추진으로 배당 재원 확보 길 열려",
+          "whatHappened": "금융당국이 보험사의 해약환급금준비금 적립 부담을 완화하는 제도 개편을 추진한다. 이에 따라 준비금 적립에 묶여 있던 배당 재원이 확보되며 보험주의 재평가가 기대된다.",
+          "whyMatters": "제도 개편으로 보험사의 자본 유연성이 확보되고 자본시장 내 투자 매력도가 크게 상승할 전망이다.",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=761243",
+          "publishedAt": "2026-12-17T02:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계 강남점, 국내 최초 연매출 4조원 돌파",
+          "whatHappened": "신세계백화점 강남점이 국내 유통업계 최초로 단일 점포 연간 매출 4조 원을 돌파했다. 2010년 1조 원, 2023년 3조 원 달성에 이어 글로벌 최상위권 백화점으로 도약했다.",
+          "whyMatters": "오프라인 유통의 고급화·초대형화 경쟁력을 입증한 성과다. 백화점 업계의 럭셔리 마케팅과 외국인 고객 유치 전략을 면접 및 자기소개서 소재로 활용하기 좋다.",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450103",
+          "publishedAt": "2026-12-17T02:56:00.000Z"
+        },
+        {
+          "headline": "롯데홈쇼핑, 올해 패션 주문 상위 3곳 단독 브랜드 독식",
+          "whatHappened": "롯데홈쇼핑 분석 결과 올해 패션 부문 주문건수 상위 3곳을 모두 단독 브랜드가 차지했다. 가전 부문에서는 로보락이 연간 주문액 340억 원으로 1위에 올랐다.",
+          "whyMatters": "홈쇼핑 업계가 단독 브랜드 경쟁력으로 수익성을 개선하는 흐름을 보여준다. 취준생은 유통사의 상품 기획과 차별화 마케팅 전략 관점에서 논리를 전개할 수 있다.",
+          "link": "https://www.thepowernews.co.kr/view.php?ud=202612171105405061de3f0aa1be_7",
+          "publishedAt": "2026-12-17T02:08:00.000Z"
+        }
+      ]
+    }
+  ]
+}
