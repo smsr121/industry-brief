@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:57:29.077Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 미국 반도체 투자 1,330억 달러로 대폭 확대",
+          "whatHappened": "삼성전자가 미국 텍사스주 반도체 공장 투자 상한을 최대 1,330억 달러(약 178조 9천억 원)로 확대했다. 첨단 공급망 구축과 글로벌 생산 능력을 강화하기 위한 조치다.",
+          "whyMatters": "글로벌 파운드리 시장에서 경쟁력을 확보하고 대미 공급망 입지를 다지는 계기다.",
+          "link": "https://www.g-enews.com/view.php?ud=202612190945292051fbbec65dfb_1",
+          "publishedAt": "2026-12-19T01:24:00.000Z"
+        },
+        {
+          "headline": "삼성전자, D램 시장 점유율 38% 기록하며 1위 탈환",
+          "whatHappened": "삼성전자가 D램 시장 점유율 38%를 기록하며 글로벌 1위를 탈환했다. AI 서버용 메모리 수요 확대 속에서 수익성이 높은 고성능 제품 중심으로 생산 체질을 개선한 결과다.",
+          "whyMatters": "메모리 반도체 시장 내 주도권을 강화하며 실적 개선 흐름을 입증한 사례다. 면접에서 삼성전자의 메모리 제품 포트폴리오 전략과 경쟁사 대응 방안을 논의할 때 유용한 정보다.",
+          "link": "https://www.sedaily.com/article/20128720?ref=naver",
+          "publishedAt": "2026-12-19T01:13:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK온, 미 네오볼타와 9GWh 배터리팩 공급 계약 체결",
+          "whatHappened": "SK온이 미국 네오볼타와 9GWh 규모 배터리팩 공급 계약을 체결하며 현지 ESS 시장 공략을 강화했다.",
+          "whyMatters": "캐즘 속에서 ESS를 신성장 동력으로 삼는 배터리 업계의 대응 전략을 보여준다. 면접에서 SK온의 사업 다각화 및 북미 시장 공략 방안을 제시할 때 유용한 정보다.",
+          "link": "https://www.kpinews.kr/newsView/1065563104276616",
+          "publishedAt": "2026-12-18T21:48:00.000Z"
+        },
+        {
+          "headline": "포스코퓨처엠, 4,209억원 규모 음극재 장기 공급계약 체결",
+          "whatHappened": "포스코퓨처엠이 글로벌 배터리사와 4,209억원 규모의 음극재 장기 공급계약을 체결했다. 지난 10월 LG에너지솔루션과 72만톤 공급을 논의한 데 이어 추가 수주를 이끌어냈다.",
+          "whyMatters": "2차전지 업황 둔화 속에서도 핵심 소재 수주를 지속하며 사업 안정성을 입증했다. 자소서나 면접에서 배터리 벨류체인 안정화와 소재 기업의 생존 전략으로 활용하기 적합하다.",
+          "link": "https://www.fnnews.com/news/202612182245063806",
+          "publishedAt": "2026-12-18T13:47:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "효성티앤에스, 2514억원에 영국 2위 ATM 업체 인수",
+          "whatHappened": "효성티앤에스는 영국 점유율 2위 독립 ATM 운영사업자인 노트머신을 2514억원에 인수했다.",
+          "whyMatters": "글로벌 금융 기기 시장에서의 영토 확장 및 해외 비즈니스 강화 전략을 보여준다.",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=853152",
+          "publishedAt": "2026-12-19T01:00:00.000Z"
+        },
+        {
+          "headline": "NH농협금융, NH투자증권 자본확충으로 IB 경쟁력 강화",
+          "whatHappened": "NH농협금융지주는 두 차례 유상증자를 통해 NH투자증권의 자본 확충을 지원하며 그룹 내 실적 비중을 높였다.",
+          "whyMatters": "금융지주사의 계열사 자본 지원과 투자금융(IB) 중심 사업 포트폴리오 강화 흐름을 보여준다.",
+          "link": "https://www.press9.kr/news/articleView.html?idxno=90505",
+          "publishedAt": "2026-12-19T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 M&A 3.6조 원 역대 최대… 밸류체인 투자 확대",
+          "whatHappened": "지난해 K뷰티 M&A 거래 규모가 3.6조 원으로 역대 최대를 기록했다. 이음PE가 용기 제조사 일창산업을 600억 원에 인수하는 등 화장품 생태계 전반으로 사모펀드 투자가 확대되…",
+          "whyMatters": "K뷰티 시장이 단순 브랜드를 넘어 부자재 등 밸류체인 전반의 경쟁력으로 확장됨을 보여준다. 면접 시 화장품 산업 생태계 이해도와 글로벌 공급망 관리 전략을 연결해 답변하기 좋다.",
+          "link": "https://www.sedaily.com/article/20128719?ref=naver",
+          "publishedAt": "2026-12-19T01:12:00.000Z"
+        },
+        {
+          "headline": "아모레·APR·LG생건, 멕시코 유통망 확장으로 중남미 공략",
+          "whatHappened": "아모레퍼시픽과 에이피알, LG생활건강이 멕시코 현지 대형 유통채널 진입을 확대하고 있다. 한국산 화장품의 관세 인하 기대감이 높아지면서 중남미 시장 공략에 박차를 가하는 흐름이다.",
+          "whyMatters": "중국 의존도를 낮추고 북미에 이어 중남미로 해외 거점을 다변화하는 업계 전략을 보여준다. 해외영업 및 마케팅 직무 자소서에서 신시장 개척 관련 포트폴리오로 활용하기 유용하다.",
+          "link": "https://www.mt.co.kr/living/2026/12/19/2026121814555977433",
+          "publishedAt": "2026-12-18T22:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계백화점 강남점, 국내 최초 단일 점포 연매출 4조원 돌파",
+          "whatHappened": "신세계백화점 강남점이 국내 유통업계 최초로 단일 점포 연매출 4조원을 돌파했다. 오프라인 공간 경쟁력 강화와 고급화 전략을 통해 달성한 업계 최고 수준의 실적 기록이다.",
+          "whyMatters": "오프라인 유통의 대형화·고급화 집객 전략이 입증된 사례로 1위 지위를 공고히 했다. 백화점 지원 시 점포 혁신과 초격차 공간 마케팅의 성공 사례로 면접에서 활용할 수 있다.",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096639",
+          "publishedAt": "2026-12-18T23:00:00.000Z"
+        },
+        {
+          "headline": "롯데쇼핑, 광주월드컵점 운영권 재확보…연 임대료 90억원",
+          "whatHappened": "롯데쇼핑이 20년간 운영한 광주월드컵경기장 판매시설 운영권을 5년 연장 확보했다. 연간 임대료는 기존 45억 8000만 원에서 90억 원으로 2배 가까이 대폭 인상됐다.",
+          "whyMatters": "비용 상승에도 핵심 거점 점포를 사수해 지역 오프라인 영업권을 유지하려는 전략이다. 유통기업 지원 시 거점 매장 방어 전략과 수익성 관리 방안의 논거로 활용하기 좋다.",
+          "link": "https://www.nocutnews.co.kr/news/6624321?utm_source=naver&utm_medium=article&utm_campaign=20261218204105",
+          "publishedAt": "2026-12-18T11:42:00.000Z"
+        }
+      ]
+    }
+  ]
+}
