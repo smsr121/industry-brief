@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:49:51.276Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG엔솔, 미 애리조나 공장에 '2170' 원통형 배터리 생산 추가",
+          "whatHappened": "LG에너지솔루션이 차세대 46시리즈에 집중하던 미국 애리조나 공장에 3년 만에 2170 원통형 배터리 생산을 추가했다. 이는 북미 하이브리드차 수요 급증에 대응하기 위함이다.",
+          "whyMatters": "시장 수요 변화에 맞춘 포트폴리오 다변화 전략으로, 면접에서 전기차 시장 둔화에 따른 배터리사의 유연한 공정 대응 체계를 설명할 때 유용한 사례다.",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026121811034408571",
+          "publishedAt": "2026-12-20T01:02:00.000Z"
+        },
+        {
+          "headline": "유럽 전기차 배터리 시장, 한국·중국 기업 점유율 94% 기록",
+          "whatHappened": "유럽의 배터리 자립 시도가 난항을 겪으며 한국의 LG엔솔·삼성SDI·SK온과 중국 기업이 유럽 전기차 배터리 시장의 94%를 점유한 것으로 분석됐다.",
+          "whyMatters": "글로벌 시장 내 K-배터리의 주도권을 입증하는 자료이며, 면접에서 중국과의 주도권 경쟁 속 차별화된 공급망 및 기술 전략을 제시할 때 활용할 수 있다.",
+          "link": "https://zdnet.co.kr/view/?no=20261219125235",
+          "publishedAt": "2026-12-20T01:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버, 2027년 매출 15조 원 돌파 전망…AI 수익화 본격화",
+          "whatHappened": "하나증권은 네이버의 2027년 매출을 15조 8,482억 원, 영업이익을 2조 5,134억 원으로 추정했다.",
+          "whyMatters": "플랫폼 기업이 기존 검색·광고 중심에서 AI 인프라 기반의 B2B 수익 모델로 다각화함을 나타낸다.",
+          "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311560",
+          "publishedAt": "2026-12-20T00:34:00.000Z"
+        },
+        {
+          "headline": "네이버·카카오, 개인형 AI 에이전트 서비스로 시장 선점 맞대결",
+          "whatHappened": "네이버가 AI 에이전트 '버드'를 출시한 데 이어 카카오가 '톡톡박사' 서비스를 시작했다.",
+          "whyMatters": "모바일 플랫폼 경쟁 축이 사용자 명령을 직접 대행하는 AI 에이전트로 이동하고 있음을 보여준다.",
+          "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425867",
+          "publishedAt": "2026-12-20T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "실손보험료 내년 8~9% 인상 전망… 5년 누적 적자 10조원",
+          "whatHappened": "내년 실손보험료가 평균 8~9% 오를 예정이다. 최근 5년간 누적 적자가 10조원에 달해 보험사가 제출한 인상률안을 보험개발원과 금융당국이 검증하고 있다.",
+          "whyMatters": "손해율 악화 극복과 비급여 관리 강화 등 보험업계의 수익성 개선 노력을 보여준다. 면접에서 보험사의 리스크 관리 및 상품 구조 개편 대응 방안으로 활용 가능하다.",
+          "link": "https://www.chosun.com/economy/stock-finance/2026/12/20/POHN7AKPLBDVBKOJ62CZHJ27CA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-12-20T01:21:00.000Z"
+        },
+        {
+          "headline": "KDB생명 인수전 재점화… 킥스 비율 71.8%로 권고치 하회",
+          "whatHappened": "산업은행이 KDB생명 연내 매각 여건 조성을 추진 중이다. 하지만 9월 말 경과조치 전 K-ICS 비율이 71.8%로 금융당국 권고 기준인 130%를 크게 밑돌고 있다.",
+          "whyMatters": "보험사 M&A의 성패가 건전성 관리와 자본 확충 능력에 달렸음을 보여준다. 금융권 지원 시 새 회계제도에 맞춘 자본 건전성 확보 방안을 제시하는 데 유용하다.",
+          "link": "https://www.m-i.kr/news/articleView.html?idxno=2033128",
+          "publishedAt": "2026-12-20T01:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브영, 내년 사업 성장분의 78% 온라인에서 창출 전망",
+          "whatHappened": "CJ올리브영은 오프라인 점포망과 물류·기술 인프라를 연계하는 선제적 전략을 추진 중이다. 이로 인해 내년 그룹 성장분의 78%가 온라인 채널에서 나올 것으로 전망된다.",
+          "whyMatters": "뷰티 유통 플랫폼의 중심축이 온·오프라인 연계 옴니채널로 이동하고 있음을 보여준다. 올리브영 등 유통 기업 입사 지원 시 O4O 물류 혁신 전략을 논할 모범 사례다.",
+          "link": "https://www.apnews.kr/news/articleView.html?idxno=3054395",
+          "publishedAt": "2026-12-19T23:00:00.000Z"
+        },
+        {
+          "headline": "K뷰티 해외 광고비 아모레 1위… 신흥 뷰티 3사 LG생건 추월",
+          "whatHappened": "국내 뷰티기업 82곳 조사 결과 아모레퍼시픽이 해외 누적 광고비 1위를 기록했다. 신흥 뷰티 3사는 대형사인 LG생활건강을 뛰어넘는 광고비를 집행하며 급격히 성장 중이다.",
+          "whyMatters": "글로벌 시장 선점을 위한 K뷰티 기업 간 마케팅 경쟁이 격화되고 있음을 시사한다. 뷰티 대기업 마케팅 직무 면접 시 해외 시장 타깃 광고 전략 수립 사례로 활용하기 좋다.",
+          "link": "https://www.hankyung.com/article/202612152011i",
+          "publishedAt": "2026-12-19T22:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계백화점 강남점, 연 매출 4조원 돌파하며 신기록",
+          "whatHappened": "신세계백화점 강남점이 하루 평균 114억원의 거래액을 기록하며 연간 누적 매출 4조원을 돌파했다. 핵심 점포에 대한 집중 투자와 차별화된 오프라인 공간 전략이 성과를 거둔 결과다.",
+          "whyMatters": "오프라인 유통 채널의 대형화 및 고급화 전략이 성장을 이끄는 핵심임을 증명했다. 백화점 업계 지원 시 점포 경쟁력 강화 및 VIP 고객 유치 전략 사례로 활용할 수 있다.",
+          "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262523",
+          "publishedAt": "2026-12-19T08:34:00.000Z"
+        },
+        {
+          "headline": "이마트, 3분기 영업익 46% 급증에 한 달 간 점포 3곳 오픈",
+          "whatHappened": "이마트가 3분기 별도 매출 5조1040억원, 영업이익 1660억원을 기록해 영업익이 46.3% 증가했다.",
+          "whyMatters": "본업 경쟁력 강화를 통한 수익성 개선이 오프라인 마켓 재투자로 이어지는 선순환 구조다. 대형마트 영업 직무 지원 시 오프라인 점포 리뉴얼 및 체질 개선 전략을 강조하기 좋다.",
+          "link": "https://www.mk.co.kr/article/12238500",
+          "publishedAt": "2026-12-20T01:11:00.000Z"
+        }
+      ]
+    }
+  ]
+}
