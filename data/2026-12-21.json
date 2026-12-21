@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:52:09.740Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원 달성",
+          "whatHappened": "삼성전자와 SK하이닉스가 올해 120조 원 규모의 반도체 설비투자를 집행했다. 내년 설비투자 증가율은 7.2%로 민간소비 증가율을 웃돌며 투자 확대를 이어갈 예정이다.",
+          "whyMatters": "메모리 반도체 주도권 확보를 위한 초격차 투자 전략이다. 면접 시 설비 확장 기조에 맞춘 생산성 향상 및 공정 최적화 기술에 대한 이해도를 표현하기에 유용하다.",
+          "link": "https://www.tjb.co.kr/news05/bodo/view/id/107470",
+          "publishedAt": "2026-12-21T01:32:00.000Z"
+        },
+        {
+          "headline": "미 상원 대중 반도체 통제법 가결에 국내 업계 영향 우려",
+          "whatHappened": "미국 상원이 대중국 반도체 수출통제 법안을 가결했다. 법안 최종 발효 시 중국에 생산 공장을 둔 삼성전자, SK하이닉스 및 국내 소부장 업체의 사업 차질이 예상된다.",
+          "whyMatters": "지정학적 리스크 심화로 거점 다변화와 핵심 기술 내재화의 중요성이 커졌다. 면접에서 대외 통상 규제와 공급망 불확실성에 대비한 전략적 대응책으로 언급하기 좋다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003818",
+          "publishedAt": "2026-12-21T01:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI, 현대차 프리미엄 전기차 GV90에 각형 배터리 공급",
+          "whatHappened": "현대차 플래그십 전기차 GV90에 삼성SDI의 각형 배터리 셀 탑재가 확정됐다. 이는 아이오닉3, 기아 EV2에 이어 현대차그룹에 삼성SDI 배터리가 적용되는 3번째 사례다.",
+          "whyMatters": "완성차 주요 고객사 내 점유율을 확장하며 수주 안정성을 끌어올렸다. 면접 시 배터리 폼팩터 다변화 흐름과 삼성SDI의 프리미엄 각형 배터리 기술 경쟁력을 연결해 강조하기 좋다.",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307842",
+          "publishedAt": "2026-12-21T00:52:00.000Z"
+        },
+        {
+          "headline": "SK넥실리스, 유럽서 솔루스 상대 동박 핵심 특허 소송 승소",
+          "whatHappened": "SK넥실리스가 미국에 이어 유럽에서도 솔루스첨단소재를 상대로 낸 동박 특허 소송에서 승소했다. 판결을 통해 얇은 동박 제조 및 배터리 공정 안정성을 높이는 기술을 보호받게 됐다.",
+          "whyMatters": "2차전지 핵심 소재인 동박 분야에서 기술 장벽을 한층 강화했다. 면접이나 자소서에서 원가 절감뿐만 아니라 독자적 R&D 특허를 통한 기술적 진입장벽 구축의 중요성 사례로 활용 가능…",
+          "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196653",
+          "publishedAt": "2026-12-21T01:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오페이, 코인베이스와 원화 스테이블코인 글로벌 진출 모색",
+          "whatHappened": "카카오페이가 글로벌 거래소 코인베이스와 손잡고 원화 스테이블코인 사업 진출 및 글로벌 시장 접근성 확대를 검토한다.",
+          "whyMatters": "핀테크 플랫폼의 블록체인 기반 글로벌 생태계 확장 전략을 보여준다. 취준생은 카카오페이 등 테크핀 기업의 신사업 확장성 및 글로벌 차별화 전략을 분석해 자소서와 면접에 활용할 수…",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91891",
+          "publishedAt": "2026-12-21T01:34:00.000Z"
+        },
+        {
+          "headline": "네이버·카카오 웹툰 플랫폼, 글로벌 사업 전략 전면 재편",
+          "whatHappened": "네이버웹툰 모회사 웹툰 엔터테인먼트가 일본 작품을 9개 언어로 동시 출시하며 글로벌 공략에 나섰다.",
+          "whyMatters": "빅테크 플랫폼들이 수익성 개선을 위해 해외 진출 방식을 효율화하는 흐름이다. 네이버와 카카오의 글로벌 IP 플랫폼 운영 전략 차이를 비교·분석하여 면접 답변으로 활용하기 적합하다.",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=761673",
+          "publishedAt": "2026-12-21T01:42:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SC제일은행, 3분기 순익 5062억 기록하며 자산관리 강화",
+          "whatHappened": "SC제일은행이 올해 3분기 누적 5062억원의 순이익을 내며 전년 동기(3040억원) 대비 66.5% 증가했다.",
+          "whyMatters": "은행권의 비이자이익 확대와 자산관리(WM) 역량이 실적 성장의 핵심으로 떠올랐다. 금융권 면접 시 자산관리 서비스 차별화와 고액자산가 유치 전략을 제안할 때 유용한 사례다.",
+          "link": "https://www.newsis.com/view/NISX20261221_0003917189",
+          "publishedAt": "2026-12-21T01:44:00.000Z"
+        },
+        {
+          "headline": "정부, 한은 순이익 서민금융 출연 추진에 독립성 논란",
+          "whatHappened": "정부가 한국은행 당기순이익 일부를 서민금융 재원으로 의무 출연하는 방안을 타진했다. 한은이 순이익의 30%를 적립 후 세입 납부하는 구조에서 중앙은행 독립성 훼손 우려가 나온다.",
+          "whyMatters": "서민금융 정책과 중앙은행 독립성 보장 간의 균형이 주요 쟁점으로 부각됐다. 금융공기업 및 은행 면접에서 포용금융 재원 확보 방식과 통화당국의 역할에 대한 견해를 정리할 때 유용하다…",
+          "link": "https://www.news1.kr/economy/trend/6393392",
+          "publishedAt": "2026-12-21T01:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "CJ올리브영, 미국 어바인에 3호점 개점하며 북미 공략 가속",
+          "whatHappened": "CJ올리브영이 미국 캘리포니아주 어바인에 3호점을 개점했다. 400여 개 K뷰티 브랜드를 판매하며, 내년 상반기까지 현지 매장을 7개로 확대해 오프라인 거점을 강화할 계획이다.",
+          "whyMatters": "올리브영의 북미 오프라인 확장은 국내 중소 뷰티 브랜드의 해외 판로 확대를 의미한다. 유통·뷰티 지원자는 글로벌 투트랙 전략과 플랫폼 확장성에 관한 면접 답변에 활용할 수 있다.",
+          "link": "https://www.yna.co.kr/view/AKR20261221022400030?input=1195m",
+          "publishedAt": "2026-12-21T01:17:00.000Z"
+        },
+        {
+          "headline": "인도, EU산 화장품 관세 단계적 철폐…K뷰티 가격 경쟁 심화 우려",
+          "whatHappened": "인도가 EU산 화장품 관세를 단계적 철폐하기로 결정해 유럽 브랜드의 경쟁력이 높아질 전망이다. 한국산 스킨케어 수출이 늘던 인도 시장에서 K뷰티의 현지 가격 경쟁 심화가 우려된다.",
+          "whyMatters": "무역협정에 따른 경쟁 구도 변화는 뷰티 기업의 글로벌 전략 수정 필요성을 시사한다.",
+          "link": "https://zdnet.co.kr/view/?no=20261221100257",
+          "publishedAt": "2026-12-21T01:23:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "스타벅스 3Q 576억 배당… 이마트에 389억 안겼다",
+          "whatHappened": "스타벅스가 3분기 576억 원의 배당금 중 최대주주 이마트에 389억 원을 안겼다. 실적이 월별로 회복하며 축적된 재무적 기반을 바탕으로 이마트의 현금 흐름에 기여했다.",
+          "whyMatters": "자회사의 수익성 개선이 유통 대기업의 재무 안정성에 기여하는 구조를 보여준다. 면접에서 유통사의 자회사 관리 및 사업 다각화를 통한 실적 방어 전략 사례로 제시하기 좋다.",
+          "link": "https://www.press9.kr/news/articleView.html?idxno=90595",
+          "publishedAt": "2026-12-21T00:46:00.000Z"
+        },
+        {
+          "headline": "롯데쇼핑, 소비 둔화 여파로 목표주가 27.2% 하향",
+          "whatHappened": "흥국증권은 내수 소비 둔화로 실적 부진이 우려된다며 롯데쇼핑의 목표주가를 12만 5000원에서 9만 1000원으로 27.2% 하향했다. 4분기 연결 실적 둔화가 예상된다.",
+          "whyMatters": "거시경제 악화가 전통 오프라인 유통 채널의 영업 환경에 미치는 타격을 보여준다. 면접 시 내수 침체 극복을 위한 고효율 채널 재편 및 비용 절감 방안을 토의할 때 유용하다.",
+          "link": "https://www.fnnews.com/news/202612210838085421",
+          "publishedAt": "2026-12-20T23:44:00.000Z"
+        }
+      ]
+    }
+  ]
+}
