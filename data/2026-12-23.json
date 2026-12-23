@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T03:08:47.875Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 미국 실리콘밸리에 차세대 HBM 테스트베드 구축",
+          "whatHappened": "SK하이닉스가 미국 실리콘밸리에 차세대 메모리 성능을 검증하는 연구 시설을 구축한다. 엔비디아 등 빅테크 고객사와 밀착해 맞춤형 HBM 시장 주도권을 확보하려는 목적이다.",
+          "whyMatters": "고객사별 맞춤형 메모리 대응 능력이 핵심 경쟁력으로 떠올랐음을 보여준다. 면접 시 HBM 기술 차별화 및 글로벌 빅테크와의 협력 강화 전략을 강조하는 자료로 활용할 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10978398?ref=naver",
+          "publishedAt": "2026-12-23T02:36:00.000Z"
+        },
+        {
+          "headline": "경북도, 구미에 5000억 원 규모 반도체 이음 파운드리 구축",
+          "whatHappened": "경북도가 구미에 5000억 원 규모의 이음 파운드리 공장을 직접 짓기로 합의했다. 포항, 안동 등의 사업을 포함해 총 9150억 원 규모의 미래산업 4대 파운드리 구도를 완성했다.",
+          "whyMatters": "지자체 주도의 첨단 반도체 인프라 조성을 통해 지역 클러스터 생태계가 확대된다. 자소서나 면접에서 국내 반도체 생태계 다변화와 파운드리 역량 강화의 시사점으로 언급하기 좋다.",
+          "link": "https://www.thebk.co.kr/news/articleView.html?idxno=313539",
+          "publishedAt": "2026-12-23T02:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "4대 금융지주, 올해 합산 순이익 20조 원 넘으며 사상 최대 전망",
+          "whatHappened": "에프앤가이드에 따르면 KB·신한·하나·우리 등 4대 금융지주의 올해 합산 순이익은 20조 1346억 원으로 사상 처음 20조 원을 돌파할 전망이다.",
+          "whyMatters": "사상 최대 실적에도 불구하고 비용 절감과 보안 리스크 관리가 금융권의 핵심 과제로 부상했다.",
+          "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380085.html",
+          "publishedAt": "2026-12-23T02:24:00.000Z"
+        },
+        {
+          "headline": "신한·OK·한투지주 등 주요 금융지주, 보험사 인수합병 본격화",
+          "whatHappened": "신한금융지주는 롯데손해보험, OK금융그룹은 예별손해보험, 한국투자금융지주는 KDB생명을 각각 인수하기로 확정했다.",
+          "whyMatters": "주요 금융지주들이 비은행 포트폴리오 다각화를 위해 보험사 M&A에 적극 나서는 추세다.",
+          "link": "https://www.news2day.co.kr/article/20261222500115",
+          "publishedAt": "2026-12-23T02:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG생활건강, 화장품 적자와 중국 부진에 4분기 실적 하회 전망",
+          "whatHappened": "LG생활건강이 화장품 부문의 만성 적자와 중국 사업 부진, 인력 효율화 비용 발생으로 4분기 시장 기대치를 밑도는 부진한 실적을 기록할 것으로 전망됐다.",
+          "whyMatters": "대형 화장품 기업의 중국 의존도 탈피와 구조조정 성과가 주요 변수임을 보여준다. 면접에서 대기업의 해외 포트폴리오 다변화 전략을 설명하는 근거로 활용할 수 있다.",
+          "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307674",
+          "publishedAt": "2026-12-23T02:52:00.000Z"
+        },
+        {
+          "headline": "CJ올리브영, 해리포터 IP 협업으로 중소 브랜드 해외 진출 지원",
+          "whatHappened": "CJ올리브영이 해리포터 IP 라이선스 비용을 전액 부담하며 50여 브랜드, 230종의 협업 상품을 기획했다. 중소 파트너사와 함께 해외 7개국 시장을 동시 공략한다.",
+          "whyMatters": "유통 플랫폼이 IP 비용을 지원하며 중소 K뷰티의 글로벌 판로를 여는 상생 모델이다. 자소서에서 유통 플랫폼의 글로벌 상생 및 IP 마케팅 전략 사례로 활용할 수 있다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612230088",
+          "publishedAt": "2026-12-23T02:16:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 3분기 매출 5조 원 달성 속 사원·대리급 권고사직 추진",
+          "whatHappened": "이마트는 올 3분기 별도기준 총매출 5조 1040억 원을 기록하며 실적을 개선했으나 사원 및 대리급 인력에 대한 권고사직을 추진해 노조의 강한 반발을 사고 있다.",
+          "whyMatters": "실적 회복에도 불구하고 비용 절감과 인력 구조 효율화가 심화되는 업계 현주소를 보여준다.",
+          "link": "https://www.busan.com/view/busan/view.php?code=2026122311041823782",
+          "publishedAt": "2026-12-23T02:05:00.000Z"
+        },
+        {
+          "headline": "롯데쇼핑, 프리미엄 주주 가입률 17% 달성에 주주 혜택 확대",
+          "whatHappened": "롯데쇼핑이 주주 우대 멤버십 제도 도입 후 프리미엄 주주 가입률이 17%에 달하자 롯데마트 제타 할인 혜택을 추가해 내년 2월부터 2회차 운영을 확대한다.",
+          "whyMatters": "자사 유통 인프라를 활용해 차별화된 주주환원 모델을 구축하는 업계 흐름을 보여준다. 면접에서 유통기업의 고객 락인 전략 및 주주가치 제고 방안으로 언급할 수 있다.",
+          "link": "https://www.fntimes.com/html/view.php?ud=202612231112067109b5b890e35c_18",
+          "publishedAt": "2026-12-23T02:14:00.000Z"
+        }
+      ]
+    }
+  ]
+}
