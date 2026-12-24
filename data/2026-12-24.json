@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T03:01:01.424Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 13조 4천억 원 규모 AI·반도체 펀드 출자 결정",
+          "whatHappened": "SK하이닉스가 내년 AI·반도체 펀드에 100억 달러(약 13조 4000억 원)를 출자한다.",
+          "whyMatters": "단순 메모리 제조를 넘어 AI 생태계 전반으로 사업 영토를 확장하는 전략이다. 면접 시 반도체업계의 AI 밸류체인 확장 및 펀드 투자를 통한 사업 다각화 사례로 활용하기 좋다.",
+          "link": "https://www.the-today.com/news/articleView.html?idxno=95675",
+          "publishedAt": "2026-12-24T02:40:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 올해 D램 점유율 38% 기록하며 메모리 왕좌 탈환 전망",
+          "whatHappened": "삼성전자가 올해 D램 매출 점유율 38%로 SK하이닉스(28%)를 제치고 1위를 탈환할 전망이다. 지난해 SK하이닉스(35%)에 밀렸으나 1년 만에 메모리 시장 주도권을 되찾는다.",
+          "whyMatters": "D램 시장 주도권 다툼과 HBM 격차 축소가 시장 구도 재편의 핵심으로 작용한다.",
+          "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261977",
+          "publishedAt": "2026-12-24T02:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG엔솔, ESS용 LFP 배터리 라인 구축 및 사업 수주",
+          "whatHappened": "LG에너지솔루션은 오창에 연 1GWh 규모 ESS용 LFP 라인을 구축해 내년부터 가동한다. 또한 전남 해남 ESS 사업 79㎿를 파우치형 LFP 배터리로 수주했다.",
+          "whyMatters": "중국이 독점하던 LFP 배터리 시장에서 국내 기업의 입지를 넓히고 ESS 사업을 강화하는 계기다. 면접 시 배터리 포트폴리오 다각화 전략 사례로 활용할 수 있다.",
+          "link": "https://biz.heraldcorp.com/article/10979586?ref=naver",
+          "publishedAt": "2026-12-24T02:26:00.000Z"
+        },
+        {
+          "headline": "SK그룹, SK온 중심 사업구조 재편으로 미래 성장 동력 확보",
+          "whatHappened": "SK이노베이션은 SK E&S 합병과 SK온의 SK엔무브 편입을 진행했다. SK인천석유화학 지분 50%를 9185억원에 매각하며 그룹의 사업 구조 재편을 가속화했다.",
+          "whyMatters": "배터리 사업의 재무 건전성을 확보하고 에너지 사업 간 시너지를 도모하는 조치다. 면접 시 SK온의 사업 경쟁력 강화와 그룹 리밸런싱 전략을 설명할 때 유용하다.",
+          "link": "https://biz.heraldcorp.com/article/10979585?ref=naver",
+          "publishedAt": "2026-12-24T02:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오엔터프라이즈, 혜인과 295억 원 규모 데이터센터 계약 체결",
+          "whatHappened": "혜인이 카카오엔터프라이즈와 294억 9000만 원 규모의 데이터센터 비상발전기 공급계약을 맺었다. 데이터센터 전력 인프라 확충과 함께 장기 유지보수 사업 성장이 기대된다.",
+          "whyMatters": "AI와 클라우드 확산에 따른 빅테크의 인프라 투자 확대를 보여준다. 취준생은 플랫폼 기업의 클라우드 인프라 확장 및 B2B 생태계 구축 전략을 면접에서 강조할 수 있다.",
+          "link": "https://www.newspim.com/news/view/20261224000528",
+          "publishedAt": "2026-12-24T02:48:00.000Z"
+        },
+        {
+          "headline": "네이버, AI 에이전트 '버드' 출시 일주일 만에 앱 순위 1위 달성",
+          "whatHappened": "네이버의 개인용 AI 에이전트 '버드'가 출시 일주일 만에 구글 플레이스토어 무료 앱 1위에 올랐다. 검색·커머스 등 네이버 생태계와 연동되어 이용자의 일상 업무를 대행한다.",
+          "whyMatters": "생성형 AI 경쟁이 실생활 업무를 대행하는 에이전트 시장으로 진화했음을 보여준다. 취준생은 빅테크의 AI 상용화 전략과 서비스 간 시너지 창출 방안을 자기소개서에 활용 가능하다.",
+          "link": "https://view.asiae.co.kr/article/2026122411315617390",
+          "publishedAt": "2026-12-24T02:31:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    }
+  ]
+}
