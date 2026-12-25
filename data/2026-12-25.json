@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:56:51.582Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 평택 P5 1공장 가동 시점 내년 3분기로 대대적 조기화",
+          "whatHappened": "삼성전자가 당초 2028년 가동 목표였던 평택 P5 FAB1의 가동 시점을 내년 3분기로 대폭 앞당겼다.",
+          "whyMatters": "생산 인프라 조기 확보로 설비·공정 분야 직무의 중요성이 높아졌다. 면접 시 삼성전자의 AI 메모리 생산 능력 확충 전략과 수율 확보 방안에 대한 이해도를 어필하기 좋다.",
+          "link": "https://sateconomy.co.kr/news/view/1065579885510542",
+          "publishedAt": "2026-12-25T02:40:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스, 100억 달러 규모 AI·반도체 펀드 출자 결정",
+          "whatHappened": "SK하이닉스가 내년 AI 및 반도체 분야 경쟁력 강화를 위해 100억 달러(약 13조 4000억 원) 규모의 펀드 출자를 발표했다.",
+          "whyMatters": "단순 칩 공급을 넘어 글로벌 AI 생태계 전반으로 영향력을 확대함을 의미한다.",
+          "link": "https://www.sedaily.com/article/20131040?ref=naver",
+          "publishedAt": "2026-12-25T02:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "현대차와 삼성SDI 협력 강화에 관련 주가 한 달 새 79% 급등",
+          "whatHappened": "제네시스 GV90에 삼성SDI 각형 배터리가 탑재되어 주가가 하루 만에 15.23%, 한 달간 79% 상승했다.",
+          "whyMatters": "완성차와 배터리 동맹 강화는 글로벌 공급망 안정화와 기술 시너지 창출에 기여한다.",
+          "link": "https://www.hankyung.com/article/2026122411036",
+          "publishedAt": "2026-12-24T22:37:00.000Z"
+        },
+        {
+          "headline": "K-배터리 3사 세계 점유율 12%로 하락하며 중국과 격차 확대",
+          "whatHappened": "국내 배터리 3사의 세계 점유율이 16.0%에서 12.0%로 4.0%p 하락했다.",
+          "whyMatters": "중국 기업의 저가 LFP 공세 속에서 K-배터리의 기술 차별화와 원가 경쟁력 확보가 시급하다.",
+          "link": "https://www.mediapen.com/news/view/1146943",
+          "publishedAt": "2026-12-25T00:32:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "골드만삭스, 6000억원에 티맵 인수 결정",
+          "whatHappened": "골드만삭스가 6000억원을 들여 티맵 인수를 추진하며 임직원 고용 승계에 합의했다. 이는 국내 모빌리티 시장의 성장 잠재력과 플랫폼 가치를 높게 평가한 전략적 투자다.",
+          "whyMatters": "글로벌 자본의 모빌리티 플랫폼 투자 확대를 보여준다. 취준생은 플랫폼 M&A 동향과 서비스 경쟁력 강화 전략을 면접 및 자소서 답변에 활용할 수 있다.",
+          "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411034",
+          "publishedAt": "2026-12-25T01:20:00.000Z"
+        },
+        {
+          "headline": "카카오페이, 연 5조원 동대문 결제망 디지털화 추진",
+          "whatHappened": "카카오페이가 연 거래 규모 5조 원인 동대문종합시장의 결제망을 디지털화한다. 정산 기간 단축과 해외 송금 비용 절감을 목표로 스테이블코인 기반 사업 확장을 꾀한다.",
+          "whyMatters": "핀테크 플랫폼이 융합 결제 인프라를 전통 시장으로 확장한 사례다. 취준생은 실물 플랫폼과 디지털 자산 연계 비즈니스 모델 분석에 차별화 포인트로 활용할 수 있다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=333109",
+          "publishedAt": "2026-12-25T00:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "해킹 증가에 손보사 사이버보험료 597억 달성",
+          "whatHappened": "5개 대형 손해보험사의 1~11월 사이버보험 원수보험료가 597억 원을 기록해 전년 연간 실적(525억 원)을 넘어섰다.",
+          "whyMatters": "기업의 사이버 리스크 관리 수요가 급증하면서 손해보험사의 신시장이 확대되고 있다. 면접 시 손보사의 신규 수익원 발굴과 리스크 관리 역량 강화 전략을 제시할 수 있다.",
+          "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590019.html",
+          "publishedAt": "2026-12-25T01:06:00.000Z"
+        },
+        {
+          "headline": "4대 금융지주, 포용금융 책임자 신설 및 AI 보안 강화",
+          "whatHappened": "금융당국의 포용금융 실적 평가 도입에 따라 4대 금융지주가 전담 조직과 최고책임자를 신설하고 있다. 우리금융은 ESG경영부를 ESG포용금융부로 확대 개편하며 대응에 나섰다.",
+          "whyMatters": "금융권의 사회적 책임과 IT 보안이 핵심 평가 요소로 떠오르고 있음을 보여준다. 금융사 취업을 위해 상생금융 상품 개발과 금융보안 관련 역량을 강조하는 전략이 필요하다.",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/25/2TVC6UUMQRFJHCJTGL6GJY5FSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-12-25T02:19:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 수출 150억 달러 돌파 전망 속 화장품 M&A 열풍",
+          "whatHappened": "K뷰티 연간 수출액이 150억 달러 돌파를 앞두고 화장품 업계 M&A가 활발히 추진 중이다.",
+          "whyMatters": "대형 뷰티 기업들의 인디 브랜드 인수전이 심화되며 글로벌 유통망 확보가 핵심으로 떠올랐다.",
+          "link": "https://www.sedaily.com/article/20131038?ref=naver",
+          "publishedAt": "2026-12-25T02:01:00.000Z"
+        },
+        {
+          "headline": "CJ올리브영, 비수도권 외국인 매출 강원 110%·부산 79% 급증",
+          "whatHappened": "CJ올리브영의 올해 1~11월 외국인 매출이 강원 110%, 부산 79%, 경남 75% 등 비수도권 전역에서 급증했다.",
+          "whyMatters": "방한 외국인 소비가 지방 상권으로 확산되며 오프라인 유통 거점의 중요성이 커졌다.",
+          "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670722",
+          "publishedAt": "2026-12-25T02:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "신세계백화점 강남점, 연간 거래액 4조 원 돌파",
+          "whatHappened": "신세계백화점 강남점이 지난 17일 국내 백화점 최초로 연간 거래액 4조 원을 넘어섰다. 2019년 2조 원, 2023년 3조 원 돌파에 이어 3년 만에 이뤄낸 기록이다.",
+          "whyMatters": "단일 점포의 독보적인 경쟁력이 백화점 성장을 견인함을 입증했다. 자소서나 면접에서 오프라인 유통의 점포 대형화 및 공간 차별화 전략 사례로 제시하기 적합하다.",
+          "link": "http://www.popcornnews.net/news/articleView.html?idxno=145072",
+          "publishedAt": "2026-12-24T23:00:00.000Z"
+        },
+        {
+          "headline": "롯데쇼핑, 3분기 영업이익 전년 대비 34.5% 증가",
+          "whatHappened": "롯데쇼핑은 올해 3분기 백화점과 마트의 수익성 개선으로 연결 영업이익이 전년 동기 대비 34.5% 늘어났다. 다만 4분기에는 기온 변화와 소비 흐름이 주요 변수로 작용한다.",
+          "whyMatters": "오프라인 채널의 효율화 전략이 실적 개선으로 이어졌음을 보여준다. 면접에서 유통업계의 체질 개선 노력과 4분기 실적 변동 요인을 분석할 때 유용한 자료다.",
+          "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726035",
+          "publishedAt": "2026-12-25T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}
