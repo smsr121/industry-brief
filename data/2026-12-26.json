@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:47:39.048Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "포스코퓨처엠, 국내 배터리 3사에 LFP 양극재 첫 양산 공급",
+          "whatHappened": "포스코퓨처엠이 LG에너지솔루션, 삼성SDI, SK온 등 배터리 3사와 공급 계약을 맺고 내년 초부터 LFP 양극재 양산품을 공급한다.",
+          "whyMatters": "삼원계 위주에서 저가형 LFP 양극재까지 공급망을 다각화해 소재 국산화를 이끌었다.",
+          "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322713",
+          "publishedAt": "2026-12-25T22:06:00.000Z"
+        },
+        {
+          "headline": "기아, HLI그린파워 배터리 탑재해 인도네시아 현지화율 80% 달성",
+          "whatHappened": "기아가 현대차그룹과 LG에너지솔루션 합작사인 HLI그린파워의 인도네시아산 배터리셀을 탑재한 카렌스 EV 출고를 시작했다.",
+          "whyMatters": "배터리사와 완성차 간 합작사를 통한 신흥시장 공급망 구축 체계를 잘 보여준다.",
+          "link": "https://www.theguru.co.kr/news/article.html?no=111541",
+          "publishedAt": "2026-12-25T15:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "정부 지원 소버린 AI '모두아이' 출범, 국내 51개 기업 참여",
+          "whatHappened": "SK텔레콤·KT·카카오 등 51개 기업이 참여하고 정부가 지원하는 대국민 AI 서비스 '모두아이'가 출범했다.",
+          "whyMatters": "해외 빅테크 위협에 맞선 국내 IT 기업의 민관 협력 구조를 보여준다. 취업 준비 시 소버린 AI 중심의 기술 자립도와 독자적 플랫폼 서비스 경쟁력을 제시하는 면접 소재로 유용하다…",
+          "link": "https://view.asiae.co.kr/article/2026122610074460139",
+          "publishedAt": "2026-12-26T01:07:00.000Z"
+        },
+        {
+          "headline": "AI 에이전트 서비스 '피클', 총 7300만달러 투자 유치 성공",
+          "whatHappened": "AI 에이전트 서비스 피클이 초기 투자 이후 총 7300만달러 투자를 유치했다.",
+          "whyMatters": "대화형 AI를 넘어 실제 수행 중심의 AI 에이전트에 대한 시장의 투자가 활발함을 보여준다.",
+          "link": "http://www.dailypop.kr/news/articleView.html?idxno=106267",
+          "publishedAt": "2026-12-26T00:36:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "5대 손보사 사이버보험료 597억 기록…지난해 실적 초과",
+          "whatHappened": "삼성화재 등 5대 손보사의 개인형 제외 사이버보험 원수보험료가 597억 원을 기록했다. 이는 지난해 연간 실적 525억 원을 넘은 수치로 해킹 우려가 크게 작용한 결과다.",
+          "whyMatters": "기업의 보안 위험 증가가 손보사의 새로운 수익 창출 기회로 이어짐을 보여준다. 금융권 면접에서 손해율 관리와 신시장 개척을 연결한 자기소개서 소재로 활용하기 좋다.",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898471",
+          "publishedAt": "2026-12-26T02:40:00.000Z"
+        },
+        {
+          "headline": "4대 금융지주, 포용금융과 AI 보안 중심으로 조직 개편",
+          "whatHappened": "KB·신한·하나·우리 등 4대 금융지주가 포용금융 및 AI 보안 강화를 골자로 조직을 개편했다. 금융당국의 평가체계 도입과 AI 뱅크런 등 신종 유동성 위험에 대응하기 위함이다.",
+          "whyMatters": "정부의 포용적 금융 정책과 AI 도입에 따른 위험 관리 역량이 핵심 화두임을 나타낸다. 취준생은 면접에서 금융의 사회적 책임 및 AI 보안 관련 이해도를 강조할 수 있다.",
+          "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70280",
+          "publishedAt": "2026-12-26T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "한국콜마, 1분 맞춤형 립 기기로 CES 2년 연속 혁신상 수상",
+          "whatHappened": "한국콜마가 1분 맞춤형 립 기기 '크로마플로우'로 CES 뷰티테크 최고혁신상을 2년 연속 수상했다.",
+          "whyMatters": "뷰티와 IT 기술의 결합이 업계 핵심 성장동력으로 부상했음을 뜻한다. 면접에서 뷰티테크 R&D 및 기술 융합형 신제품 기획 역량을 강조할 때 차별화된 사례로 활용하기 적합하다.",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004154",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
+        },
+        {
+          "headline": "K뷰티, 멕시코 관세 25% 인상에도 중남미 수출 호조",
+          "whatHappened": "한국 화장품의 멕시코 관세율이 10~15%에서 25%로 올랐음에도 수출 증가세가 지속되고 있다. 무관세 혜택을 받는 미국·EU 제품과의 경쟁 속에서 K뷰티 제품력이 입증된 결과다.",
+          "whyMatters": "무역 장벽을 극복하고 중남미 신흥 시장을 개척하는 K뷰티의 성장성을 보여준다. 자소서나 면접에서 글로벌 통상 환경 변화에 따른 해외 마케팅 대응 전략의 모범 사례로 쓰기 좋다.",
+          "link": "https://view.asiae.co.kr/article/2026122411471751892",
+          "publishedAt": "2026-12-25T21:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "롯데마트·신세계, 소용량 상품 성장세 힘입어 식품 라인업 강화",
+          "whatHappened": "롯데마트의 소용량 조각 과일 매출이 상품 개편 후 두 달간 184% 증가하고 신세계백화점의 손질 과일 매출도 58% 늘었다.",
+          "whyMatters": "고물가와 1인 가구 증가에 맞춘 유통가의 상품 기획력 차별화가 핵심 경쟁력으로 부상했다. 면접 시 고객 트렌드 변화에 맞춘 소용량·고효율 MD 전략의 중요성을 강조할 수 있다.",
+          "link": "https://www.seoulfn.com/news/articleView.html?idxno=646618",
+          "publishedAt": "2026-12-26T01:00:00.000Z"
+        },
+        {
+          "headline": "국내 편의점 업계, 점포 5만 개 포화에 외형 확장서 내실 경영 전환",
+          "whatHappened": "국내 편의점 점포 수가 5만 개를 넘어서며 시장 포화에 다다르자 외형 출점 경쟁이 마감됐다. 이에 따라 점포당 매출과 가맹점 수익성을 높이는 내실 경영에 주력하고 있다.",
+          "whyMatters": "양적 성장에서 질적 성장의 시대로 진입하며 가맹점 단위의 점포 효율화가 중요해졌다. 영업관리나 MD 직무 자소서 작성 시 점포당 수익 제고 방안을 제시하는 전략이 유리하다.",
+          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103888",
+          "publishedAt": "2026-12-25T21:40:00.000Z"
+        }
+      ]
+    }
+  ]
+}
