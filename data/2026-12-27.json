@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T02:13:45.658Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 7세대 HBM4E 8단 조기 양산 돌입",
+          "whatHappened": "SK하이닉스가 32Gb D램 8개를 쌓은 32GB 용량의 7세대 HBM4E 개발을 마쳤다.",
+          "whyMatters": "AI 메모리 시장에서 초격차 주도권을 공고히 하는 계기다. 면접 시 SK하이닉스의 독보적인 HBM 적층 기술력과 전력 효율 개선 등 제품 경쟁력 우위를 입증할 사례로 활용하기 좋다…",
+          "link": "https://dealsite.co.kr/articles/175359",
+          "publishedAt": "2026-12-27T01:56:00.000Z"
+        },
+        {
+          "headline": "의대 쏠림에 삼성·SK 반도체 계약학과 포기율 60%",
+          "whatHappened": "의대 쏠림으로 고려대 반도체공학과 75.0%, 연세대 시스템반도체공학과 54.7% 등 주요 계약학과 최초합격자의 60.2%가 등록을 포기해 인력 유출 우려가 커졌다.",
+          "whyMatters": "첨단 반도체 인재 확보와 산업 경쟁력 유지에 직접적인 영향을 준다. 자기소개서 작성 시 고급 인재 유치 전략이나 차별화된 조직 적응력 및 비전을 강조하는 논리로 활용할 수 있다.",
+          "link": "https://www.fnnews.com/news/202612271046558583",
+          "publishedAt": "2026-12-27T01:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG전자, B2B AI홈 ‘씽큐 프로’ 북미 2500가구 공급 및 유럽 에너지 사업 확대",
+          "whatHappened": "LG전자가 B2B AI홈 솔루션 '씽큐 프로'를 북미 2500가구에 공급했다.",
+          "whyMatters": "단순 가전 판매를 넘어 HEMS 기반의 건물 에너지 효율화 및 플랫폼 B2B 시장을 선점하려는 전략이다.",
+          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94457",
+          "publishedAt": "2026-12-27T02:02:00.000Z"
+        },
+        {
+          "headline": "삼성·LG전자, 고효율 히트펌프와 AI홈 앞세워 주거·건물 공조 시장 공략",
+          "whatHappened": "삼성전자와 LG전자가 주거 및 건물 공간의 에너지 효율을 높이는 공조·홈 솔루션 사업을 확장하고 있다.",
+          "whyMatters": "글로벌 탄소중립 흐름 속에서 고효율 공조 및 히트펌프 기술이 신성장 동력으로 부상함을 보여준다.",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3460888",
+          "publishedAt": "2026-12-27T01:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "LG전자, B2B AI홈 솔루션 '씽큐 프로' 국내 출시 및 글로벌 확대",
+          "whatHappened": "LG전자가 북미 2,500가구 이상 공급 실적을 낸 B2B AI홈 솔루션 '씽큐 프로'를 내달 국내와 유럽에 출시한다.",
+          "whyMatters": "하드웨어 제조에서 플랫폼 B2B 서비스로의 전환을 보여주는 사례다. IT 직군 지원 시 가전과 AI 플랫폼의 융합 전략 및 B2B 구독형 비즈니스 모델 이해도를 면접에서 강조하기…",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=762320",
+          "publishedAt": "2026-12-27T02:08:00.000Z"
+        },
+        {
+          "headline": "네이버, 일본 AI·디지털트윈 시장 공략…281조 시장 기회 확보",
+          "whatHappened": "일본이 2040년까지 AI에 281조 원을 투입하는 가운데 네이버가 도쿄 건물에 로봇과 디지털트윈 기술을 적용했다.",
+          "whyMatters": "국내 플랫폼 기업의 글로벌 테크 B2B 확장성을 보여준다. IT 및 플랫폼 지원 시 글로벌 디지털트윈·로봇 기술의 현지화 솔루션 사업 전략을 자기소개서나 면접 소재로 유용하게 활용…",
+          "link": "https://view.asiae.co.kr/article/2026122510570715410",
+          "publishedAt": "2026-12-27T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "KB금융, 연간 목표 153% 달성하며 생산적 금융 25조원 공급",
+          "whatHappened": "KB금융이 올해 11월까지 연간 목표의 153%에 달하는 25조원의 생산적 금융을 공급했다.",
+          "whyMatters": "금융당국의 정책에 부응해 기업금융 역량을 강화하고 수익원 다변화를 이끈 사례다. 금융권 취준생은 자소서에서 금융의 포용적 역할과 기업금융 강화 전략을 연결할 수 있다.",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/27/3DLVIITBVZHLFBV33KKGN6KMGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-12-27T01:24:00.000Z"
+        },
+        {
+          "headline": "NH농협금융, 역대 최대 실적 속 보험 계열사 수장 교체 쇄신",
+          "whatHappened": "NH농협금융지주가 그룹 전체 역대 최대 순이익을 기록했으나 실적이 부진한 보험 계열사 수장을 교체했다. 은행의 안정적 경영은 유지하면서 보험 계열사의 수익구조 재정비에 나섰다.",
+          "whyMatters": "지주 차원의 비은행 경쟁력 강화와 포트폴리오 다각화 의지를 보여준다. 면접 시 비은행 부문 수익성 개선 방안 및 금융지주의 균형 성장 전략에 대해 답할 자료로 유용하다.",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612240186",
+          "publishedAt": "2026-12-27T00:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, 업계 최초 3억불 수출의 탑 수상으로 글로벌 성과 입증",
+          "whatHappened": "코스맥스가 업계 최초로 '3억불 수출의 탑'을 수상했다. 뷰티와 건강기능식품 두 핵심 사업 영역에서 글로벌 시장을 적극 공략하며 유의미한 매출 성장세를 기록한 결과다.",
+          "whyMatters": "K-뷰티의 해외 진출 확대 속에서 화장품 ODM 기업의 경쟁력을 보여준 사례다. 면접 시 글로벌 시장 확장 전략과 ODM 제조 역량의 중요성을 연결해 설명하기 좋다.",
+          "link": "http://www.bizwnews.com/news/articleView.html?idxno=155918",
+          "publishedAt": "2026-12-27T01:40:00.000Z"
+        },
+        {
+          "headline": "LG생활건강, 해리포터 IP 활용한 뷰티 한정판 출시로 팬덤 공략",
+          "whatHappened": "LG생활건강이 올리브영에서 해리포터 IP를 접목한 비욘드와 유시몰 한정판을 출시한다. 생활밀착형 제품에 강력한 콘텐츠 팬덤을 결합해 뷰티 고객 접점을 넓히는 전략이다.",
+          "whyMatters": "글로벌 IP 협업을 통해 타겟 고객의 팬덤 소비를 유도하고 유통 채널과의 시너지를 극대화한 사례다. 면접에서 차별화된 마케팅 기획과 브랜드 마케팅 전략 사례로 강조할 수 있다.",
+          "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134620",
+          "publishedAt": "2026-12-27T00:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 1,000원 균일가 '와우샵'으로 초저가 시장 공략",
+          "whatHappened": "이마트는 100평 규모 와우샵을 열고 1,000~10,000원 균일가 사업을 시작했다.",
+          "whyMatters": "초저가 시장 팽창에 대응하는 대형마트의 매장 다변화 시도를 보여준다. 면접 시 이마트의 오프라인 집객 전략 및 리테일 상권 경쟁력 확보 방안에 대한 답변 요소로 활용하기 좋다.",
+          "link": "https://www.inthenews.co.kr/news/article.html?no=96398",
+          "publishedAt": "2026-12-26T21:00:00.000Z"
+        },
+        {
+          "headline": "롯데쇼핑, 마트·슈퍼 대표 겸직 해제하며 독립 경영 강화",
+          "whatHappened": "롯데쇼핑이 마트와 슈퍼 대표 겸직을 풀고 사업부별 별도 대표 체제를 구축했다. 그룹 지배구조 전략은 지주가 맡고, 개별 사업부는 현장 전문성과 책임경영을 강화하려는 목적이다.",
+          "whyMatters": "유통 시장 악화 속에서 체질 개선과 책임경영을 추진하는 롯데의 인사를 보여준다.",
+          "link": "https://www.mediapen.com/news/view/1147280",
+          "publishedAt": "2026-12-27T00:38:00.000Z"
+        }
+      ]
+    }
+  ]
+}
