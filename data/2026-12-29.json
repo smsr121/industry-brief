@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:33:19.259Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성·SK, 글로벌 AI 반도체 9500억 달러 대규모 협력 추진",
+          "whatHappened": "삼성전자가 브로드컴과 2,000억 달러 규모의 협력을 추진하며, SK그룹은 글로벌 기술기업들과 7,500억 달러 규모의 첨단 메모리 장기 공급 협력을 맺는다.",
+          "whyMatters": "메모리 및 파운드리 대형 공급 계약은 실적 개선으로 이어지며, 면접 시 글로벌 AI 기업과의 파트너십 구축 및 메모리 수주 경쟁력을 강조하는 핵심 소재로 활용할 수 있다.",
+          "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160626",
+          "publishedAt": "2026-12-29T04:26:00.000Z"
+        },
+        {
+          "headline": "2027년 HBM 시장, 삼성전자 40%·SK하이닉스 37% 점유 전망",
+          "whatHappened": "주문형 AI 반도체 수요가 2028년까지 35배 증가할 것으로 전망되는 가운데, 2027년 글로벌 HBM 출하량 점유율은 삼성전자 40%, SK하이닉스 37%를 기록할 것으로 예상…",
+          "whyMatters": "HBM 주도권이 용량과 주문형 칩으로 확대됨을 보여주며, 지원자는 주력 제품의 기술 차별화 전략과 시장 점유율 확보 방안을 자기소개서에 적용할 수 있다.",
+          "link": "https://www.cstimes.com/news/articleView.html?idxno=733673",
+          "publishedAt": "2026-12-29T04:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "엘앤에프, 국내 배터리 3사에 대규모 LFP 양극재 공급",
+          "whatHappened": "엘앤에프가 삼성SDI와 약 1조 6000억 원, LG엔솔과 1조 350억 원, SK온과 1617억 원의 LFP 양극재 공급계약을 체결했다.",
+          "whyMatters": "국내 배터리 생태계가 LFP 라인업 확대로 시장 경쟁력을 높이고 있음을 의미한다.",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309273",
+          "publishedAt": "2026-12-29T02:40:00.000Z"
+        },
+        {
+          "headline": "삼성SDI, 중국 배터리 규제 반사이익 및 ESS 호재로 주가 급등",
+          "whatHappened": "삼성SDI 주가가 중국의 배터리 수출 환급 폐지와 ESS 수익성 개선 기대감으로 급등했다.",
+          "whyMatters": "중국 기업의 보조금 축소에 따른 반사이익과 글로벌 전력망 투자 확대가 주효했다.",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16312743",
+          "publishedAt": "2026-12-29T03:46:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "피클 일간 이용자 200만 명 돌파하며 국내 AI 플랫폼 경쟁 가열",
+          "whatHappened": "피클 일간 이용자가 200만 명을 돌파한 가운데 메타 뮤즈 78만7533명, SKT 에이닷올 24만7153명, 네이버 버드 21만6321명을 기록했다.",
+          "whyMatters": "플랫폼 기업들의 생성형 AI 주도권 다툼이 이용자 지표로 가시화되고 있음을 보여준다.",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725990",
+          "publishedAt": "2026-12-29T04:26:00.000Z"
+        },
+        {
+          "headline": "카카오, AI 에이전트 '하츠' 비공개 테스트 시작하며 서비스 통합 박차",
+          "whatHappened": "카카오가 신규 AI 에이전트 '하츠'의 비공개 테스트를 시작하고 내년 상반기 정식 출시한다.",
+          "whyMatters": "파편화된 AI 서비스를 하나의 에이전트 플랫폼으로 통합해 시너지를 내려는 전략이다.",
+          "link": "https://biz.chosun.com/it-science/ict/2026/12/29/ZW6CE6NM3RH75OVJBZ54N4EUTM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "publishedAt": "2026-12-29T04:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K-뷰티 수출 140억 달러 돌파 전망…기술력 강화 과제 대두",
+          "whatHappened": "한국 화장품 수출이 올해 140억~145억 달러 달성을 눈앞에 두며 호조를 보이고 있다.",
+          "whyMatters": "글로벌 경쟁 격화로 R&D 및 기능성 차별화가 뷰티 기업의 핵심 과제로 부상했다. 면접에서 제품 기술력 강화 및 글로벌 시장 지속가능성 확보 방안을 논리적으로 제시할 수 있다.",
+          "link": "https://www.naeil.com/news/read/613926?ref=naver",
+          "publishedAt": "2026-12-29T04:02:00.000Z"
+        },
+        {
+          "headline": "화장품 중기 70.5% \"내년 수출 증가\" 전망…미국·유럽 공략 가속",
+          "whatHappened": "중소기업 조사 결과 화장품 업체의 70.5%가 내년 수출 증가를 전망해 가장 높은 긍정 비율을 기록했다.",
+          "whyMatters": "북미와 유럽을 중심으로 K-뷰티의 수출 다변화가 본격화되는 흐름이다. 자소서 및 면접 준비 시 글로벌 시장 개척 및 현지 마케팅 역량을 강점으로 어필하는 데 유용하다.",
+          "link": "https://www.chosun.com/economy/smb-venture/2026/12/29/PENDSUH2HVG3RKMWY62N7CKD7U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "publishedAt": "2026-12-29T03:24:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 본업 회복에 내년 영업익 93% 증가 전망",
+          "whatHappened": "이마트의 3분기 별도 총매출은 5조 1040억 원으로 전년 대비 11.1% 증가했다.",
+          "whyMatters": "오프라인 경쟁 완화와 본업 경쟁력 회복이 실적 반등을 이끌고 있다. 면접 시 유통업계의 외형 확장보다 본업 수익성 중심 체질 개선 전략을 강조할 수 있다.",
+          "link": "http://www.breaknews.com/1264923",
+          "publishedAt": "2026-12-29T04:26:00.000Z"
+        },
+        {
+          "headline": "편의점 4사, 점포 수 첫 감소로 수익성 경쟁 전환",
+          "whatHappened": "지난해 말 기준 편의점 주요 4사의 점포 수는 5만 3266개로 1년 전보다 2.9% 감소했다. 이는 통계 집계 이후 첫 감소로 출점 경쟁을 넘어 점포당 매출 싸움이 본격화됐다.",
+          "whyMatters": "양적 성장 한계에 따라 차별화된 상품과 고객 경험을 통한 질적 성장이 핵심으로 떠올랐다. 면접에서 점포당 효율성 극대화를 위한 디테일한 영업 전략을 제시하기 좋다.",
+          "link": "https://www.globalepic.co.kr/view.php?ud=20261229131504566748439a4874_29",
+          "publishedAt": "2026-12-29T04:18:00.000Z"
+        }
+      ]
+    }
+  ]
+}
