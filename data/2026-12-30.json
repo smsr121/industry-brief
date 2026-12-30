@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:14:41.634Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 3분기 14조 원 배당 완료 및 결산배당 15조 원 예고",
+          "whatHappened": "SK하이닉스가 역대 최대 분기 실적과 키옥시아 투자 회수 차익에 힘입어 14조 원 규모의 3분기 배당 지급을 마쳤다.",
+          "whyMatters": "HBM 등 고성능 메모리 호황에 따른 압도적 수익성과 현금 창출 능력을 증명한다.",
+          "link": "https://www.newstopkorea.com/ko-kr/articles/50068",
+          "publishedAt": "2026-12-30T03:10:00.000Z"
+        },
+        {
+          "headline": "삼성전자, 스마트폰·반도체 공정용 첫 휴머노이드 2종 공개 예정",
+          "whatHappened": "삼성전자가 내년 1월 4일 행사에서 자체 개발한 첫 휴머노이드 로봇 2종을 공개한다.",
+          "whyMatters": "제조 현장의 AI 융합과 자동화가 반도체 경쟁력의 핵심으로 떠올랐음을 보여준다.",
+          "link": "https://www.munhwa.com/article/11642305?ref=naver",
+          "publishedAt": "2026-12-30T03:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버파이낸셜과 두나무 기업결합 공정위 불허 판결",
+          "whatHappened": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 불허했다. 2,800만 명의 네이버페이 이용자와 1위 가상자산 거래소인 업비트가 결합할 경우 경쟁사 배제와 독점력 남용 우려가…",
+          "whyMatters": "빅테크와 가상자산 플랫폼 간 시너지 구상이 차질을 빚게 됐다. IT 면접 시 플랫폼 기업의 독과점 규제 강화와 금융 테크 시장의 경쟁 구도 변화에 대한 시각을 어필할 수 있다.",
+          "link": "http://www.newsprime.co.kr/news/article.html?no=761265",
+          "publishedAt": "2026-12-30T03:10:00.000Z"
+        },
+        {
+          "headline": "공정위, 네이버·카카오 등 포털 및 간편결제 불공정 약관 시정",
+          "whatHappened": "공정위가 성인 98.7%가 이용하는 주요 포털 4곳과 간편결제 3곳의 불공정 약관을 시정했다.",
+          "whyMatters": "주요 플랫폼의 이용자 보호 의무와 법적 책임 범위가 크게 확대됐다. IT 플랫폼 기업 자소서 작성 시 ESG 경영 및 서비스 신뢰성 확보를 위한 정책 대응 방안으로 활용할 수 있다…",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309517",
+          "publishedAt": "2026-12-30T03:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "퇴직연금 평가 정량비중 75% 확대… 500조 시장 경쟁 심화",
+          "whatHappened": "퇴직연금 적립금이 500조원을 돌파하자 정부가 사업자 평가 내 정량평가 비중을 55%에서 75%로 늘립니다. 금융사의 수익률과 연금수령 실적 중심으로 평가 기준이 일원화됩니다.",
+          "whyMatters": "은행·증권·보험사 간 수익률 경쟁이 격화되어 자산운용 역량이 핵심 평가 요소가 됩니다. 금융권 면접 시 퇴직연금 사업의 수익률 제고 방안과 고객 확보 전략으로 활용 가능합니다.",
+          "link": "https://www.mt.co.kr/economy/2026/12/30/2026123010305580904",
+          "publishedAt": "2026-12-30T03:00:00.000Z"
+        },
+        {
+          "headline": "보험 판매수수료 분급제 내년 시행… 2029년 최대 7년 분할",
+          "whatHappened": "금융당국이 보험 판매수수료 지급 방식을 바꿔 내년부터 분급제를 시행하고 2029년부터 최대 7년 분할 지급합니다. 매월 유지관리수수료 한도는 1.5%로 상향 조정됩니다.",
+          "whyMatters": "단기 실적 중심 영업에서 벗어나 장기 계약 유지율을 높이는 계기가 될 것입니다. 보험사 영업 관리 및 채널 전략 직무 면접 시 변칙 수수료 방지 대응책으로 응용할 수 있습니다.",
+          "link": "https://www.kukinews.com/article/view/kuk202612300051?mtm_campaign=naver",
+          "publishedAt": "2026-12-30T03:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "코스맥스, 3분기 매출 8758억으로 역대 최대 실적 달성",
+          "whatHappened": "코스맥스가 올 3분기 연결 매출 8758억원, 영업이익 833억원을 기록해 전년 동기 대비 각각 50%, 95% 증가했다.",
+          "whyMatters": "K뷰티 인기에 힘입어 글로벌 화장품 ODM(주문자상표부착생산) 시장에서 독보적 지위를 입증했다.",
+          "link": "https://www.peoplewatch.co.kr/article/view/ppw202612300007",
+          "publishedAt": "2026-12-30T02:26:00.000Z"
+        },
+        {
+          "headline": "구다이글로벌, 네덜란드 법인 설립…유럽 K뷰티 시장 공략",
+          "whatHappened": "구다이글로벌이 네덜란드 법인을 설립하며 유럽 진출을 확대한다. 올해 1~11월 한국의 유럽향 화장품 수출액은 23억 5000만 달러로 전년 대비 97% 증가하며 가파른 성장세를 보…",
+          "whyMatters": "미국과 아시아를 넘어 유럽이 K뷰티의 핵심 신시장으로 부상하고 있음을 보여준다.",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=682791",
+          "publishedAt": "2026-12-30T02:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트, 4분기 실적 반등 전망에 주가 4.18% 상승",
+          "whatHappened": "이마트는 스타벅스코리아와 별도법인의 실적 개선에 힘입어 2026년 4분기 실적이 기대를 웃돌 것으로 전망됐다.",
+          "whyMatters": "오프라인 마트의 성장 한계 속에서 자회사 시너지와 본업 효율화의 중요성을 보여준다. 면접 시 유통 기업의 수익성 개선 전략과 연결 실적의 영향력을 설명하는 사례로 활용하기 좋다.",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455586",
+          "publishedAt": "2026-12-30T02:54:00.000Z"
+        },
+        {
+          "headline": "11월 백화점·마트 매출 감소, 온라인 식품은 13% 증가",
+          "whatHappened": "지난 11월 오프라인 유통 매출이 감소했다. 백화점 매출은 전년 동기 대비 4.5% 줄었고 대형마트는 15.9% 감소한 반면, 배달과 온라인 식품 주문 호조로 온라인 식품 매출은…",
+          "whyMatters": "오프라인과 온라인 업태 간의 뚜렷한 온도 차와 소비 변화를 보여준다. 면접과 자기소개서에서 오프라인 점포의 체질 개선 전략이나 옴니채널 경쟁력 강화 방안을 제시할 때 유용하다.",
+          "link": "https://www.ajunews.com/view/20261230095742196",
+          "publishedAt": "2026-12-30T02:02:00.000Z"
+        }
+      ]
+    }
+  ]
+}
