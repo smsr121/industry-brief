@@ -1,0 +1,138 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:31:43.524Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "SK하이닉스, 21조 원 규모 노광장비 확보하며 AI 메모리 투자 가속",
+          "whatHappened": "SK하이닉스가 AI 메모리 수요에 대응해 21조 원 규모의 노광장비를 구매했다. 글로벌 인공지능 반도체 시장 선점을 위해 차세대 메모리 생산 인프라를 선제적으로 확보하는 취지다.",
+          "whyMatters": "초미세 공정 노광 기술 확보는 HBM 경쟁력 제고의 핵심 요인이다. 면접에서 수율 안정화와 첨단 설비 투자의 연관성을 강조하고 기업의 미래 기술 대응력을 분석하는 데 유용하다.",
+          "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99579",
+          "publishedAt": "2027-01-01T03:16:00.000Z"
+        },
+        {
+          "headline": "지난해 반도체 수출 208% 급증하며 역대 최대 실적 견인",
+          "whatHappened": "지난해 반도체 수출액은 전년 대비 208.1% 증가한 5342억 달러를 기록했다.",
+          "whyMatters": "AI 인프라 확대로 첨단 메모리가 기업의 핵심 실적 동인임을 증명한다. 자기소개서 작성 시 HBM 중심의 메모리 업황 맥락을 파악하고 산업의 높은 수출 의존도를 논리적으로 설명할…",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315957",
+          "publishedAt": "2027-01-01T03:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성SDI 美 배터리 협력사, 미 국방부 3315억 대출 약정",
+          "whatHappened": "삼성SDI의 미국 배터리 사업 협력사인 포지나노가 미국 국방부로부터 3315억 원 규모의 금융 지원 대출 약정을 받았다.",
+          "whyMatters": "미국 중심의 배터리 공급망 재편 속에서 한국 배터리 기업의 미 북미 생태계 입지가 더욱 강화됨을 의미한다.",
+          "link": "https://www.kpinews.kr/newsView/1065582143428694",
+          "publishedAt": "2027-01-01T03:07:00.000Z"
+        },
+        {
+          "headline": "헝가리 환경법 강화, 삼성SDI·LG화학 현지 거점 규제 압박",
+          "whatHappened": "헝가리 정부가 환경법 위반 시 6개월간 사업 허가를 제한하는 법안을 추진하며 현지 공장을 둔 삼성SDI와 LG화학 등이 압박을 받게 됐다.",
+          "whyMatters": "배터리 제조 현장에서의 ESG 리스크 및 환경 규제 준수 역량이 글로벌 사업 승패를 좌우하는 핵심 변수로 부상했다.",
+          "link": "https://www.g-enews.com/view.php?ud=2027010111184571182bd56fbc3c_1",
+          "publishedAt": "2027-01-01T02:26:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "네이버·두나무 결합 무산으로 금융사 지분 가치 1.6조원 감소",
+          "whatHappened": "네이버와 두나무의 기업결합이 무산되며 관련 금융사들의 지분 가치가 1.6조 원 감소했다.",
+          "whyMatters": "플랫폼 기업 간 M&A 실패는 핀테크 및 플랫폼 생태계 재편에 큰 변수가 된다.",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908847",
+          "publishedAt": "2027-01-01T01:00:00.000Z"
+        },
+        {
+          "headline": "AI 비서 피클, 국내 출시 2개월 만에 MAU 100만명 돌파",
+          "whatHappened": "AI 서비스 '피클'이 국내 베타 출시 2개월 만에 월간 활성 이용자 수(MAU) 100만 명을 돌파했다.",
+          "whyMatters": "AI 에이전트 서비스가 포털과 커머스의 기존 플랫폼 생태계를 대체하는 전환점임을 보여준다.",
+          "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908828",
+          "publishedAt": "2027-01-01T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "미래에셋·한국금융지주 등 5대 증권사 하반기 순이익 75% 급감",
+          "whatHappened": "증권시장 불확실성 증대로 5대 증권사의 지난해 하반기 실적이 상반기 대비 75% 감소했다. 올해 연간 합산 지배주주 순이익 컨센서스 역시 7조 원에 그칠 것으로 전망된다.",
+          "whyMatters": "주식시장 변동성이 수익성에 미치는 영향이 확인되어 리스크 관리 역량이 중요해졌다. 면접 시 증권사의 수익 다변화 전략과 사업 리스크 대응 방안을 강조할 수 있다.",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3462772",
+          "publishedAt": "2027-01-01T01:32:00.000Z"
+        },
+        {
+          "headline": "5대 은행, AI 시대 대비 정보보호 예산 5150억 원으로 55% 증액",
+          "whatHappened": "주요 5대 은행이 AI 기술 도입과 보안 강화를 위해 올해 정보보호 예산을 지난해 3317억 원에서 5150억 원 이상으로 55% 늘린다. 안랩 등 관련 시장 확대가 예상된다.",
+          "whyMatters": "금융권 전반에서 디지털 전환과 함께 사이버 보안 투자가 핵심 과제로 떠올랐다. 은행권 취업 준비 시 테크 분야 보안 역량이나 리스크 관리 지식을 어필하기에 적합하다.",
+          "link": "https://www.peoplewatch.co.kr/article/view/ppw202612290010",
+          "publishedAt": "2027-01-01T02:02:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "K뷰티 화장품 수출 156억 달러 달성… 역대 최대 실적",
+          "whatHappened": "지난해 화장품 수출액이 전년 대비 36.2% 증가한 156억 달러로 역대 최대 실적을 경신했다. K-뷰티 열풍 속에 5대 유망 소비재 수출도 처음 500억 달러를 넘었다.",
+          "whyMatters": "글로벌 시장 내 K-뷰티의 영토 확장과 브랜드 경쟁력 강화를 입증한다. 면접 시 해외 시장 다변화 전략 및 글로벌 마케팅 역량에 대한 이해도를 어필하는 핵심 근거로 활용할 수 있다…",
+          "link": "https://economist.co.kr/article/view/ecn202701010009",
+          "publishedAt": "2027-01-01T03:01:00.000Z"
+        },
+        {
+          "headline": "LG생활건강, 힌스 잔여 지분 전량 인수해 완전 자회사 편입",
+          "whatHappened": "LG생활건강이 색조 브랜드 힌스의 운영사 비바웨이브 잔여 지분을 모두 인수해 완전 자회사로 편입했다. 이를 통해 해외 유통망에 공급할 뷰티 제품군을 다변화하고 육성할 계획이다.",
+          "whyMatters": "인디 브랜드 인수를 통한 포트폴리오 강화 및 글로벌 시너지 창출 전략을 보여준다. 면접에서 대기업의 브랜드 인수합병 배경과 해외 유통망 확장 방안을 논의할 때 유용하다.",
+          "link": "https://www.newsis.com/view/NISX20261216_0003910556",
+          "publishedAt": "2027-01-01T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "백화점 업계 역대 최대 실적 달성, 이마트 등 마트 공간 혁신 추진",
+          "whatHappened": "백화점이 외국인 유입으로 전년 동기 대비 매출 16.6%, 영업이익 40.5% 증가하며 역대 최대 실적을 냈다. 이마트 등 마트는 체류형 공간 전환으로 대응에 나섰다.",
+          "whyMatters": "채널별 실적 격차가 커지며 오프라인 공간 재편이 핵심 과제로 떠올랐다. 면접 시 백화점의 타깃 마케팅과 대형마트의 공간 혁신 전략을 비교 분석하는 소재로 활용하기 좋다.",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=333983",
+          "publishedAt": "2027-01-01T02:40:00.000Z"
+        },
+        {
+          "headline": "G마켓 등 유통가, 거래액 300억 달성한 인플루언서 커머스 가세",
+          "whatHappened": "인플루언서 커머스 행사 거래액이 전년 대비 40% 늘어난 300억 원을 기록했다. G마켓이 '지마켓 큐레이터'를 선보이는 등 종합 이커머스 업계의 커머스 확산이 본격화됐다.",
+          "whyMatters": "개인화 추천과 팬덤 기반 쇼핑이 이커머스의 새로운 성장동력으로 부상했음을 보여준다. 지원자는 이커머스 마케팅 및 셀러 플랫폼 확장 전략 관련 면접 질문에 활용할 수 있다.",
+          "link": "https://www.hani.co.kr/arti/economy/consumer/1294629.html",
+          "publishedAt": "2027-01-01T01:12:00.000Z"
+        }
+      ]
+    }
+  ]
+}
