@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T03:05:09.004Z",
+  "categories": [
+    {
+      "id": "semiconductor",
+      "label": "반도체/전자",
+      "hue": 250,
+      "image": "https://images.unsplash.com/photo-1562408590-e32931084e23?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "삼성전자, 온양에 6조원 투입해 최첨단 HBM 패키징 공장 착공",
+          "whatHappened": "삼성전자가 충남 아산 온양캠퍼스에 6조 원 규모의 고대역폭메모리(HBM) 첨단 패키징 공장 착공식을 가졌다.",
+          "whyMatters": "AI 메모리 시장 주도권 확보를 위해 패키징 기술이 핵심 요소로 떠올랐음을 보여준다.",
+          "link": "https://www.segye.com/newsView/20270102503217?OutUrl=naver",
+          "publishedAt": "2027-01-02T01:51:00.000Z"
+        },
+        {
+          "headline": "SK하이닉스, AI 메모리 점유율 44% 달성 속 맞춤형 체질 전환 선언",
+          "whatHappened": "SK하이닉스 곽노정 사장은 AI 시대에 맞춰 맞춤형 메모리 역량 강화를 선언했다.",
+          "whyMatters": "기술 격차를 통한 시장 1위 유지와 고객 맞춤형 제품 대응이 핵심 과제임을 시사한다.",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2125370",
+          "publishedAt": "2027-01-02T01:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "2차전지/에너지",
+      "hue": 150,
+      "image": "https://images.unsplash.com/photo-1592318348310-f31b61a931c8?w=920&q=85&auto=format&fit=crop",
+      "items": []
+    },
+    {
+      "id": "platform",
+      "label": "IT/플랫폼",
+      "hue": 290,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오톡·네이버 등 국내 대표 앱, 구글 추격 속에 사용자 1위 유지",
+          "whatHappened": "와이즈앱 분석 결과 카카오톡이 사용자 수 4,762만 명으로 1위를 지켰으며 구글이 33만 명 차이로 바짝 추격 중이다.",
+          "whyMatters": "플랫폼 간 사용자 확보 경쟁이 심화되는 가운데 빅테크 트래픽 방어 전략이 핵심 과제로 떠올랐다.",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089713",
+          "publishedAt": "2027-01-02T01:50:00.000Z"
+        },
+        {
+          "headline": "카카오, 대화형 AI 커머스 서비스 '카나나 비즈니스 커넥트' 공개",
+          "whatHappened": "카카오는 별도 쇼핑몰 접속 없이 카카오톡 채팅방에서 주문과 결제가 완료되는 '카나나 비즈니스 커넥트'를 공개했다.",
+          "whyMatters": "메신저 플랫폼이 AI 에이전트와 결합하여 이커머스 생태계를 재편하는 신기술 적용 사례다.",
+          "link": "https://www.econovill.com/news/articleView.html?idxno=763171",
+          "publishedAt": "2027-01-02T02:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "hue": 200,
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "카카오페이, 증권 자회사 성장에 영업이익 317% 급증",
+          "whatHappened": "카카오페이가 증권 자회사의 실적 호조에 힘입어 영업이익이 전년 대비 317% 급증했다.",
+          "whyMatters": "핀테크 플랫폼과 금융 자회사의 시너지가 실적 개선으로 증명된 사례다. 핀테크 및 증권사 면접에서 디지털 WM과 비이자 수수료 수익 다변화 전략을 설명하는 핵심 사례로 활용하기 좋다…",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519906",
+          "publishedAt": "2027-01-02T00:06:00.000Z"
+        },
+        {
+          "headline": "시중은행, 대출 한도 늘어도 스트레스 DSR 1.5%p 적용",
+          "whatHappened": "새해 은행 대출 한도가 늘어나나 총 신용대출 1억원 초과 시 스트레스 DSR 규제가 유지된다.",
+          "whyMatters": "가계부채 관리와 건전성 규제가 은행 여신 영업에 미치는 영향을 보여준다. 시중은행 면접에서 가계대출 규제 대응책과 여신 포트폴리오 관리 전략을 논의할 때 중요한 근거가 된다.",
+          "link": "https://theopiniontimes.news/%ec%83%88%ed%95%b4-%ec%9d%80%ed%96%89-%eb%8c%80%ec%b6%9c-%ed%95%9c%eb%8f%84-%eb%8a%98%ec%96%b4%eb%82%9c%eb%8b%a4-%eb%82%b4-%ec%97%b0%eb%b4%89%ec%9d%b4%eb%a9%b4-%ec%96%bc%eb%a7%88%ea%b9%8c%ec%a7%80/",
+          "publishedAt": "2027-01-02T02:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "label": "뷰티",
+      "hue": 350,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "2027년 K뷰티 수출액 190억 달러 전망에 인수합병 경쟁 과열",
+          "whatHappened": "한국보건산업진흥원은 2027년 화장품 수출액이 기존 전망(152억 달러) 대비 25% 증가한 190억 4100만 달러에 달할 것으로 전망했다.",
+          "whyMatters": "수출 호조와 M&A를 통한 밸류체인 강화가 업계의 핵심 화두임을 보여준다. 자소서 및 면접에서 해외 시장 개척과 신성장동력 확보 관점의 사업 이해도를 강조하기 적합하다.",
+          "link": "https://www.sedaily.com/article/20133439?ref=naver",
+          "publishedAt": "2027-01-02T00:01:00.000Z"
+        },
+        {
+          "headline": "아모레퍼시픽·LG생활건강, 탈중국 전략 및 글로벌 리밸런싱 본격화",
+          "whatHappened": "아모레퍼시픽과 LG생활건강 등 대기업들이 중국 의존도를 낮추기 위해 각자도생에 나섰다.",
+          "whyMatters": "중국 시장 침체에 대응해 서구권 및 신흥 시장으로 다각화하는 업계 흐름을 반영한다.",
+          "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=319049",
+          "publishedAt": "2027-01-02T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "label": "유통/커머스",
+      "hue": 60,
+      "image": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=920&q=85&auto=format&fit=crop",
+      "items": [
+        {
+          "headline": "이마트 트레이더스, 3분기 매출 1조 1668억 원 달성하며 역대 최대 실적",
+          "whatHappened": "이마트 트레이더스는 지난해 3분기 총매출 1조 1668억 원, 영업이익 552억 원을 기록했다.",
+          "whyMatters": "내수 부진 속 창고형 할인점의 가격 경쟁력이 입증된 사례다. 면접 시 오프라인 유통 채널의 수익성 개선 전략과 본업 경쟁력 강화 방안을 강조하는 근거로 활용할 수 있다.",
+          "link": "https://www.news1.kr/industry/distribution/6403492",
+          "publishedAt": "2027-01-01T21:30:00.000Z"
+        },
+        {
+          "headline": "주요 편의점 4사 점포 수 0.4% 감소, 양적 출점서 내실 경쟁으로 전환",
+          "whatHappened": "주요 편의점 4사의 점포 수가 5만 3377개로 전년 대비 0.4% 감소하며 12개월 연속 감소세를 이어갔다.",
+          "whyMatters": "출점 한계 상황에서 점포당 매출 고도화와 물류 효율화가 핵심 과제로 떠올랐다. 자소서나 면접에서 편의점 점포 경쟁력 강화와 신규 서비스 다각화 방안을 논리적으로 제시할 수 있다.",
+          "link": "https://news.tf.co.kr/read/economy/2407020.htm",
+          "publishedAt": "2027-01-01T15:01:00.000Z"
+        }
+      ]
+    }
+  ]
+}
